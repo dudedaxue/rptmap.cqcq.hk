@@ -45,42 +45,25 @@
     .leaflet-control-locate a.locating { color: #1f6feb; }
     .leaflet-control-locate a.active { color: #1f6feb; background: #e8f1ff; }
 
-    /* 定位点与手机传感器指向小箭头 */
+    /* 定位点与单个实心蓝色指向三角 */
     .loc-marker-wrap {
       position: relative;
       width: 44px;
       height: 44px;
       transform-origin: center center;
     }
-    .loc-heading-cone {
+    .loc-arrow {
       position: absolute;
       left: 50%;
       top: 50%;
       width: 0;
       height: 0;
-      margin-left: -13px;
-      margin-top: -28px;
-      border-left: 13px solid transparent;
-      border-right: 13px solid transparent;
-      border-bottom: 24px solid rgba(31, 111, 235, 0.34);
-      transform-origin: 50% 28px;
-      pointer-events: none;
-      opacity: 0;
-      transition: opacity 0.2s ease;
-    }
-    .loc-heading-cone.has-heading {
-      opacity: 1;
-    }
-    .loc-arrow {
-      position: absolute;
-      left: 50%;
-      top: 2px;
-      width: 0;
-      height: 0;
-      margin-left: -6px;
-      border-left: 6px solid transparent;
-      border-right: 6px solid transparent;
-      border-bottom: 10px solid #ffffff;
+      margin-left: -7px;
+      margin-top: -21px;
+      border-left: 7px solid transparent;
+      border-right: 7px solid transparent;
+      border-bottom: 16px solid #1f6feb;
+      transform-origin: 50% 21px;
       filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.55));
       pointer-events: none;
       opacity: 0;
@@ -210,7 +193,6 @@
     let locationMarker = null;
     let currentHeading = null;
     let compassListening = false;
-    let lastPosInfo = null;
 
     // 将定位按钮并入 Leaflet 原生 + / - 缩放控件组
     const zoomContainer = map.zoomControl.getContainer();
@@ -271,13 +253,11 @@
     }
 
     function extractHeading(event) {
-      // iOS Safari 专属真北航向（0 = 北，顺时针增大）
       if (typeof event.webkitCompassHeading === "number" && !Number.isNaN(event.webkitCompassHeading)) {
         return ((event.webkitCompassHeading % 360) + 360) % 360;
       }
       if (event.absolute === true || typeof event.alpha === "number") {
         if (typeof event.alpha !== "number" || Number.isNaN(event.alpha)) return null;
-        // 多数设备 alpha 为逆时针旋转角，转换为顺时针航向并叠加屏幕旋转角
         const screenAngle = getScreenAngle();
         return (((360 - event.alpha) + screenAngle) % 360 + 360) % 360;
       }
@@ -288,31 +268,15 @@
       if (!locationMarker) return;
       const el = locationMarker.getElement();
       if (!el) return;
-      const cone = el.querySelector(".loc-heading-cone");
       const arrow = el.querySelector(".loc-arrow");
-      if (!cone || !arrow) return;
+      if (!arrow) return;
 
       if (typeof currentHeading === "number" && !Number.isNaN(currentHeading)) {
-        const deg = currentHeading.toFixed(1);
-        cone.style.transform = `rotate(${deg}deg)`;
-        arrow.style.transform = `rotate(${deg}deg)`;
-        cone.classList.add("has-heading");
+        arrow.style.transform = `rotate(${currentHeading.toFixed(1)}deg)`;
         arrow.classList.add("has-heading");
       } else {
-        cone.classList.remove("has-heading");
         arrow.classList.remove("has-heading");
       }
-    }
-
-    function updateLocationPopup() {
-      if (!locationMarker || !lastPosInfo) return;
-      const headingText =
-        typeof currentHeading === "number" && !Number.isNaN(currentHeading)
-          ? `${Math.round(currentHeading)}°`
-          : "未获取";
-      locationMarker.setPopupContent(
-        `当前位置<br>精度约 ${Math.round(lastPosInfo.accuracy || 0)} m<br>指向: ${headingText}`
-      );
     }
 
     function handleOrientationEvent(event) {
@@ -320,7 +284,6 @@
       if (heading === null) return;
       currentHeading = heading;
       applyHeadingToMarker();
-      updateLocationPopup();
     }
 
     async function enableCompassSensor() {
@@ -348,10 +311,8 @@
         className: "loc-div-icon",
         iconSize: [44, 44],
         iconAnchor: [22, 22],
-        popupAnchor: [0, -14],
         html: `
           <div class="loc-marker-wrap">
-            <div class="loc-heading-cone"></div>
             <div class="loc-arrow"></div>
             <div class="loc-dot"></div>
           </div>
@@ -462,7 +423,6 @@
         return;
       }
 
-      // 必须在用户点击手势内触发传感器权限请求（特别是 iOS Safari）
       await enableCompassSensor();
 
       locateLink.classList.add("locating");
@@ -472,7 +432,6 @@
         (pos) => {
           const { latitude, longitude, accuracy, heading } = pos.coords;
           const [glng, glat] = wgs84ToGcj02(longitude, latitude);
-          lastPosInfo = { accuracy };
 
           if (typeof heading === "number" && !Number.isNaN(heading) && currentHeading === null) {
             currentHeading = heading;
@@ -484,7 +443,8 @@
               color: "#388bfd",
               weight: 1,
               fillColor: "#388bfd",
-              fillOpacity: 0.16
+              fillOpacity: 0.16,
+              interactive: false
             }).addTo(locationGroup);
           } else {
             locationAccuracyCircle.setLatLng([glat, glng]);
@@ -494,16 +454,14 @@
           if (!locationMarker) {
             locationMarker = L.marker([glat, glng], {
               icon: createLocationDivIcon(),
+              interactive: false,
               zIndexOffset: 500
-            })
-              .bindPopup("当前位置")
-              .addTo(locationGroup);
+            }).addTo(locationGroup);
           } else {
             locationMarker.setLatLng([glat, glng]);
           }
 
           applyHeadingToMarker();
-          updateLocationPopup();
 
           map.setView([glat, glng], Math.max(map.getZoom(), 12));
           locateLink.classList.remove("locating");
