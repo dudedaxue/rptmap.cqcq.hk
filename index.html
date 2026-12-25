@@ -191,6 +191,7 @@
     // 定位与传感器指向状态
     let locationAccuracyCircle = null;
     let locationMarker = null;
+    let locationVisible = false;
     let currentHeading = null;
     let compassListening = false;
 
@@ -199,7 +200,7 @@
     const locateWrap = L.DomUtil.create("div", "leaflet-control-locate", zoomContainer);
     const locateLink = L.DomUtil.create("a", "", locateWrap);
     locateLink.href = "#";
-    locateLink.title = "定位与罗盘指向";
+    locateLink.title = "定位与罗盘指向（再点隐藏）";
     locateLink.setAttribute("role", "button");
     locateLink.setAttribute("aria-label", "定位与罗盘指向");
     locateLink.innerHTML = "◎";
@@ -304,6 +305,25 @@
       }
       window.addEventListener("deviceorientation", handleOrientationEvent, true);
       compassListening = true;
+    }
+
+    function disableCompassSensor() {
+      if (!compassListening) return;
+      if ("ondeviceorientationabsolute" in window) {
+        window.removeEventListener("deviceorientationabsolute", handleOrientationEvent, true);
+      }
+      window.removeEventListener("deviceorientation", handleOrientationEvent, true);
+      compassListening = false;
+    }
+
+    function hideLocation() {
+      locationVisible = false;
+      locationGroup.clearLayers();
+      locationAccuracyCircle = null;
+      locationMarker = null;
+      disableCompassSensor();
+      locateLink.classList.remove("locating", "active");
+      locateLink.innerHTML = "◎";
     }
 
     function createLocationDivIcon() {
@@ -418,6 +438,11 @@
     }
 
     async function locateUser() {
+      if (locationVisible || locateLink.classList.contains("locating")) {
+        hideLocation();
+        return;
+      }
+
       if (!navigator.geolocation) {
         alert("当前浏览器不支持定位功能");
         return;
@@ -430,6 +455,7 @@
 
       navigator.geolocation.getCurrentPosition(
         (pos) => {
+          if (locateLink.innerHTML !== "…") return;
           const { latitude, longitude, accuracy, heading } = pos.coords;
           const [glng, glat] = wgs84ToGcj02(longitude, latitude);
 
@@ -463,6 +489,7 @@
 
           applyHeadingToMarker();
 
+          locationVisible = true;
           map.setView([glat, glng], Math.max(map.getZoom(), 12));
           locateLink.classList.remove("locating");
           locateLink.classList.add("active");
