@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>中国业余无线电中继台卫星图</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <style>
+    * { box-sizing: border-box; }
+    html, body, #map { margin: 0; padding: 0; width: 100%; height: 100%; background: #0d1117; }
+    .panel {
+      position: fixed; top: 12px; left: 54px; z-index: 1000;
+      display: flex; flex-wrap: wrap; align-items: center; gap: 10px;
+      background: rgba(16, 22, 29, 0.90); color: #e6edf3;
+      padding: 10px 14px; border-radius: 8px;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      font: 13px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", sans-serif;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+      max-width: calc(100vw - 70px);
+    }
+    .panel input[type="text"] {
+      width: 190px; padding: 4px 8px; border-radius: 4px;
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      background: rgba(255, 255, 255, 0.08); color: #fff;
+      font-size: 13px; outline: none;
+    }
+    .panel input[type="text"]:focus { border-color: #58a6ff; }
+    .panel label { cursor: pointer; user-select: none; white-space: nowrap; }
+    .panel button {
+      padding: 4px 10px; cursor: pointer;
+      background: #238636; color: #fff; border: 0; border-radius: 4px;
+      font-size: 13px;
+    }
+    .panel button:hover { background: #2ea043; }
+    .relay-tip {
+      background: rgba(13, 17, 23, 0.78); color: #fff;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      border-radius: 3px; padding: 1px 5px;
+      font-weight: 600; font-size: 11px; box-shadow: none;
+    }
+    .relay-tip::before { display: none; }
+    .popup-box {
+      font: 13px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", sans-serif;
+      min-width: 220px; color: #1f2328;
+    }
+    .popup-title {
+      font-size: 15px; font-weight: 700; margin-bottom: 6px;
+      padding-bottom: 4px; border-bottom: 1px solid #d0d7de;
+    }
+    .popup-table { width: 100%; border-collapse: collapse; }
+    .popup-table td { padding: 2px 0; vertical-align: top; }
+    .popup-table td:first-child { color: #57606a; padding-right: 10px; white-space: nowrap; }
+    .popup-table td:last-child { font-weight: 500; text-align: right; }
+  </style>
+</head>
+<body>
+  <div class="panel">
+    <strong id="status">正在加载 relays_full.json...</strong>
+    <input type="text" id="searchInput" placeholder="搜索名称 / 网格 / 频率..." />
+    <label><input type="checkbox" id="toggleRoad" checked /> 路网注记</label>
+    <label><input type="checkbox" id="toggleLabel" checked /> 显示名称</label>
+    <button id="fitBtn">全景</button>
+    <button id="reloadBtn">刷新</button>
+  </div>
+  <div id="map"></div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script>
+    const map = L.map("map", { zoomControl: true }).setView([34.2, 108.9], 5);
+
+    // 高德卫星底图（GCJ-02 瓦片，免 Key）
+    const satelliteLayer = L.tileLayer(
+      "https://webst0{s}.is.autonavi.com/appmaptile?style=6&x={x}&y={y}&z={z}",
+      { subdomains: "1234", maxZoom: 18, attribution: "Satellite" }
+    ).addTo(map);
+
+    // 路网 + 中文注记
+    const roadLayer = L.tileLayer(
+      "https://webst0{s}.is.autonavi.com/appmaptile?style=8&x={x}&y={y}&z={z}",
+      { subdomains: "1234", maxZoom: 18 }
+    ).addTo(map);
+
+    const markerGroup = L.layerGroup().addTo(map);
+    const statusEl = document.getElementById("status");
+    const searchInput = document.getElementById("searchInput");
+    const toggleRoad = document.getElementById("toggleRoad");
+    const toggleLabel = document.getElementById("toggleLabel");
+
+    let allRelays = [];
+    let currentBounds = [];
+
+    function cleanName(name) {
+      if (!name) return "未命名中继";
+      return String(name).replace(/^🇨🇳\s*/, "").replace(/\s*#.*$/, "").trim() || "未命名中继";
+    }
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function formatCoord(wgs84) {
+      if (!Array.isArray(wgs84) || wgs84.length !== 2) return "-";
+      const [lon, lat] = wgs84;
+      const latStr = `${Math.abs(lat).toFixed(4)}°${lat >= 0 ? "N" : "S"}`;
+      const lonStr = `${Math.abs(lon).toFixed(4)}°${lon >= 0 ? "E" : "W"}`;
+      return `${latStr}, ${lonStr}`;
+    }
+
+    function buildPopup(r, displayName) {
+      const rows = [
+        ["网格 (Grid)", r.grid || "-"],
+        ["坐标 (WGS-84)", formatCoord(r.wgs84)],
+        ["下行频率", r.downlink_mhz ? `${r.downlink_mhz} MHz` : "-"],
+        ["上行频率", r.uplink_mhz ? `${r.uplink_mhz} MHz` : "-"],
+        ["频差 / OFFSET", r.offset || "-"],
+        ["发射 CTCSS", r.tx_ctcss ? `${r.tx_ctcss} Hz` : "-"],
+        ["接收 CTCSS", r.rx_ctcss ? `${r.rx_ctcss} Hz` : "-"]
+      ];
+      const trs = rows
+        .map(([k, v]) => `<tr><td>${k}</td><td>${escapeHtml(v)}</td></tr>`)
+        .join("");
+      return `<div class="popup-box"><div class="popup-title">${escapeHtml(displayName)}</div><table class="popup-table">${trs}</table></div>`;
+    }
+
+    function renderRelays(fitView = false) {
+      markerGroup.clearLayers();
+      const kw = searchInput.value.trim().toLowerCase();
+      const showLabel = toggleLabel.checked;
+      const bounds = [];
+
+      for (const r of allRelays) {
+        if (!Array.isArray(r.gcj02) || r.gcj02.length !== 2) continue;
+
+        const displayName = cleanName(r.name);
+        if (kw) {
+          const haystack = [
+            displayName,
+            r.grid || "",
+            r.uplink_mhz || "",
+            r.downlink_mhz || ""
+          ].join(" ").toLowerCase();
+          if (!haystack.includes(kw)) continue;
+        }
+
+        const [lng, lat] = r.gcj02; // JSON 为 [lon, lat]，Leaflet 为 [lat, lng]
+        const marker = L.circleMarker([lat, lng], {
+          radius: 6,
+          color: "#ffffff",
+          weight: 1.5,
+          fillColor: "#ff6b35",
+          fillOpacity: 0.92
+        });
+
+        if (showLabel) {
+          marker.bindTooltip(displayName, {
+            permanent: true,
+            direction: "top",
+            offset: [0, -6],
+            className: "relay-tip"
+          });
+        }
+
+        marker.bindPopup(buildPopup(r, displayName));
+        marker.addTo(markerGroup);
+        bounds.push([lat, lng]);
+      }
+
+      currentBounds = bounds;
+      statusEl.textContent = `中继台: ${bounds.length} / ${allRelays.length}`;
+      if (fitView && bounds.length > 0) {
+        map.fitBounds(bounds, { padding: [40, 40], maxZoom: 12 });
+      }
+    }
+
+    async function loadData(fitView = true) {
+      try {
+        statusEl.textContent = "加载中...";
+        const res = await fetch(`./relays_full.json?t=${Date.now()}`);
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        allRelays = await res.json();
+        renderRelays(fitView);
+      } catch (err) {
+        statusEl.textContent = `加载失败: ${err.message}`;
+      }
+    }
+
+    toggleRoad.addEventListener("change", () => {
+      if (toggleRoad.checked) roadLayer.addTo(map);
+      else map.removeLayer(roadLayer);
+    });
+
+    toggleLabel.addEventListener("change", () => renderRelays(false));
+    searchInput.addEventListener("input", () => renderRelays(false));
+    searchInput.addEventListener("keydown", (e) => {
+      if (e.key === "Enter" && currentBounds.length > 0) {
+        map.fitBounds(currentBounds, { padding: [50, 50], maxZoom: 12 });
+      }
+    });
+    document.getElementById("fitBtn").addEventListener("click", () => {
+      if (currentBounds.length > 0) {
+        map.fitBounds(currentBounds, { padding: [40, 40], maxZoom: 12 });
+      }
+    });
+    document.getElementById("reloadBtn").addEventListener("click", () => loadData(true));
+
+    loadData(true);
+  </script>
+</body>
+</html>

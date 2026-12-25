@@ -1,0 +1,8489 @@
+[
+  {
+    "id": 2,
+    "name": "BY8ES #2 70cm FM CN",
+    "grid": "OM20aq",
+    "wgs84": [
+      104.0728,
+      30.6751
+    ],
+    "gcj02": [
+      104.07532,
+      30.672695
+    ],
+    "uplink_mhz": "430.2250",
+    "downlink_mhz": "439.2250",
+    "offset": "+9.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/2"
+  },
+  {
+    "id": 4,
+    "name": "大邑县应急通信 #4 70cm FM CN",
+    "grid": "OM10sn",
+    "wgs84": [
+      103.5251,
+      30.5775
+    ],
+    "gcj02": [
+      103.527192,
+      30.574803
+    ],
+    "uplink_mhz": "431.4875",
+    "downlink_mhz": "438.9375",
+    "offset": "+7.4500 MHz",
+    "tx_ctcss": "79.4",
+    "rx_ctcss": "79.4",
+    "url": "https://www.qso.cc/zh-CN/relays/4"
+  },
+  {
+    "id": 5,
+    "name": "都江堰市无线电协会 #5 70cm FM CN",
+    "grid": "OM11ta",
+    "wgs84": [
+      103.6232,
+      31.001
+    ],
+    "gcj02": [
+      103.625235,
+      30.998422
+    ],
+    "uplink_mhz": "431.1125",
+    "downlink_mhz": "439.1250",
+    "offset": "+8.0125 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": "88.5",
+    "url": "https://www.qso.cc/zh-CN/relays/5"
+  },
+  {
+    "id": 6,
+    "name": "眉山高山中继 #6 70cm FM CN",
+    "grid": "OM10se",
+    "wgs84": [
+      103.56,
+      30.1901
+    ],
+    "gcj02": [
+      103.562,
+      30.187255
+    ],
+    "uplink_mhz": "430.9375",
+    "downlink_mhz": "439.9375",
+    "offset": "+9.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/6"
+  },
+  {
+    "id": 7,
+    "name": "轿顶山中继（雅安） #7 70cm FM CN",
+    "grid": "OL19kk",
+    "wgs84": [
+      102.8641,
+      29.4214
+    ],
+    "gcj02": [
+      102.865617,
+      29.418423
+    ],
+    "uplink_mhz": "439.8750",
+    "downlink_mhz": "430.2900",
+    "offset": "-9.5850 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/7"
+  },
+  {
+    "id": 8,
+    "name": "资阳 #8 70cm FM CN",
+    "grid": "OM20hd",
+    "wgs84": [
+      104.6144,
+      30.1279
+    ],
+    "gcj02": [
+      104.616778,
+      30.12504
+    ],
+    "uplink_mhz": "431.6625",
+    "downlink_mhz": "439.6625",
+    "offset": "+8.0000 MHz",
+    "tx_ctcss": "82.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/8"
+  },
+  {
+    "id": 10,
+    "name": "大邑高山中继 #10 70cm FM CN",
+    "grid": "OM10qp",
+    "wgs84": [
+      103.4131,
+      30.6617
+    ],
+    "gcj02": [
+      103.415436,
+      30.659292
+    ],
+    "uplink_mhz": "430.4625",
+    "downlink_mhz": "438.8625",
+    "offset": "+8.4000 MHz",
+    "tx_ctcss": "79.7",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/10"
+  },
+  {
+    "id": 11,
+    "name": "哈尔滨775 #11 70cm FM CN",
+    "grid": "PN35ht",
+    "wgs84": [
+      126.5848,
+      45.8123
+    ],
+    "gcj02": [
+      126.590725,
+      45.814199
+    ],
+    "uplink_mhz": "434.7750",
+    "downlink_mhz": "439.7750",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": "79.7",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/11"
+  },
+  {
+    "id": 12,
+    "name": "鸡西DMR测试 #12 70cm DMR CN",
+    "grid": "PN55lh",
+    "wgs84": [
+      130.9675,
+      45.2989
+    ],
+    "gcj02": [
+      130.974949,
+      45.30106
+    ],
+    "uplink_mhz": "430.8500",
+    "downlink_mhz": "438.8500",
+    "offset": "+8.0000 MHz",
+    "tx_ctcss": null,
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/12"
+  },
+  {
+    "id": 13,
+    "name": "M北林（主用） #13 70cm FM CN",
+    "grid": "PN36lo",
+    "wgs84": [
+      126.9893,
+      46.6217
+    ],
+    "gcj02": [
+      126.995713,
+      46.62365
+    ],
+    "uplink_mhz": "432.7500",
+    "downlink_mhz": "439.7500",
+    "offset": "+7.0000 MHz",
+    "tx_ctcss": "71.9",
+    "rx_ctcss": "71.9",
+    "url": "https://www.qso.cc/zh-CN/relays/13"
+  },
+  {
+    "id": 14,
+    "name": "磐石高山中继 #14 70cm FM CN",
+    "grid": "PN32aw",
+    "wgs84": [
+      126.0045,
+      42.9516
+    ],
+    "gcj02": [
+      126.010511,
+      42.954032
+    ],
+    "uplink_mhz": "434.9500",
+    "downlink_mhz": "439.9500",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": "88.5",
+    "url": "https://www.qso.cc/zh-CN/relays/14"
+  },
+  {
+    "id": 16,
+    "name": "蒲江 #16 70cm FM CN",
+    "grid": "OM10tf",
+    "wgs84": [
+      103.6306,
+      30.231
+    ],
+    "gcj02": [
+      103.632616,
+      30.228147
+    ],
+    "uplink_mhz": "430.8250",
+    "downlink_mhz": "439.8250",
+    "offset": "+9.0000 MHz",
+    "tx_ctcss": null,
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/16"
+  },
+  {
+    "id": 17,
+    "name": "邛崃市业余无线电协会 #17 70cm FM CN",
+    "grid": "OM10ok",
+    "wgs84": [
+      103.1914,
+      30.4493
+    ],
+    "gcj02": [
+      103.193439,
+      30.446693
+    ],
+    "uplink_mhz": "431.2250",
+    "downlink_mhz": "439.2250",
+    "offset": "+8.0000 MHz",
+    "tx_ctcss": null,
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/17"
+  },
+  {
+    "id": 18,
+    "name": "真心公益救援队 #18 70cm FM CN",
+    "grid": "OM10ok",
+    "wgs84": [
+      103.1911,
+      30.4478
+    ],
+    "gcj02": [
+      103.193139,
+      30.445193
+    ],
+    "uplink_mhz": "430.9950",
+    "downlink_mhz": "439.9950",
+    "offset": "+9.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/18"
+  },
+  {
+    "id": 19,
+    "name": "雅安市无线电协会 #19 70cm FM CN",
+    "grid": "OM10mb",
+    "wgs84": [
+      103.0654,
+      30.0731
+    ],
+    "gcj02": [
+      103.067449,
+      30.070562
+    ],
+    "uplink_mhz": "434.1750",
+    "downlink_mhz": "439.1750",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/19"
+  },
+  {
+    "id": 20,
+    "name": "芦山县中继 #20 70cm FM CN",
+    "grid": "OM10ld",
+    "wgs84": [
+      102.9236,
+      30.1512
+    ],
+    "gcj02": [
+      102.925162,
+      30.148324
+    ],
+    "uplink_mhz": "434.2000",
+    "downlink_mhz": "439.2000",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/20"
+  },
+  {
+    "id": 22,
+    "name": "天府新区无线电 #22 70cm FM CN",
+    "grid": "OM20cj",
+    "wgs84": [
+      104.2365,
+      30.396
+    ],
+    "gcj02": [
+      104.238861,
+      30.39334
+    ],
+    "uplink_mhz": "434.1875",
+    "downlink_mhz": "439.7750",
+    "offset": "+5.5875 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/22"
+  },
+  {
+    "id": 23,
+    "name": "崇州业余无线电 #23 70cm FM CN",
+    "grid": "OM10up",
+    "wgs84": [
+      103.6891,
+      30.6365
+    ],
+    "gcj02": [
+      103.691268,
+      30.63384
+    ],
+    "uplink_mhz": "430.8500",
+    "downlink_mhz": "439.0250",
+    "offset": "+8.1750 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/23"
+  },
+  {
+    "id": 25,
+    "name": "新津业余无线电 #25 70cm FM CN",
+    "grid": "OM10vi",
+    "wgs84": [
+      103.809,
+      30.3662
+    ],
+    "gcj02": [
+      103.81119,
+      30.363467
+    ],
+    "uplink_mhz": "431.4250",
+    "downlink_mhz": "439.4750",
+    "offset": "+8.0500 MHz",
+    "tx_ctcss": null,
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/25"
+  },
+  {
+    "id": 26,
+    "name": "眉山业余 #26 70cm FM CN",
+    "grid": "OM10wa",
+    "wgs84": [
+      103.8569,
+      30.0214
+    ],
+    "gcj02": [
+      103.858985,
+      30.018565
+    ],
+    "uplink_mhz": "430.9250",
+    "downlink_mhz": "438.4250",
+    "offset": "+7.5000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/26"
+  },
+  {
+    "id": 28,
+    "name": "邛崃业余无线电爱好者 #28 70cm FM CN",
+    "grid": "OM10qk",
+    "wgs84": [
+      103.4145,
+      30.4185
+    ],
+    "gcj02": [
+      103.416825,
+      30.416012
+    ],
+    "uplink_mhz": "430.7750",
+    "downlink_mhz": "438.8750",
+    "offset": "+8.1000 MHz",
+    "tx_ctcss": "85.4",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/28"
+  },
+  {
+    "id": 31,
+    "name": "BR3IO #31 2m FM CN",
+    "grid": "ON30qr",
+    "wgs84": [
+      107.3999,
+      40.731
+    ],
+    "gcj02": [
+      107.405503,
+      40.732443
+    ],
+    "uplink_mhz": "144.3750",
+    "downlink_mhz": "147.9750",
+    "offset": "+3.6000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/31"
+  },
+  {
+    "id": 32,
+    "name": "石家庄业余无线电 #32 70cm FM CN",
+    "grid": "OM78gb",
+    "wgs84": [
+      114.5126,
+      38.0477
+    ],
+    "gcj02": [
+      114.518583,
+      38.048325
+    ],
+    "uplink_mhz": "436.5500",
+    "downlink_mhz": "439.9500",
+    "offset": "+3.4000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/32"
+  },
+  {
+    "id": 33,
+    "name": "海港开发区 #33 70cm FM CN",
+    "grid": "OM99rw",
+    "wgs84": [
+      119.4457,
+      39.9364
+    ],
+    "gcj02": [
+      119.451974,
+      39.937832
+    ],
+    "uplink_mhz": "431.6750",
+    "downlink_mhz": "439.6750",
+    "offset": "+8.0000 MHz",
+    "tx_ctcss": null,
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/33"
+  },
+  {
+    "id": 34,
+    "name": "古冶 #34 70cm FM CN",
+    "grid": "OM99fr",
+    "wgs84": [
+      118.4533,
+      39.7159
+    ],
+    "gcj02": [
+      118.459545,
+      39.717277
+    ],
+    "uplink_mhz": "431.4550",
+    "downlink_mhz": "439.4550",
+    "offset": "+8.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": "88.5",
+    "url": "https://www.qso.cc/zh-CN/relays/34"
+  },
+  {
+    "id": 35,
+    "name": "广州 #35 70cm FM CN",
+    "grid": "OL63pd",
+    "wgs84": [
+      113.26,
+      23.1314
+    ],
+    "gcj02": [
+      113.265327,
+      23.128722
+    ],
+    "uplink_mhz": "434.6500",
+    "downlink_mhz": "438.6500",
+    "offset": "+4.0000 MHz",
+    "tx_ctcss": null,
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/35"
+  },
+  {
+    "id": 36,
+    "name": "BR3IYV #36 70cm FM CN",
+    "grid": "ON92lg",
+    "wgs84": [
+      118.9249,
+      42.2889
+    ],
+    "gcj02": [
+      118.931091,
+      42.290841
+    ],
+    "uplink_mhz": "434.5500",
+    "downlink_mhz": "439.6000",
+    "offset": "+5.0500 MHz",
+    "tx_ctcss": "103.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/36"
+  },
+  {
+    "id": 37,
+    "name": "小店区 #37 70cm FM CN",
+    "grid": "OM67gr",
+    "wgs84": [
+      112.5596,
+      37.7357
+    ],
+    "gcj02": [
+      112.56586,
+      37.736222
+    ],
+    "uplink_mhz": "432.9125",
+    "downlink_mhz": "439.1625",
+    "offset": "+6.2500 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/37"
+  },
+  {
+    "id": 38,
+    "name": "BY3TY #38 70cm FM CN",
+    "grid": "OM67gv",
+    "wgs84": [
+      112.5523,
+      37.8797
+    ],
+    "gcj02": [
+      112.558592,
+      37.880217
+    ],
+    "uplink_mhz": "434.8750",
+    "downlink_mhz": "439.8750",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/38"
+  },
+  {
+    "id": 39,
+    "name": "清徐无线电 #39 70cm FM CN",
+    "grid": "OM67eo",
+    "wgs84": [
+      112.352,
+      37.6065
+    ],
+    "gcj02": [
+      112.358601,
+      37.607308
+    ],
+    "uplink_mhz": "432.6500",
+    "downlink_mhz": "439.7500",
+    "offset": "+7.1000 MHz",
+    "tx_ctcss": null,
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/39"
+  },
+  {
+    "id": 40,
+    "name": "大同 #40 70cm FM CN",
+    "grid": "ON60ob",
+    "wgs84": [
+      113.2169,
+      40.069
+    ],
+    "gcj02": [
+      113.223874,
+      40.070174
+    ],
+    "uplink_mhz": "433.5000",
+    "downlink_mhz": "438.5000",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/40"
+  },
+  {
+    "id": 41,
+    "name": "大同900 #41 70cm FM CN",
+    "grid": "ON60pb",
+    "wgs84": [
+      113.2938,
+      40.0742
+    ],
+    "gcj02": [
+      113.300803,
+      40.07539
+    ],
+    "uplink_mhz": "433.9000",
+    "downlink_mhz": "438.9000",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/41"
+  },
+  {
+    "id": 42,
+    "name": "晋中 #42 70cm FM CN",
+    "grid": "OM67iq",
+    "wgs84": [
+      112.7456,
+      37.687
+    ],
+    "gcj02": [
+      112.75209,
+      37.68768
+    ],
+    "uplink_mhz": "431.9375",
+    "downlink_mhz": "436.7375",
+    "offset": "+4.8000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/42"
+  },
+  {
+    "id": 43,
+    "name": "介休无线电应急大队 #43 70cm FM CN",
+    "grid": "OM57wb",
+    "wgs84": [
+      111.9052,
+      37.048
+    ],
+    "gcj02": [
+      111.911406,
+      37.048239
+    ],
+    "uplink_mhz": "431.7370",
+    "downlink_mhz": "436.7370",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/43"
+  },
+  {
+    "id": 46,
+    "name": "兰州无线电 #46 70cm FM CN",
+    "grid": "OM16vb",
+    "wgs84": [
+      103.8317,
+      36.0617
+    ],
+    "gcj02": [
+      103.834109,
+      36.061378
+    ],
+    "uplink_mhz": "433.5000",
+    "downlink_mhz": "439.5000",
+    "offset": "+6.0000 MHz",
+    "tx_ctcss": "113.8",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/46"
+  },
+  {
+    "id": 47,
+    "name": "天水无线电 #47 70cm FM CN",
+    "grid": "OM24un",
+    "wgs84": [
+      105.7209,
+      34.5822
+    ],
+    "gcj02": [
+      105.72483,
+      34.580879
+    ],
+    "uplink_mhz": "433.1750",
+    "downlink_mhz": "438.1750",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/47"
+  },
+  {
+    "id": 48,
+    "name": "嘉峪关无线电 #48 70cm FM CN",
+    "grid": "NM99ds",
+    "wgs84": [
+      98.2891,
+      39.7711
+    ],
+    "gcj02": [
+      98.289699,
+      39.771932
+    ],
+    "uplink_mhz": "430.8500",
+    "downlink_mhz": "439.8500",
+    "offset": "+9.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/48"
+  },
+  {
+    "id": 49,
+    "name": "金昌无线电 #49 70cm FM CN",
+    "grid": "OM18bl",
+    "wgs84": [
+      102.1228,
+      38.4985
+    ],
+    "gcj02": [
+      102.124944,
+      38.499041
+    ],
+    "uplink_mhz": "431.3250",
+    "downlink_mhz": "438.3250",
+    "offset": "+7.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/49"
+  },
+  {
+    "id": 50,
+    "name": "永昌无线电 #50 70cm FM CN",
+    "grid": "OM08xg",
+    "wgs84": [
+      101.9687,
+      38.2693
+    ],
+    "gcj02": [
+      101.970552,
+      38.26957
+    ],
+    "uplink_mhz": "432.3250",
+    "downlink_mhz": "439.3250",
+    "offset": "+7.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/50"
+  },
+  {
+    "id": 51,
+    "name": "BR9GD #51 70cm FM CN",
+    "grid": "OM26bn",
+    "wgs84": [
+      104.1123,
+      36.5877
+    ],
+    "gcj02": [
+      104.115147,
+      36.587841
+    ],
+    "uplink_mhz": "432.5875",
+    "downlink_mhz": "439.5875",
+    "offset": "+7.0000 MHz",
+    "tx_ctcss": "131.8",
+    "rx_ctcss": "131.8",
+    "url": "https://www.qso.cc/zh-CN/relays/51"
+  },
+  {
+    "id": 52,
+    "name": "酒泉市肃州区无线电 #52 70cm FM CN",
+    "grid": "NM99gr",
+    "wgs84": [
+      98.507,
+      39.7441
+    ],
+    "gcj02": [
+      98.507591,
+      39.744886
+    ],
+    "uplink_mhz": "431.3900",
+    "downlink_mhz": "439.3900",
+    "offset": "+8.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/52"
+  },
+  {
+    "id": 58,
+    "name": "华亭无线电 #58 70cm FM CN",
+    "grid": "OM35hf",
+    "wgs84": [
+      106.6493,
+      35.2183
+    ],
+    "gcj02": [
+      106.653453,
+      35.217531
+    ],
+    "uplink_mhz": "439.6000",
+    "downlink_mhz": "430.6000",
+    "offset": "-9.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/58"
+  },
+  {
+    "id": 59,
+    "name": "庆阳无线电 #59 70cm FM CN",
+    "grid": "OM35tr",
+    "wgs84": [
+      107.6277,
+      35.7392
+    ],
+    "gcj02": [
+      107.632419,
+      35.738794
+    ],
+    "uplink_mhz": "433.5000",
+    "downlink_mhz": "439.5000",
+    "offset": "+6.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/59"
+  },
+  {
+    "id": 60,
+    "name": "银川市金凤区 #60 70cm FM CN",
+    "grid": "OM38cl",
+    "wgs84": [
+      106.2371,
+      38.4729
+    ],
+    "gcj02": [
+      106.241495,
+      38.473354
+    ],
+    "uplink_mhz": "431.5500",
+    "downlink_mhz": "439.5500",
+    "offset": "+8.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/60"
+  },
+  {
+    "id": 61,
+    "name": "惠农区无线电 #61 70cm FM CN",
+    "grid": "OM39jf",
+    "wgs84": [
+      106.7766,
+      39.2383
+    ],
+    "gcj02": [
+      106.781335,
+      39.23911
+    ],
+    "uplink_mhz": "431.6750",
+    "downlink_mhz": "439.6750",
+    "offset": "+8.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/61"
+  },
+  {
+    "id": 62,
+    "name": "石嘴山DMR #62 70cm FM CN",
+    "grid": "OM38ex",
+    "wgs84": [
+      106.3795,
+      38.9833
+    ],
+    "gcj02": [
+      106.384206,
+      38.984138
+    ],
+    "uplink_mhz": "430.1000",
+    "downlink_mhz": "439.1000",
+    "offset": "+9.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/62"
+  },
+  {
+    "id": 63,
+    "name": "吴忠无线电 #63 70cm FM CN",
+    "grid": "OM37kq",
+    "wgs84": [
+      106.8661,
+      37.6788
+    ],
+    "gcj02": [
+      106.870584,
+      37.679199
+    ],
+    "uplink_mhz": "438.5000",
+    "downlink_mhz": "430.4500",
+    "offset": "-8.0500 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/63"
+  },
+  {
+    "id": 64,
+    "name": "吴忠牛首山 #64 70cm FM CN",
+    "grid": "OM37as",
+    "wgs84": [
+      106.0637,
+      37.7504
+    ],
+    "gcj02": [
+      106.06819,
+      37.751096
+    ],
+    "uplink_mhz": "430.0900",
+    "downlink_mhz": "439.9900",
+    "offset": "+9.9000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/64"
+  },
+  {
+    "id": 65,
+    "name": "六盘山 #65 2m FM CN",
+    "grid": "OM36ca",
+    "wgs84": [
+      106.2238,
+      36.0238
+    ],
+    "gcj02": [
+      106.228005,
+      36.023629
+    ],
+    "uplink_mhz": "144.1500",
+    "downlink_mhz": "147.9500",
+    "offset": "+3.8000 MHz",
+    "tx_ctcss": null,
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/65"
+  },
+  {
+    "id": 66,
+    "name": "海原县无线电 #66 70cm FM CN",
+    "grid": "OM26tn",
+    "wgs84": [
+      105.6397,
+      36.5654
+    ],
+    "gcj02": [
+      105.643564,
+      36.565227
+    ],
+    "uplink_mhz": "430.6000",
+    "downlink_mhz": "439.6000",
+    "offset": "+9.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/66"
+  },
+  {
+    "id": 67,
+    "name": "中卫DMR #67 70cm DMR CN",
+    "grid": "OM27ol",
+    "wgs84": [
+      105.193,
+      37.4997
+    ],
+    "gcj02": [
+      105.196771,
+      37.500261
+    ],
+    "uplink_mhz": "434.9000",
+    "downlink_mhz": "439.9000",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/67"
+  },
+  {
+    "id": 68,
+    "name": "茶卡无线电 #68 70cm FM CN",
+    "grid": "NM96ms",
+    "wgs84": [
+      99.0759,
+      36.7595
+    ],
+    "gcj02": [
+      99.077117,
+      36.759643
+    ],
+    "uplink_mhz": "431.6500",
+    "downlink_mhz": "439.6500",
+    "offset": "+8.0000 MHz",
+    "tx_ctcss": "79.7",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/68"
+  },
+  {
+    "id": 69,
+    "name": "德令哈 #69 70cm FM CN",
+    "grid": "NM87qi",
+    "wgs84": [
+      97.36,
+      37.369
+    ],
+    "gcj02": [
+      97.360783,
+      37.369463
+    ],
+    "uplink_mhz": "431.6500",
+    "downlink_mhz": "439.6500",
+    "offset": "+8.0000 MHz",
+    "tx_ctcss": "79.7",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/69"
+  },
+  {
+    "id": 70,
+    "name": "格尔木 #70 70cm FM CN",
+    "grid": "NM76kj",
+    "wgs84": [
+      94.9024,
+      36.4029
+    ],
+    "gcj02": [
+      94.903287,
+      36.402417
+    ],
+    "uplink_mhz": "433.5500",
+    "downlink_mhz": "438.5500",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/70"
+  },
+  {
+    "id": 71,
+    "name": "格尔木 #71 70cm FM CN",
+    "grid": "NM76kk",
+    "wgs84": [
+      94.9113,
+      36.4252
+    ],
+    "gcj02": [
+      94.912192,
+      36.424728
+    ],
+    "uplink_mhz": "432.6500",
+    "downlink_mhz": "437.6500",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": "79.7",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/71"
+  },
+  {
+    "id": 72,
+    "name": "BR9SB #72 70cm FM CN",
+    "grid": "OM06sp",
+    "wgs84": [
+      101.5416,
+      36.636
+    ],
+    "gcj02": [
+      101.543431,
+      36.635823
+    ],
+    "uplink_mhz": "433.5500",
+    "downlink_mhz": "438.5500",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/72"
+  },
+  {
+    "id": 73,
+    "name": "西宁北 #73 70cm FM CN",
+    "grid": "OM06vp",
+    "wgs84": [
+      101.8042,
+      36.6351
+    ],
+    "gcj02": [
+      101.806082,
+      36.634993
+    ],
+    "uplink_mhz": "433.5500",
+    "downlink_mhz": "438.5500",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": "94.8",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/73"
+  },
+  {
+    "id": 74,
+    "name": "BR9UN #74 70cm FM CN",
+    "grid": "OM06wp",
+    "wgs84": [
+      101.8376,
+      36.6263
+    ],
+    "gcj02": [
+      101.839396,
+      36.626127
+    ],
+    "uplink_mhz": "431.6500",
+    "downlink_mhz": "439.6500",
+    "offset": "+8.0000 MHz",
+    "tx_ctcss": "79.9",
+    "rx_ctcss": "79.9",
+    "url": "https://www.qso.cc/zh-CN/relays/74"
+  },
+  {
+    "id": 75,
+    "name": "西安业余无线电 #75 70cm CN",
+    "grid": "OM44lf",
+    "wgs84": [
+      108.9561,
+      34.2153
+    ],
+    "gcj02": [
+      108.960795,
+      34.213724
+    ],
+    "uplink_mhz": "439.9000",
+    "downlink_mhz": "431.6750",
+    "offset": "-8.2250 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/75"
+  },
+  {
+    "id": 76,
+    "name": "北五台 #76 70cm FM CN",
+    "grid": "OM33xj",
+    "wgs84": [
+      107.9301,
+      33.4048
+    ],
+    "gcj02": [
+      107.934576,
+      33.40291
+    ],
+    "uplink_mhz": "431.6500",
+    "downlink_mhz": "439.6500",
+    "offset": "+8.0000 MHz",
+    "tx_ctcss": "79.7",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/76"
+  },
+  {
+    "id": 78,
+    "name": "铜川无线电 #78 70cm FM CN",
+    "grid": "OM44lv",
+    "wgs84": [
+      108.9404,
+      34.8978
+    ],
+    "gcj02": [
+      108.945103,
+      34.896708
+    ],
+    "uplink_mhz": "432.7750",
+    "downlink_mhz": "439.7750",
+    "offset": "+7.0000 MHz",
+    "tx_ctcss": null,
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/78"
+  },
+  {
+    "id": 79,
+    "name": "铜川新区 #79 70cm FM CN",
+    "grid": "OM44lu",
+    "wgs84": [
+      108.9615,
+      34.8677
+    ],
+    "gcj02": [
+      108.966268,
+      34.866619
+    ],
+    "uplink_mhz": "432.7750",
+    "downlink_mhz": "439.7750",
+    "offset": "+7.0000 MHz",
+    "tx_ctcss": null,
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/79"
+  },
+  {
+    "id": 81,
+    "name": "BR9CC #81 70cm FM CN",
+    "grid": "OM34xh",
+    "wgs84": [
+      108.0,
+      34.3005
+    ],
+    "gcj02": [
+      108.004725,
+      34.299062
+    ],
+    "uplink_mhz": "431.6000",
+    "downlink_mhz": "439.9750",
+    "offset": "+8.3750 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/81"
+  },
+  {
+    "id": 82,
+    "name": "BR9AD #82 70cm FM CN",
+    "grid": "OM44sm",
+    "wgs84": [
+      109.505,
+      34.5013
+    ],
+    "gcj02": [
+      109.510159,
+      34.499988
+    ],
+    "uplink_mhz": "430.5250",
+    "downlink_mhz": "438.5250",
+    "offset": "+8.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/82"
+  },
+  {
+    "id": 83,
+    "name": "富平县 #83 70cm FM CN",
+    "grid": "OM44os",
+    "wgs84": [
+      109.1751,
+      34.7521
+    ],
+    "gcj02": [
+      109.18024,
+      34.7511
+    ],
+    "uplink_mhz": "430.3000",
+    "downlink_mhz": "438.3000",
+    "offset": "+8.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/83"
+  },
+  {
+    "id": 84,
+    "name": "汉中业余无线电协会 #84 70cm FM CN",
+    "grid": "OM33mb",
+    "wgs84": [
+      107.0189,
+      33.0695
+    ],
+    "gcj02": [
+      107.023404,
+      33.067602
+    ],
+    "uplink_mhz": "433.1100",
+    "downlink_mhz": "438.1100",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": null,
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/84"
+  },
+  {
+    "id": 86,
+    "name": "汉中业余无线电 #86 70cm FM CN",
+    "grid": "OM33mc",
+    "wgs84": [
+      107.0193,
+      33.0907
+    ],
+    "gcj02": [
+      107.023807,
+      33.088818
+    ],
+    "uplink_mhz": "431.9750",
+    "downlink_mhz": "438.9750",
+    "offset": "+7.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/86"
+  },
+  {
+    "id": 87,
+    "name": "西乡县 #87 70cm FM CN",
+    "grid": "OM32vx",
+    "wgs84": [
+      107.762,
+      32.9851
+    ],
+    "gcj02": [
+      107.766682,
+      32.983097
+    ],
+    "uplink_mhz": "433.5000",
+    "downlink_mhz": "439.0500",
+    "offset": "+5.5500 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": "88.5",
+    "url": "https://www.qso.cc/zh-CN/relays/87"
+  },
+  {
+    "id": 88,
+    "name": "安康业余中继 #88 70cm FM CN",
+    "grid": "OM42mq",
+    "wgs84": [
+      109.0245,
+      32.6869
+    ],
+    "gcj02": [
+      109.029347,
+      32.684818
+    ],
+    "uplink_mhz": "431.8875",
+    "downlink_mhz": "439.3875",
+    "offset": "+7.5000 MHz",
+    "tx_ctcss": "91.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/88"
+  },
+  {
+    "id": 89,
+    "name": "安康蓝天救援 #89 70cm FM CN",
+    "grid": "OM42lr",
+    "wgs84": [
+      108.9937,
+      32.7231
+    ],
+    "gcj02": [
+      108.998422,
+      32.720943
+    ],
+    "uplink_mhz": "431.2250",
+    "downlink_mhz": "438.7250",
+    "offset": "+7.5000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/89"
+  },
+  {
+    "id": 90,
+    "name": "商洛业余无线电 #90 70cm FM CN",
+    "grid": "OM43xu",
+    "wgs84": [
+      109.9354,
+      33.872
+    ],
+    "gcj02": [
+      109.940379,
+      33.870316
+    ],
+    "uplink_mhz": "432.0750",
+    "downlink_mhz": "439.0750",
+    "offset": "+7.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": "88.5",
+    "url": "https://www.qso.cc/zh-CN/relays/90"
+  },
+  {
+    "id": 91,
+    "name": "富县雷霆救援 #91 70cm FM CN",
+    "grid": "OM45qx",
+    "wgs84": [
+      109.3743,
+      35.9877
+    ],
+    "gcj02": [
+      109.379768,
+      35.987738
+    ],
+    "uplink_mhz": "433.5000",
+    "downlink_mhz": "439.5000",
+    "offset": "+6.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/91"
+  },
+  {
+    "id": 92,
+    "name": "郫都区协会中继 #92 70cm FM CN",
+    "grid": "OM10wt",
+    "wgs84": [
+      103.8915,
+      30.8027
+    ],
+    "gcj02": [
+      103.893581,
+      30.800003
+    ],
+    "uplink_mhz": "430.5000",
+    "downlink_mhz": "439.5000",
+    "offset": "+9.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/92"
+  },
+  {
+    "id": 93,
+    "name": "彭州中继 #93 70cm FM CN",
+    "grid": "OM10xx",
+    "wgs84": [
+      103.9589,
+      30.9985
+    ],
+    "gcj02": [
+      103.96108,
+      30.995982
+    ],
+    "uplink_mhz": "431.9500",
+    "downlink_mhz": "439.9500",
+    "offset": "+8.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/93"
+  },
+  {
+    "id": 94,
+    "name": "羽林俱乐部中继 #94 70cm FM CN",
+    "grid": "OM20en",
+    "wgs84": [
+      104.335,
+      30.5449
+    ],
+    "gcj02": [
+      104.33753,
+      30.542384
+    ],
+    "uplink_mhz": "431.5125",
+    "downlink_mhz": "439.7000",
+    "offset": "+8.1875 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/94"
+  },
+  {
+    "id": 95,
+    "name": "车行周刊俱乐部中继 #95 70cm FM CN",
+    "grid": "OM20eo",
+    "wgs84": [
+      104.3867,
+      30.5943
+    ],
+    "gcj02": [
+      104.389345,
+      30.591875
+    ],
+    "uplink_mhz": "430.8125",
+    "downlink_mhz": "439.8000",
+    "offset": "+8.9875 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/95"
+  },
+  {
+    "id": 97,
+    "name": "浪卡子县无线电 #97 70cm FM CN",
+    "grid": "NL58ex",
+    "wgs84": [
+      90.3963,
+      28.9714
+    ],
+    "gcj02": [
+      90.397984,
+      28.968291
+    ],
+    "uplink_mhz": "431.5200",
+    "downlink_mhz": "439.5200",
+    "offset": "+8.0000 MHz",
+    "tx_ctcss": "118.8",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/97"
+  },
+  {
+    "id": 98,
+    "name": "高雄市业余无线电 #98 2m FM CN",
+    "grid": "PL02dp",
+    "wgs84": [
+      120.282,
+      22.6442
+    ],
+    "gcj02": [
+      120.285926,
+      22.64141
+    ],
+    "uplink_mhz": "144.9000",
+    "downlink_mhz": "145.9000",
+    "offset": "+1.0000 MHz",
+    "tx_ctcss": null,
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/98"
+  },
+  {
+    "id": 99,
+    "name": "四川省协会中继 #99 70cm FM CN",
+    "grid": "OM10oo",
+    "wgs84": [
+      103.1805,
+      30.6159
+    ],
+    "gcj02": [
+      103.18256,
+      30.613365
+    ],
+    "uplink_mhz": "431.2000",
+    "downlink_mhz": "439.2000",
+    "offset": "+8.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/99"
+  },
+  {
+    "id": 100,
+    "name": "宜宾市业余无线电中继 #100 70cm FM CN",
+    "grid": "OL28ht",
+    "wgs84": [
+      104.654,
+      28.8078
+    ],
+    "gcj02": [
+      104.656416,
+      28.804429
+    ],
+    "uplink_mhz": "439.9500",
+    "downlink_mhz": "430.9500",
+    "offset": "-9.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/100"
+  },
+  {
+    "id": 101,
+    "name": "广州市越秀金沙无线中继台 #101 70cm FM CN",
+    "grid": "OL63od",
+    "wgs84": [
+      113.2217,
+      23.1628
+    ],
+    "gcj02": [
+      113.227039,
+      23.160147
+    ],
+    "uplink_mhz": "430.7300",
+    "downlink_mhz": "439.7650",
+    "offset": "+9.0350 MHz",
+    "tx_ctcss": "82.5",
+    "rx_ctcss": "82.5",
+    "url": "https://www.qso.cc/zh-CN/relays/101"
+  },
+  {
+    "id": 102,
+    "name": "大崎山救援中继台 #102 70cm FM CN",
+    "grid": "OM70sk",
+    "wgs84": [
+      115.5212,
+      30.4459
+    ],
+    "gcj02": [
+      115.526446,
+      30.443346
+    ],
+    "uplink_mhz": "431.1500",
+    "downlink_mhz": "439.1500",
+    "offset": "+8.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/102"
+  },
+  {
+    "id": 103,
+    "name": "合肥数字0551组互联互通875 #103 70cm FM CN",
+    "grid": "OM81pu",
+    "wgs84": [
+      117.275,
+      31.8385
+    ],
+    "gcj02": [
+      117.280506,
+      31.8365
+    ],
+    "uplink_mhz": "431.1500",
+    "downlink_mhz": "439.1500",
+    "offset": "+8.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/103"
+  },
+  {
+    "id": 104,
+    "name": "合肥数字875 #104 70cm FM CN",
+    "grid": "OM81nv",
+    "wgs84": [
+      117.1559,
+      31.9075
+    ],
+    "gcj02": [
+      117.161491,
+      31.905597
+    ],
+    "uplink_mhz": "431.8750",
+    "downlink_mhz": "439.8750",
+    "offset": "+8.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/104"
+  },
+  {
+    "id": 105,
+    "name": "合肥数字675 #105 70cm FM CN",
+    "grid": "OM81nr",
+    "wgs84": [
+      117.1595,
+      31.7247
+    ],
+    "gcj02": [
+      117.165068,
+      31.722822
+    ],
+    "uplink_mhz": "431.6750",
+    "downlink_mhz": "439.6750",
+    "offset": "+8.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/105"
+  },
+  {
+    "id": 106,
+    "name": "合肥数字575 #106 70cm FM CN",
+    "grid": "OM81pv",
+    "wgs84": [
+      117.2595,
+      31.8807
+    ],
+    "gcj02": [
+      117.264992,
+      31.878682
+    ],
+    "uplink_mhz": "431.5750",
+    "downlink_mhz": "439.5750",
+    "offset": "+8.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/106"
+  },
+  {
+    "id": 107,
+    "name": "合肥俱乐部 #107 70cm FM CN",
+    "grid": "OM81ot",
+    "wgs84": [
+      117.2352,
+      31.8235
+    ],
+    "gcj02": [
+      117.24068,
+      31.821495
+    ],
+    "uplink_mhz": "434.7250",
+    "downlink_mhz": "439.7250",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/107"
+  },
+  {
+    "id": 108,
+    "name": "合肥皖数应急通信大队DMR中继（城东） #108 70cm DMR CN",
+    "grid": "OM81pr",
+    "wgs84": [
+      117.2946,
+      31.7173
+    ],
+    "gcj02": [
+      117.30013,
+      31.715342
+    ],
+    "uplink_mhz": "431.2750",
+    "downlink_mhz": "439.2750",
+    "offset": "+8.0000 MHz",
+    "tx_ctcss": null,
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/108"
+  },
+  {
+    "id": 109,
+    "name": "BR6CS #109 70cm FM CN",
+    "grid": "OM91cc",
+    "wgs84": [
+      118.1933,
+      31.1038
+    ],
+    "gcj02": [
+      118.19862,
+      31.101722
+    ],
+    "uplink_mhz": "433.6500",
+    "downlink_mhz": "438.6500",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": "88.5",
+    "url": "https://www.qso.cc/zh-CN/relays/109"
+  },
+  {
+    "id": 110,
+    "name": "无为中继 #110 70cm FM CN",
+    "grid": "OM81wh",
+    "wgs84": [
+      117.897,
+      31.3054
+    ],
+    "gcj02": [
+      117.902199,
+      31.303175
+    ],
+    "uplink_mhz": "434.1000",
+    "downlink_mhz": "439.1000",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/110"
+  },
+  {
+    "id": 111,
+    "name": "芜湖县数字中继 #111 70cm DMR CN",
+    "grid": "OM91fh",
+    "wgs84": [
+      118.4257,
+      31.3038
+    ],
+    "gcj02": [
+      118.431089,
+      31.301939
+    ],
+    "uplink_mhz": "431.3950",
+    "downlink_mhz": "439.3950",
+    "offset": "+8.0000 MHz",
+    "tx_ctcss": null,
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/111"
+  },
+  {
+    "id": 112,
+    "name": "蚌埠禹王宫 #112 70cm FM CN",
+    "grid": "OM82ox",
+    "wgs84": [
+      117.1846,
+      32.9619
+    ],
+    "gcj02": [
+      117.190243,
+      32.96011
+    ],
+    "uplink_mhz": "431.2950",
+    "downlink_mhz": "438.2950",
+    "offset": "+7.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": "88.5",
+    "url": "https://www.qso.cc/zh-CN/relays/112"
+  },
+  {
+    "id": 113,
+    "name": "淮南测向 #113 70cm FM CN",
+    "grid": "OM82lp",
+    "wgs84": [
+      116.9944,
+      32.6276
+    ],
+    "gcj02": [
+      116.999805,
+      32.625534
+    ],
+    "uplink_mhz": "432.9000",
+    "downlink_mhz": "439.9000",
+    "offset": "+7.0000 MHz",
+    "tx_ctcss": null,
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/113"
+  },
+  {
+    "id": 114,
+    "name": "马鞍山1号中继 #114 70cm FM CN",
+    "grid": "OM91gq",
+    "wgs84": [
+      118.5013,
+      31.6724
+    ],
+    "gcj02": [
+      118.5065,
+      31.670425
+    ],
+    "uplink_mhz": "439.7625",
+    "downlink_mhz": "431.7625",
+    "offset": "-8.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/114"
+  },
+  {
+    "id": 115,
+    "name": "砀山县模拟中继台 #115 70cm FM CN",
+    "grid": "OM84ek",
+    "wgs84": [
+      116.3605,
+      34.442
+    ],
+    "gcj02": [
+      116.366085,
+      34.440937
+    ],
+    "uplink_mhz": "430.4000",
+    "downlink_mhz": "438.4000",
+    "offset": "+8.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/115"
+  },
+  {
+    "id": 116,
+    "name": "淮北470 #116 70cm FM CN",
+    "grid": "OM83jw",
+    "wgs84": [
+      116.7929,
+      33.9562
+    ],
+    "gcj02": [
+      116.798304,
+      33.954781
+    ],
+    "uplink_mhz": "434.4700",
+    "downlink_mhz": "439.4700",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/116"
+  },
+  {
+    "id": 117,
+    "name": "望江 #117 70cm FM CN",
+    "grid": "OM80id",
+    "wgs84": [
+      116.6892,
+      30.127
+    ],
+    "gcj02": [
+      116.694181,
+      30.124428
+    ],
+    "uplink_mhz": "433.5800",
+    "downlink_mhz": "438.5800",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/117"
+  },
+  {
+    "id": 118,
+    "name": "太平湖 #118 70cm FM CN",
+    "grid": "OM80xh",
+    "wgs84": [
+      117.9507,
+      30.3331
+    ],
+    "gcj02": [
+      117.955849,
+      30.330489
+    ],
+    "uplink_mhz": "430.5500",
+    "downlink_mhz": "439.5500",
+    "offset": "+9.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/118"
+  },
+  {
+    "id": 119,
+    "name": "黄山高山中继 #119 70cm FM CN",
+    "grid": "OL99dr",
+    "wgs84": [
+      118.314,
+      29.7306
+    ],
+    "gcj02": [
+      118.319164,
+      29.72816
+    ],
+    "uplink_mhz": "431.6500",
+    "downlink_mhz": "439.7500",
+    "offset": "+8.1000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/119"
+  },
+  {
+    "id": 120,
+    "name": "黄山中继台 #120 70cm FM CN",
+    "grid": "OL99dq",
+    "wgs84": [
+      118.3331,
+      29.7021
+    ],
+    "gcj02": [
+      118.338296,
+      29.699691
+    ],
+    "uplink_mhz": "430.2500",
+    "downlink_mhz": "438.2500",
+    "offset": "+8.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/120"
+  },
+  {
+    "id": 121,
+    "name": "阜阳市业余无线电俱乐部备用中继台 #121 70cm FM CN",
+    "grid": "OM72vv",
+    "wgs84": [
+      115.8087,
+      32.8919
+    ],
+    "gcj02": [
+      115.814085,
+      32.889912
+    ],
+    "uplink_mhz": "430.8500",
+    "downlink_mhz": "439.8500",
+    "offset": "+9.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/121"
+  },
+  {
+    "id": 122,
+    "name": "颍上中继 #122 70cm FM CN",
+    "grid": "OM82dp",
+    "wgs84": [
+      116.2594,
+      32.6313
+    ],
+    "gcj02": [
+      116.264651,
+      32.629242
+    ],
+    "uplink_mhz": "439.1750",
+    "downlink_mhz": "430.1750",
+    "offset": "-9.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/122"
+  },
+  {
+    "id": 123,
+    "name": "宿州 #123 70cm FM CN",
+    "grid": "OM83lp",
+    "wgs84": [
+      116.9585,
+      33.6477
+    ],
+    "gcj02": [
+      116.963864,
+      33.646122
+    ],
+    "uplink_mhz": "430.7250",
+    "downlink_mhz": "439.7250",
+    "offset": "+9.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/123"
+  },
+  {
+    "id": 124,
+    "name": "萧县 #124 70cm FM CN",
+    "grid": "OM84le",
+    "wgs84": [
+      116.9419,
+      34.1902
+    ],
+    "gcj02": [
+      116.947266,
+      34.188728
+    ],
+    "uplink_mhz": "433.6000",
+    "downlink_mhz": "438.6000",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": "91.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/124"
+  },
+  {
+    "id": 125,
+    "name": "砀山应急中继 #125 70cm FM CN",
+    "grid": "OM84ek",
+    "wgs84": [
+      116.3605,
+      34.442
+    ],
+    "gcj02": [
+      116.366085,
+      34.440937
+    ],
+    "uplink_mhz": "433.5800",
+    "downlink_mhz": "438.5800",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/125"
+  },
+  {
+    "id": 126,
+    "name": "滁州 #126 70cm FM CN",
+    "grid": "OM92dh",
+    "wgs84": [
+      118.3114,
+      32.3038
+    ],
+    "gcj02": [
+      118.316791,
+      32.301783
+    ],
+    "uplink_mhz": "430.5500",
+    "downlink_mhz": "439.5500",
+    "offset": "+9.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/126"
+  },
+  {
+    "id": 127,
+    "name": "天长 #127 70cm FM CN",
+    "grid": "OM92lq",
+    "wgs84": [
+      118.9982,
+      32.6914
+    ],
+    "gcj02": [
+      119.003505,
+      32.689405
+    ],
+    "uplink_mhz": "430.8800",
+    "downlink_mhz": "438.8800",
+    "offset": "+8.0000 MHz",
+    "tx_ctcss": "82.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/127"
+  },
+  {
+    "id": 128,
+    "name": "天长DMR #128 70cm DMR CN",
+    "grid": "OM92lq",
+    "wgs84": [
+      118.9845,
+      32.6837
+    ],
+    "gcj02": [
+      118.989754,
+      32.68166
+    ],
+    "uplink_mhz": "430.1700",
+    "downlink_mhz": "437.1700",
+    "offset": "+7.0000 MHz",
+    "tx_ctcss": null,
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/128"
+  },
+  {
+    "id": 129,
+    "name": "天长铜城 #129 70cm FM CN",
+    "grid": "OM92lv",
+    "wgs84": [
+      118.9344,
+      32.8858
+    ],
+    "gcj02": [
+      118.939531,
+      32.883756
+    ],
+    "uplink_mhz": "430.7875",
+    "downlink_mhz": "439.7875",
+    "offset": "+9.0000 MHz",
+    "tx_ctcss": null,
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/129"
+  },
+  {
+    "id": 130,
+    "name": "六安 #130 70cm FM CN",
+    "grid": "OM81gr",
+    "wgs84": [
+      116.5146,
+      31.7368
+    ],
+    "gcj02": [
+      116.519699,
+      31.734749
+    ],
+    "uplink_mhz": "434.9750",
+    "downlink_mhz": "439.9750",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/130"
+  },
+  {
+    "id": 131,
+    "name": "六安施桥 #131 70cm FM CN",
+    "grid": "OM81im",
+    "wgs84": [
+      116.7004,
+      31.5344
+    ],
+    "gcj02": [
+      116.705528,
+      31.532355
+    ],
+    "uplink_mhz": "431.1100",
+    "downlink_mhz": "439.1100",
+    "offset": "+8.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/131"
+  },
+  {
+    "id": 132,
+    "name": "合肥无线电59具乐部 #132 70cm FM CN",
+    "grid": "OM81fr",
+    "wgs84": [
+      116.4918,
+      31.7479
+    ],
+    "gcj02": [
+      116.496978,
+      31.745916
+    ],
+    "uplink_mhz": "431.8500",
+    "downlink_mhz": "439.8500",
+    "offset": "+8.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/132"
+  },
+  {
+    "id": 133,
+    "name": "霍邱DMR直频 #133 70cm DMR CN",
+    "grid": "OM82di",
+    "wgs84": [
+      116.273,
+      32.3553
+    ],
+    "gcj02": [
+      116.278233,
+      32.353196
+    ],
+    "uplink_mhz": "436.5000",
+    "downlink_mhz": "436.5000",
+    "offset": "0.0000 MHz",
+    "tx_ctcss": null,
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/133"
+  },
+  {
+    "id": 134,
+    "name": "霍邱直频 #134 70cm FM CN",
+    "grid": "OM82di",
+    "wgs84": [
+      116.2768,
+      32.355
+    ],
+    "gcj02": [
+      116.282036,
+      32.3529
+    ],
+    "uplink_mhz": "435.4350",
+    "downlink_mhz": "435.4350",
+    "offset": "0.0000 MHz",
+    "tx_ctcss": null,
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/134"
+  },
+  {
+    "id": 135,
+    "name": "宁国业余无线电协会中继 #135 70cm FM CN",
+    "grid": "OM90lp",
+    "wgs84": [
+      118.9781,
+      30.6362
+    ],
+    "gcj02": [
+      118.983146,
+      30.633758
+    ],
+    "uplink_mhz": "434.1500",
+    "downlink_mhz": "439.1500",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/135"
+  },
+  {
+    "id": 136,
+    "name": "广德 #136 70cm FM CN",
+    "grid": "OM90qv",
+    "wgs84": [
+      119.4117,
+      30.8958
+    ],
+    "gcj02": [
+      119.41704,
+      30.893748
+    ],
+    "uplink_mhz": "434.7500",
+    "downlink_mhz": "439.7500",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/136"
+  },
+  {
+    "id": 137,
+    "name": "泾县 #137 70cm FM CN",
+    "grid": "OM90eq",
+    "wgs84": [
+      118.4144,
+      30.6907
+    ],
+    "gcj02": [
+      118.419747,
+      30.688521
+    ],
+    "uplink_mhz": "430.4500",
+    "downlink_mhz": "439.4500",
+    "offset": "+9.0000 MHz",
+    "tx_ctcss": "82.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/137"
+  },
+  {
+    "id": 138,
+    "name": "池州 #138 70cm FM CN",
+    "grid": "OM80rq",
+    "wgs84": [
+      117.4859,
+      30.667
+    ],
+    "gcj02": [
+      117.491386,
+      30.664657
+    ],
+    "uplink_mhz": "434.6000",
+    "downlink_mhz": "439.6000",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/138"
+  },
+  {
+    "id": 139,
+    "name": "东至 #139 70cm FM CN",
+    "grid": "OM80mc",
+    "wgs84": [
+      117.0224,
+      30.0991
+    ],
+    "gcj02": [
+      117.027689,
+      30.09666
+    ],
+    "uplink_mhz": "431.6250",
+    "downlink_mhz": "439.6250",
+    "offset": "+8.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/139"
+  },
+  {
+    "id": 140,
+    "name": "九华山 #140 70cm FM CN",
+    "grid": "OM80vn",
+    "wgs84": [
+      117.781,
+      30.5589
+    ],
+    "gcj02": [
+      117.78637,
+      30.556457
+    ],
+    "uplink_mhz": "434.5000",
+    "downlink_mhz": "439.5000",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/140"
+  },
+  {
+    "id": 141,
+    "name": "青阳 #141 70cm FM CN",
+    "grid": "OM80wp",
+    "wgs84": [
+      117.8418,
+      30.6417
+    ],
+    "gcj02": [
+      117.847038,
+      30.639189
+    ],
+    "uplink_mhz": "434.9500",
+    "downlink_mhz": "439.9500",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/141"
+  },
+  {
+    "id": 142,
+    "name": "亳州V #142 2m FM CN",
+    "grid": "OM73vu",
+    "wgs84": [
+      115.7732,
+      33.8459
+    ],
+    "gcj02": [
+      115.778748,
+      33.844462
+    ],
+    "uplink_mhz": "144.1500",
+    "downlink_mhz": "147.9000",
+    "offset": "+3.7500 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/142"
+  },
+  {
+    "id": 143,
+    "name": "亳州无线电协会 #143 70cm DMR CN",
+    "grid": "OM73vu",
+    "wgs84": [
+      115.7715,
+      33.8597
+    ],
+    "gcj02": [
+      115.777052,
+      33.858266
+    ],
+    "uplink_mhz": "434.8500",
+    "downlink_mhz": "439.8500",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": null,
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/143"
+  },
+  {
+    "id": 144,
+    "name": "利辛 #144 70cm FM CN",
+    "grid": "OM83cd",
+    "wgs84": [
+      116.2036,
+      33.1465
+    ],
+    "gcj02": [
+      116.208958,
+      33.144791
+    ],
+    "uplink_mhz": "431.2250",
+    "downlink_mhz": "439.2250",
+    "offset": "+8.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/144"
+  },
+  {
+    "id": 145,
+    "name": "蒙城 #145 70cm FM CN",
+    "grid": "OM83gg",
+    "wgs84": [
+      116.5594,
+      33.2677
+    ],
+    "gcj02": [
+      116.564516,
+      33.265889
+    ],
+    "uplink_mhz": "434.6000",
+    "downlink_mhz": "439.6000",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/145"
+  },
+  {
+    "id": 146,
+    "name": "巢湖中继 #146 70cm FM CN",
+    "grid": "OM81wp",
+    "wgs84": [
+      117.8838,
+      31.6261
+    ],
+    "gcj02": [
+      117.889041,
+      31.623943
+    ],
+    "uplink_mhz": "434.9000",
+    "downlink_mhz": "439.9000",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/146"
+  },
+  {
+    "id": 147,
+    "name": "福州c4fm #147 2m FM CN",
+    "grid": "OL96pb",
+    "wgs84": [
+      119.2918,
+      26.0771
+    ],
+    "gcj02": [
+      119.296593,
+      26.073989
+    ],
+    "uplink_mhz": "144.1000",
+    "downlink_mhz": "147.9000",
+    "offset": "+3.8000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/147"
+  },
+  {
+    "id": 148,
+    "name": "莆田 #148 70cm FM CN",
+    "grid": "OL95mk",
+    "wgs84": [
+      119.003,
+      25.4568
+    ],
+    "gcj02": [
+      119.007718,
+      25.454003
+    ],
+    "uplink_mhz": "432.6250",
+    "downlink_mhz": "439.6250",
+    "offset": "+7.0000 MHz",
+    "tx_ctcss": "110.9",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/148"
+  },
+  {
+    "id": 149,
+    "name": "泉州C4FM #149 2m FM CN",
+    "grid": "OL94gv",
+    "wgs84": [
+      118.5826,
+      24.9104
+    ],
+    "gcj02": [
+      118.587052,
+      24.907403
+    ],
+    "uplink_mhz": "144.8875",
+    "downlink_mhz": "145.4875",
+    "offset": "+0.6000 MHz",
+    "tx_ctcss": "110.9",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/149"
+  },
+  {
+    "id": 152,
+    "name": "思北中继 #152 70cm FM CN",
+    "grid": "OL94al",
+    "wgs84": [
+      118.0748,
+      24.4616
+    ],
+    "gcj02": [
+      118.079771,
+      24.458946
+    ],
+    "uplink_mhz": "434.8500",
+    "downlink_mhz": "439.8500",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/152"
+  },
+  {
+    "id": 155,
+    "name": "思北数字中继 #155 70cm DMR CN",
+    "grid": "OL94al",
+    "wgs84": [
+      118.0764,
+      24.4635
+    ],
+    "gcj02": [
+      118.081372,
+      24.460847
+    ],
+    "uplink_mhz": "434.7500",
+    "downlink_mhz": "439.7500",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": "88.5",
+    "url": "https://www.qso.cc/zh-CN/relays/155"
+  },
+  {
+    "id": 157,
+    "name": "吴田山 #157 70cm FM CN",
+    "grid": "OL84ub",
+    "wgs84": [
+      117.6712,
+      24.0417
+    ],
+    "gcj02": [
+      117.675997,
+      24.038914
+    ],
+    "uplink_mhz": "434.4250",
+    "downlink_mhz": "439.4250",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/157"
+  },
+  {
+    "id": 159,
+    "name": "龙岩V #159 2m FM CN",
+    "grid": "OL85mb",
+    "wgs84": [
+      117.0124,
+      25.0778
+    ],
+    "gcj02": [
+      117.017257,
+      25.075028
+    ],
+    "uplink_mhz": "144.0750",
+    "downlink_mhz": "147.9750",
+    "offset": "+3.9000 MHz",
+    "tx_ctcss": "82.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/159"
+  },
+  {
+    "id": 160,
+    "name": "武平小小飞 #160 70cm FM CN",
+    "grid": "OL85bc",
+    "wgs84": [
+      116.0955,
+      25.098
+    ],
+    "gcj02": [
+      116.100406,
+      25.095369
+    ],
+    "uplink_mhz": "434.3800",
+    "downlink_mhz": "439.3800",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": "99.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/160"
+  },
+  {
+    "id": 161,
+    "name": "三明市业余无线电 #161 70cm FM CN",
+    "grid": "OL86tg",
+    "wgs84": [
+      117.6343,
+      26.2672
+    ],
+    "gcj02": [
+      117.639193,
+      26.263766
+    ],
+    "uplink_mhz": "432.6500",
+    "downlink_mhz": "439.6500",
+    "offset": "+7.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/161"
+  },
+  {
+    "id": 162,
+    "name": "南平武夷山 #162 70cm FM CN",
+    "grid": "OL97as",
+    "wgs84": [
+      118.0303,
+      27.7599
+    ],
+    "gcj02": [
+      118.035448,
+      27.756755
+    ],
+    "uplink_mhz": "434.5250",
+    "downlink_mhz": "439.5250",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/162"
+  },
+  {
+    "id": 163,
+    "name": "霞浦业余中继 #163 70cm FM CN",
+    "grid": "PL06av",
+    "wgs84": [
+      120.0194,
+      26.8844
+    ],
+    "gcj02": [
+      120.023864,
+      26.881122
+    ],
+    "uplink_mhz": "432.5000",
+    "downlink_mhz": "438.5000",
+    "offset": "+6.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/163"
+  },
+  {
+    "id": 165,
+    "name": "昆明无线电协会 #165 2m FM CN",
+    "grid": "OL15ib",
+    "wgs84": [
+      102.7059,
+      25.0467
+    ],
+    "gcj02": [
+      102.707329,
+      25.043719
+    ],
+    "uplink_mhz": "144.0500",
+    "downlink_mhz": "147.9500",
+    "offset": "+3.9000 MHz",
+    "tx_ctcss": null,
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/165"
+  },
+  {
+    "id": 166,
+    "name": "曲靖 #166 70cm FM CN",
+    "grid": "OL15vl",
+    "wgs84": [
+      103.7713,
+      25.4892
+    ],
+    "gcj02": [
+      103.77335,
+      25.486228
+    ],
+    "uplink_mhz": "434.9500",
+    "downlink_mhz": "439.9500",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": "88.5",
+    "url": "https://www.qso.cc/zh-CN/relays/166"
+  },
+  {
+    "id": 167,
+    "name": "曲靖高山V段 #167 2m FM CN",
+    "grid": "OL15vl",
+    "wgs84": [
+      103.7725,
+      25.4828
+    ],
+    "gcj02": [
+      103.774549,
+      25.479829
+    ],
+    "uplink_mhz": "144.0500",
+    "downlink_mhz": "147.9500",
+    "offset": "+3.9000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": "88.5",
+    "url": "https://www.qso.cc/zh-CN/relays/167"
+  },
+  {
+    "id": 168,
+    "name": "曲靖DMR #168 70cm DMR CN",
+    "grid": "OL15vl",
+    "wgs84": [
+      103.7936,
+      25.4957
+    ],
+    "gcj02": [
+      103.795627,
+      25.492701
+    ],
+    "uplink_mhz": "434.8750",
+    "downlink_mhz": "439.8750",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": null,
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/168"
+  },
+  {
+    "id": 169,
+    "name": "陆良 #169 70cm FM CN",
+    "grid": "OL15ta",
+    "wgs84": [
+      103.6649,
+      25.0324
+    ],
+    "gcj02": [
+      103.666799,
+      25.029353
+    ],
+    "uplink_mhz": "434.9250",
+    "downlink_mhz": "439.9250",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": "88.5",
+    "url": "https://www.qso.cc/zh-CN/relays/169"
+  },
+  {
+    "id": 170,
+    "name": "宣威 #170 70cm FM CN",
+    "grid": "OL26bf",
+    "wgs84": [
+      104.1021,
+      26.2231
+    ],
+    "gcj02": [
+      104.104454,
+      26.219893
+    ],
+    "uplink_mhz": "434.7500",
+    "downlink_mhz": "439.7500",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": "88.5",
+    "url": "https://www.qso.cc/zh-CN/relays/170"
+  },
+  {
+    "id": 171,
+    "name": "沾益 #171 70cm FM CN",
+    "grid": "OL15vo",
+    "wgs84": [
+      103.8195,
+      25.604
+    ],
+    "gcj02": [
+      103.821487,
+      25.600916
+    ],
+    "uplink_mhz": "434.8500",
+    "downlink_mhz": "439.8500",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": "88.5",
+    "url": "https://www.qso.cc/zh-CN/relays/171"
+  },
+  {
+    "id": 172,
+    "name": "楚雄 #172 70cm FM CN",
+    "grid": "OL05sa",
+    "wgs84": [
+      101.5445,
+      25.0359
+    ],
+    "gcj02": [
+      101.545925,
+      25.03282
+    ],
+    "uplink_mhz": "432.8750",
+    "downlink_mhz": "439.8750",
+    "offset": "+7.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/172"
+  },
+  {
+    "id": 173,
+    "name": "楚雄高山V #173 2m FM CN",
+    "grid": "OL05mb",
+    "wgs84": [
+      101.024,
+      25.0489
+    ],
+    "gcj02": [
+      101.025449,
+      25.04601
+    ],
+    "uplink_mhz": "144.0750",
+    "downlink_mhz": "147.8750",
+    "offset": "+3.8000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/173"
+  },
+  {
+    "id": 174,
+    "name": "玉溪市业余无线电协会 #174 2m FM CN",
+    "grid": "OL14gi",
+    "wgs84": [
+      102.5304,
+      24.3465
+    ],
+    "gcj02": [
+      102.531692,
+      24.343476
+    ],
+    "uplink_mhz": "144.0250",
+    "downlink_mhz": "147.8250",
+    "offset": "+3.8000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/174"
+  },
+  {
+    "id": 175,
+    "name": "开远 #175 70cm FM CN",
+    "grid": "OL13pr",
+    "wgs84": [
+      103.266,
+      23.7184
+    ],
+    "gcj02": [
+      103.267791,
+      23.715711
+    ],
+    "uplink_mhz": "434.5750",
+    "downlink_mhz": "439.5750",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/175"
+  },
+  {
+    "id": 176,
+    "name": "蒙自 #176 70cm FM CN",
+    "grid": "OL13qi",
+    "wgs84": [
+      103.3727,
+      23.3705
+    ],
+    "gcj02": [
+      103.374721,
+      23.367985
+    ],
+    "uplink_mhz": "434.5500",
+    "downlink_mhz": "439.5500",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/176"
+  },
+  {
+    "id": 179,
+    "name": "马关 #179 70cm FM CN",
+    "grid": "OL23ea",
+    "wgs84": [
+      104.3918,
+      23.0155
+    ],
+    "gcj02": [
+      104.394137,
+      23.012887
+    ],
+    "uplink_mhz": "430.9250",
+    "downlink_mhz": "439.9250",
+    "offset": "+9.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": "88.5",
+    "url": "https://www.qso.cc/zh-CN/relays/179"
+  },
+  {
+    "id": 180,
+    "name": "大理洱海 #180 2m FM CN",
+    "grid": "OL05co",
+    "wgs84": [
+      100.2353,
+      25.6047
+    ],
+    "gcj02": [
+      100.236395,
+      25.601665
+    ],
+    "uplink_mhz": "144.0750",
+    "downlink_mhz": "147.8750",
+    "offset": "+3.8000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/180"
+  },
+  {
+    "id": 181,
+    "name": "苍山救援(维修) #181 70cm FM CN",
+    "grid": "OL05co",
+    "wgs84": [
+      100.2229,
+      25.5951
+    ],
+    "gcj02": [
+      100.224005,
+      25.592079
+    ],
+    "uplink_mhz": "433.5500",
+    "downlink_mhz": "438.5500",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/181"
+  },
+  {
+    "id": 182,
+    "name": "芒市 #182 70cm FM CN",
+    "grid": "NL94hk",
+    "wgs84": [
+      98.588,
+      24.4372
+    ],
+    "gcj02": [
+      98.588153,
+      24.434026
+    ],
+    "uplink_mhz": "430.5875",
+    "downlink_mhz": "435.5875",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/182"
+  },
+  {
+    "id": 183,
+    "name": "德宏瑞丽市中继 #183 70cm FM CN",
+    "grid": "NL84wa",
+    "wgs84": [
+      97.8647,
+      24.0059
+    ],
+    "gcj02": [
+      97.864856,
+      24.002904
+    ],
+    "uplink_mhz": "432.7000",
+    "downlink_mhz": "437.7000",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/183"
+  },
+  {
+    "id": 184,
+    "name": "丽江业余无线电 #184 70cm FM CN",
+    "grid": "OL06cu",
+    "wgs84": [
+      100.2253,
+      26.8583
+    ],
+    "gcj02": [
+      100.226434,
+      26.854756
+    ],
+    "uplink_mhz": "434.8000",
+    "downlink_mhz": "439.8000",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": null,
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/184"
+  },
+  {
+    "id": 185,
+    "name": "香格里拉业余无线电 #185 70cm FM CN",
+    "grid": "NL97uu",
+    "wgs84": [
+      99.6998,
+      27.8338
+    ],
+    "gcj02": [
+      99.700889,
+      27.830298
+    ],
+    "uplink_mhz": "431.9000",
+    "downlink_mhz": "439.9000",
+    "offset": "+8.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/185"
+  },
+  {
+    "id": 186,
+    "name": "临沧 #186 70cm FM CN",
+    "grid": "OL03av",
+    "wgs84": [
+      100.0783,
+      23.8802
+    ],
+    "gcj02": [
+      100.079545,
+      23.877607
+    ],
+    "uplink_mhz": "430.7000",
+    "downlink_mhz": "438.7000",
+    "offset": "+8.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/186"
+  },
+  {
+    "id": 187,
+    "name": "贵阳 #187 70cm FM CN",
+    "grid": "OL36hp",
+    "wgs84": [
+      106.6266,
+      26.651
+    ],
+    "gcj02": [
+      106.630162,
+      26.647326
+    ],
+    "uplink_mhz": "434.8500",
+    "downlink_mhz": "439.8500",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/187"
+  },
+  {
+    "id": 188,
+    "name": "贵阳 #188 2m FM CN",
+    "grid": "OL36hp",
+    "wgs84": [
+      106.6243,
+      26.6523
+    ],
+    "gcj02": [
+      106.627858,
+      26.648624
+    ],
+    "uplink_mhz": "144.0600",
+    "downlink_mhz": "147.9600",
+    "offset": "+3.9000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/188"
+  },
+  {
+    "id": 189,
+    "name": "贵阳黔车会 #189 70cm FM CN",
+    "grid": "OL36il",
+    "wgs84": [
+      106.7061,
+      26.491
+    ],
+    "gcj02": [
+      106.709851,
+      26.487485
+    ],
+    "uplink_mhz": "434.4500",
+    "downlink_mhz": "439.4500",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": "71.9",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/189"
+  },
+  {
+    "id": 190,
+    "name": "贵阳DMR #190 70cm DMR CN",
+    "grid": "OL36hp",
+    "wgs84": [
+      106.6358,
+      26.6427
+    ],
+    "gcj02": [
+      106.63938,
+      26.639038
+    ],
+    "uplink_mhz": "431.9000",
+    "downlink_mhz": "439.9000",
+    "offset": "+8.0000 MHz",
+    "tx_ctcss": null,
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/190"
+  },
+  {
+    "id": 191,
+    "name": "贵州省业余无线电协会C4FM中继 #191 70cm FM CN",
+    "grid": "OL36in",
+    "wgs84": [
+      106.7196,
+      26.5833
+    ],
+    "gcj02": [
+      106.723384,
+      26.579784
+    ],
+    "uplink_mhz": "431.6500",
+    "downlink_mhz": "439.6500",
+    "offset": "+8.0000 MHz",
+    "tx_ctcss": null,
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/191"
+  },
+  {
+    "id": 192,
+    "name": "贵州DMR #192 70cm FM CN",
+    "grid": "OL36bd",
+    "wgs84": [
+      106.1475,
+      26.1343
+    ],
+    "gcj02": [
+      106.151205,
+      26.131122
+    ],
+    "uplink_mhz": "434.8000",
+    "downlink_mhz": "439.8000",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": null,
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/192"
+  },
+  {
+    "id": 193,
+    "name": "贵州方圆俱乐部 #193 70cm FM CN",
+    "grid": "OL36hq",
+    "wgs84": [
+      106.6139,
+      26.6955
+    ],
+    "gcj02": [
+      106.617445,
+      26.691814
+    ],
+    "uplink_mhz": "434.3500",
+    "downlink_mhz": "439.3500",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/193"
+  },
+  {
+    "id": 194,
+    "name": "贵州方圆俱乐部数字中继 #194 70cm FM CN",
+    "grid": "OL36gr",
+    "wgs84": [
+      106.5742,
+      26.7359
+    ],
+    "gcj02": [
+      106.577733,
+      26.732223
+    ],
+    "uplink_mhz": "433.8500",
+    "downlink_mhz": "438.8500",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/194"
+  },
+  {
+    "id": 195,
+    "name": "六盘水梅花山高山中继 #195 70cm FM CN",
+    "grid": "OL26ip",
+    "wgs84": [
+      104.7288,
+      26.6276
+    ],
+    "gcj02": [
+      104.731331,
+      26.624066
+    ],
+    "uplink_mhz": "431.8500",
+    "downlink_mhz": "439.8500",
+    "offset": "+8.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": "88.5",
+    "url": "https://www.qso.cc/zh-CN/relays/195"
+  },
+  {
+    "id": 196,
+    "name": "钟山区城区 #196 70cm FM CN",
+    "grid": "OL26kn",
+    "wgs84": [
+      104.8411,
+      26.5786
+    ],
+    "gcj02": [
+      104.843627,
+      26.574962
+    ],
+    "uplink_mhz": "434.8500",
+    "downlink_mhz": "439.8500",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/196"
+  },
+  {
+    "id": 197,
+    "name": "遵义 #197 70cm FM CN",
+    "grid": "OL37lr",
+    "wgs84": [
+      106.9218,
+      27.7332
+    ],
+    "gcj02": [
+      106.925613,
+      27.729663
+    ],
+    "uplink_mhz": "431.8500",
+    "downlink_mhz": "439.8500",
+    "offset": "+8.0000 MHz",
+    "tx_ctcss": "110.9",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/197"
+  },
+  {
+    "id": 198,
+    "name": "湄潭寺顶 #198 70cm FM CN",
+    "grid": "OL37rs",
+    "wgs84": [
+      107.4609,
+      27.7522
+    ],
+    "gcj02": [
+      107.46534,
+      27.748953
+    ],
+    "uplink_mhz": "431.8500",
+    "downlink_mhz": "439.8500",
+    "offset": "+8.0000 MHz",
+    "tx_ctcss": "110.9",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/198"
+  },
+  {
+    "id": 199,
+    "name": "綦江鸿飞 #199 70cm FM CN",
+    "grid": "OL39ha",
+    "wgs84": [
+      106.6431,
+      29.0281
+    ],
+    "gcj02": [
+      106.646829,
+      29.024906
+    ],
+    "uplink_mhz": "438.5200",
+    "downlink_mhz": "430.5200",
+    "offset": "-8.0000 MHz",
+    "tx_ctcss": "118.5",
+    "rx_ctcss": "118.5",
+    "url": "https://www.qso.cc/zh-CN/relays/199"
+  },
+  {
+    "id": 200,
+    "name": "石阡县五峰山中继 #200 70cm FM CN",
+    "grid": "OL47cm",
+    "wgs84": [
+      108.2237,
+      27.5256
+    ],
+    "gcj02": [
+      108.227897,
+      27.522279
+    ],
+    "uplink_mhz": "434.5000",
+    "downlink_mhz": "439.5000",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/200"
+  },
+  {
+    "id": 201,
+    "name": "镇宁 #201 70cm FM CN",
+    "grid": "OL37lx",
+    "wgs84": [
+      106.9168,
+      27.9593
+    ],
+    "gcj02": [
+      106.920618,
+      27.955722
+    ],
+    "uplink_mhz": "431.8500",
+    "downlink_mhz": "439.8500",
+    "offset": "+8.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/201"
+  },
+  {
+    "id": 202,
+    "name": "黔东南州协会 #202 70cm FM CN",
+    "grid": "OL46ho",
+    "wgs84": [
+      108.6656,
+      26.587
+    ],
+    "gcj02": [
+      108.669632,
+      26.583416
+    ],
+    "uplink_mhz": "434.5500",
+    "downlink_mhz": "439.5500",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/202"
+  },
+  {
+    "id": 203,
+    "name": "榕江 #203 70cm FM CN",
+    "grid": "OL45gw",
+    "wgs84": [
+      108.5185,
+      25.9351
+    ],
+    "gcj02": [
+      108.522514,
+      25.931889
+    ],
+    "uplink_mhz": "434.4500",
+    "downlink_mhz": "439.4500",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": "71.9",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/203"
+  },
+  {
+    "id": 204,
+    "name": "BR7DGI #204 70cm FM CN",
+    "grid": "OL68le",
+    "wgs84": [
+      112.9965,
+      28.1932
+    ],
+    "gcj02": [
+      113.002129,
+      28.189838
+    ],
+    "uplink_mhz": "430.9500",
+    "downlink_mhz": "439.9500",
+    "offset": "+9.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": "88.5",
+    "url": "https://www.qso.cc/zh-CN/relays/204"
+  },
+  {
+    "id": 206,
+    "name": "BR7BAG #206 70cm FM CN",
+    "grid": "OL68gg",
+    "wgs84": [
+      112.5329,
+      28.2851
+    ],
+    "gcj02": [
+      112.538321,
+      28.28165
+    ],
+    "uplink_mhz": "431.5250",
+    "downlink_mhz": "439.5250",
+    "offset": "+8.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": "88.5",
+    "url": "https://www.qso.cc/zh-CN/relays/206"
+  },
+  {
+    "id": 207,
+    "name": "岳麓山 #207 70cm FM CN",
+    "grid": "OL68kd",
+    "wgs84": [
+      112.913,
+      28.1499
+    ],
+    "gcj02": [
+      112.918404,
+      28.146368
+    ],
+    "uplink_mhz": "430.8250",
+    "downlink_mhz": "439.8250",
+    "offset": "+9.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/207"
+  },
+  {
+    "id": 208,
+    "name": "浏阳 #208 70cm FM CN",
+    "grid": "OL68te",
+    "wgs84": [
+      113.6386,
+      28.1699
+    ],
+    "gcj02": [
+      113.644059,
+      28.166405
+    ],
+    "uplink_mhz": "431.9000",
+    "downlink_mhz": "436.9000",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": "118.8",
+    "rx_ctcss": "118.8",
+    "url": "https://www.qso.cc/zh-CN/relays/208"
+  },
+  {
+    "id": 209,
+    "name": "株洲协会 #209 70cm FM CN",
+    "grid": "OL67nt",
+    "wgs84": [
+      113.1265,
+      27.8296
+    ],
+    "gcj02": [
+      113.132338,
+      27.826468
+    ],
+    "uplink_mhz": "434.1250",
+    "downlink_mhz": "439.1250",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/209"
+  },
+  {
+    "id": 210,
+    "name": "株洲9625 #210 70cm FM CN",
+    "grid": "OL67mt",
+    "wgs84": [
+      113.0749,
+      27.8283
+    ],
+    "gcj02": [
+      113.08073,
+      27.825172
+    ],
+    "uplink_mhz": "430.0625",
+    "downlink_mhz": "439.9625",
+    "offset": "+9.9000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/210"
+  },
+  {
+    "id": 211,
+    "name": "醴陵 #211 70cm FM CN",
+    "grid": "OL67rp",
+    "wgs84": [
+      113.4874,
+      27.6503
+    ],
+    "gcj02": [
+      113.493085,
+      27.647063
+    ],
+    "uplink_mhz": "433.5375",
+    "downlink_mhz": "438.5375",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/211"
+  },
+  {
+    "id": 212,
+    "name": "BR7EDL #212 70cm FM CN",
+    "grid": "OL67sp",
+    "wgs84": [
+      113.5382,
+      27.6635
+    ],
+    "gcj02": [
+      113.543709,
+      27.660117
+    ],
+    "uplink_mhz": "433.7875",
+    "downlink_mhz": "438.7875",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/212"
+  },
+  {
+    "id": 213,
+    "name": "衡山C4FM数模 #213 70cm FM CN",
+    "grid": "OL67ig",
+    "wgs84": [
+      112.7269,
+      27.2873
+    ],
+    "gcj02": [
+      112.732375,
+      27.283978
+    ],
+    "uplink_mhz": "433.6600",
+    "downlink_mhz": "438.6600",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/213"
+  },
+  {
+    "id": 214,
+    "name": "BR7FJE #214 70cm FM CN",
+    "grid": "OL68kq",
+    "wgs84": [
+      112.9037,
+      28.6927
+    ],
+    "gcj02": [
+      112.909141,
+      28.689301
+    ],
+    "uplink_mhz": "430.5250",
+    "downlink_mhz": "438.5250",
+    "offset": "+8.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/214"
+  },
+  {
+    "id": 215,
+    "name": "BR7DZK #215 70cm FM CN",
+    "grid": "OL68nq",
+    "wgs84": [
+      113.1224,
+      28.6999
+    ],
+    "gcj02": [
+      113.128314,
+      28.696866
+    ],
+    "uplink_mhz": "430.8550",
+    "downlink_mhz": "438.8550",
+    "offset": "+8.0000 MHz",
+    "tx_ctcss": "250.3",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/215"
+  },
+  {
+    "id": 216,
+    "name": "BR7DGI #216 70cm FM CN",
+    "grid": "OL68ml",
+    "wgs84": [
+      113.015,
+      28.4601
+    ],
+    "gcj02": [
+      113.020719,
+      28.456826
+    ],
+    "uplink_mhz": "430.9500",
+    "downlink_mhz": "439.9500",
+    "offset": "+9.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/216"
+  },
+  {
+    "id": 217,
+    "name": "益阳 #217 70cm FM CN",
+    "grid": "OL68en",
+    "wgs84": [
+      112.3668,
+      28.5506
+    ],
+    "gcj02": [
+      112.372528,
+      28.547466
+    ],
+    "uplink_mhz": "431.1500",
+    "downlink_mhz": "438.1500",
+    "offset": "+7.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/217"
+  },
+  {
+    "id": 218,
+    "name": "BR7BID #218 70cm FM CN",
+    "grid": "OL59ue",
+    "wgs84": [
+      111.7041,
+      29.1746
+    ],
+    "gcj02": [
+      111.709732,
+      29.171697
+    ],
+    "uplink_mhz": "430.3250",
+    "downlink_mhz": "439.9250",
+    "offset": "+9.6000 MHz",
+    "tx_ctcss": "173.8",
+    "rx_ctcss": "173.8",
+    "url": "https://www.qso.cc/zh-CN/relays/218"
+  },
+  {
+    "id": 219,
+    "name": "澧县 #219 70cm FM CN",
+    "grid": "OL59vp",
+    "wgs84": [
+      111.7559,
+      29.6353
+    ],
+    "gcj02": [
+      111.761615,
+      29.632682
+    ],
+    "uplink_mhz": "434.3500",
+    "downlink_mhz": "439.3500",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/219"
+  },
+  {
+    "id": 220,
+    "name": "BR7EWJ #220 70cm FM CN",
+    "grid": "OM50jc",
+    "wgs84": [
+      110.7975,
+      30.1148
+    ],
+    "gcj02": [
+      110.802613,
+      30.112168
+    ],
+    "uplink_mhz": "433.7250",
+    "downlink_mhz": "438.7250",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/220"
+  },
+  {
+    "id": 221,
+    "name": "娄底 #221 70cm FM CN",
+    "grid": "OL57xq",
+    "wgs84": [
+      111.9887,
+      27.6973
+    ],
+    "gcj02": [
+      111.994199,
+      27.693969
+    ],
+    "uplink_mhz": "432.2750",
+    "downlink_mhz": "439.8750",
+    "offset": "+7.6000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/221"
+  },
+  {
+    "id": 222,
+    "name": "娄底市业余无线电协会 #222 2m FM CN",
+    "grid": "OL57vm",
+    "wgs84": [
+      111.7774,
+      27.522
+    ],
+    "gcj02": [
+      111.78293,
+      27.518693
+    ],
+    "uplink_mhz": "144.0500",
+    "downlink_mhz": "147.8500",
+    "offset": "+3.8000 MHz",
+    "tx_ctcss": null,
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/222"
+  },
+  {
+    "id": 223,
+    "name": "冷水江 #223 70cm FM CN",
+    "grid": "OL57rq",
+    "wgs84": [
+      111.4248,
+      27.6913
+    ],
+    "gcj02": [
+      111.430469,
+      27.688171
+    ],
+    "uplink_mhz": "434.7250",
+    "downlink_mhz": "439.7250",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/223"
+  },
+  {
+    "id": 224,
+    "name": "新化 #224 70cm FM CN",
+    "grid": "OL57qr",
+    "wgs84": [
+      111.3357,
+      27.745
+    ],
+    "gcj02": [
+      111.341249,
+      27.741799
+    ],
+    "uplink_mhz": "431.9750",
+    "downlink_mhz": "439.5750",
+    "offset": "+7.6000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/224"
+  },
+  {
+    "id": 225,
+    "name": "郴州五盖山 #225 70cm FM CN",
+    "grid": "OL65np",
+    "wgs84": [
+      113.0946,
+      25.6375
+    ],
+    "gcj02": [
+      113.100276,
+      25.634755
+    ],
+    "uplink_mhz": "430.2750",
+    "downlink_mhz": "439.2750",
+    "offset": "+9.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/225"
+  },
+  {
+    "id": 226,
+    "name": "BR7DWP #226 70cm FM CN",
+    "grid": "OL65cj",
+    "wgs84": [
+      112.1699,
+      25.3795
+    ],
+    "gcj02": [
+      112.175339,
+      25.376742
+    ],
+    "uplink_mhz": "431.7500",
+    "downlink_mhz": "439.7500",
+    "offset": "+8.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": "88.5",
+    "url": "https://www.qso.cc/zh-CN/relays/226"
+  },
+  {
+    "id": 227,
+    "name": "BR7ELA #227 70cm FM CN",
+    "grid": "OL66an",
+    "wgs84": [
+      112.0105,
+      26.5519
+    ],
+    "gcj02": [
+      112.015981,
+      26.548495
+    ],
+    "uplink_mhz": "433.6750",
+    "downlink_mhz": "438.6750",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": "88.5",
+    "url": "https://www.qso.cc/zh-CN/relays/227"
+  },
+  {
+    "id": 228,
+    "name": "BR7DDM #228 70cm FM CN",
+    "grid": "OL47xn",
+    "wgs84": [
+      109.945,
+      27.5796
+    ],
+    "gcj02": [
+      109.949525,
+      27.576142
+    ],
+    "uplink_mhz": "431.1750",
+    "downlink_mhz": "438.7750",
+    "offset": "+7.6000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": "88.5",
+    "url": "https://www.qso.cc/zh-CN/relays/228"
+  },
+  {
+    "id": 229,
+    "name": "芷江侗族县 #229 70cm FM CN",
+    "grid": "OL47sk",
+    "wgs84": [
+      109.5779,
+      27.4507
+    ],
+    "gcj02": [
+      109.582356,
+      27.447201
+    ],
+    "uplink_mhz": "431.3500",
+    "downlink_mhz": "438.9500",
+    "offset": "+7.6000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": "88.5",
+    "url": "https://www.qso.cc/zh-CN/relays/229"
+  },
+  {
+    "id": 230,
+    "name": "保靖BR7AAP #230 70cm FM CN",
+    "grid": "OL48tq",
+    "wgs84": [
+      109.6591,
+      28.7033
+    ],
+    "gcj02": [
+      109.66372,
+      28.699933
+    ],
+    "uplink_mhz": "430.6500",
+    "downlink_mhz": "439.6500",
+    "offset": "+9.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": "88.5",
+    "url": "https://www.qso.cc/zh-CN/relays/230"
+  },
+  {
+    "id": 231,
+    "name": "花垣BR7DXW #231 70cm FM CN",
+    "grid": "OL48rn",
+    "wgs84": [
+      109.4809,
+      28.5789
+    ],
+    "gcj02": [
+      109.485669,
+      28.575639
+    ],
+    "uplink_mhz": "432.3900",
+    "downlink_mhz": "439.9900",
+    "offset": "+7.6000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": "88.5",
+    "url": "https://www.qso.cc/zh-CN/relays/231"
+  },
+  {
+    "id": 232,
+    "name": "吉首 #232 70cm FM CN",
+    "grid": "OL48ug",
+    "wgs84": [
+      109.6877,
+      28.2694
+    ],
+    "gcj02": [
+      109.692354,
+      28.265944
+    ],
+    "uplink_mhz": "433.6625",
+    "downlink_mhz": "438.6625",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/232"
+  },
+  {
+    "id": 233,
+    "name": "BR7AJQ #233 70cm FM CN",
+    "grid": "OL49ri",
+    "wgs84": [
+      109.4976,
+      29.3651
+    ],
+    "gcj02": [
+      109.502374,
+      29.362343
+    ],
+    "uplink_mhz": "431.7250",
+    "downlink_mhz": "439.7250",
+    "offset": "+8.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": "88.5",
+    "url": "https://www.qso.cc/zh-CN/relays/233"
+  },
+  {
+    "id": 234,
+    "name": "南昌 #234 2m FM CN",
+    "grid": "OL78ur",
+    "wgs84": [
+      115.7488,
+      28.7406
+    ],
+    "gcj02": [
+      115.753916,
+      28.737453
+    ],
+    "uplink_mhz": "144.3500",
+    "downlink_mhz": "147.8500",
+    "offset": "+3.5000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/234"
+  },
+  {
+    "id": 236,
+    "name": "BR5IC #236 70cm FM CN",
+    "grid": "OL77tt",
+    "wgs84": [
+      115.6529,
+      27.8286
+    ],
+    "gcj02": [
+      115.65783,
+      27.8252
+    ],
+    "uplink_mhz": "431.8500",
+    "downlink_mhz": "439.8500",
+    "offset": "+8.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/236"
+  },
+  {
+    "id": 237,
+    "name": "利辛业余中继台 #237 70cm FM CN",
+    "grid": "OM83cd",
+    "wgs84": [
+      116.1817,
+      33.136
+    ],
+    "gcj02": [
+      116.187109,
+      33.134321
+    ],
+    "uplink_mhz": "431.5000",
+    "downlink_mhz": "439.5000",
+    "offset": "+8.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/237"
+  },
+  {
+    "id": 238,
+    "name": "南宁 #238 70cm FM CN",
+    "grid": "OL42et",
+    "wgs84": [
+      108.362,
+      22.8277
+    ],
+    "gcj02": [
+      108.366066,
+      22.825011
+    ],
+    "uplink_mhz": "431.5750",
+    "downlink_mhz": "439.5750",
+    "offset": "+8.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/238"
+  },
+  {
+    "id": 239,
+    "name": "崇左 #239 70cm FM CN",
+    "grid": "OL32qj",
+    "wgs84": [
+      107.3537,
+      22.391
+    ],
+    "gcj02": [
+      107.357834,
+      22.388232
+    ],
+    "uplink_mhz": "434.9600",
+    "downlink_mhz": "439.9600",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": "88.5",
+    "url": "https://www.qso.cc/zh-CN/relays/239"
+  },
+  {
+    "id": 240,
+    "name": "南宁老友业余无线电中继 #240 70cm FM CN",
+    "grid": "OL42et",
+    "wgs84": [
+      108.3626,
+      22.8191
+    ],
+    "gcj02": [
+      108.366666,
+      22.816409
+    ],
+    "uplink_mhz": "431.6000",
+    "downlink_mhz": "439.6000",
+    "offset": "+8.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/240"
+  },
+  {
+    "id": 241,
+    "name": "南宁300 #241 70cm FM CN",
+    "grid": "OL42dt",
+    "wgs84": [
+      108.2935,
+      22.8223
+    ],
+    "gcj02": [
+      108.297443,
+      22.819489
+    ],
+    "uplink_mhz": "431.3000",
+    "downlink_mhz": "439.3000",
+    "offset": "+8.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/241"
+  },
+  {
+    "id": 242,
+    "name": "横县 #242 70cm FM CN",
+    "grid": "OL42pq",
+    "wgs84": [
+      109.2756,
+      22.689
+    ],
+    "gcj02": [
+      109.279868,
+      22.686134
+    ],
+    "uplink_mhz": "431.7750",
+    "downlink_mhz": "439.7750",
+    "offset": "+8.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/242"
+  },
+  {
+    "id": 243,
+    "name": "横县高山 #243 70cm FM CN",
+    "grid": "OL42oq",
+    "wgs84": [
+      109.2433,
+      22.7064
+    ],
+    "gcj02": [
+      109.24754,
+      22.703527
+    ],
+    "uplink_mhz": "430.8250",
+    "downlink_mhz": "439.8250",
+    "offset": "+9.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/243"
+  },
+  {
+    "id": 244,
+    "name": "BR7QB #244 70cm FM CN",
+    "grid": "OL42fu",
+    "wgs84": [
+      108.4745,
+      22.8525
+    ],
+    "gcj02": [
+      108.478482,
+      22.849743
+    ],
+    "uplink_mhz": "431.8500",
+    "downlink_mhz": "439.8500",
+    "offset": "+8.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": "88.5",
+    "url": "https://www.qso.cc/zh-CN/relays/244"
+  },
+  {
+    "id": 245,
+    "name": "柳州滔滔 #245 70cm FM CN",
+    "grid": "OL44ri",
+    "wgs84": [
+      109.4801,
+      24.3584
+    ],
+    "gcj02": [
+      109.484598,
+      24.35558
+    ],
+    "uplink_mhz": "431.6000",
+    "downlink_mhz": "439.6000",
+    "offset": "+8.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/245"
+  },
+  {
+    "id": 246,
+    "name": "桂林无线电协会 #246 70cm FM CN",
+    "grid": "OL55dg",
+    "wgs84": [
+      110.3082,
+      25.2695
+    ],
+    "gcj02": [
+      110.31282,
+      25.266694
+    ],
+    "uplink_mhz": "434.1750",
+    "downlink_mhz": "439.8750",
+    "offset": "+5.7000 MHz",
+    "tx_ctcss": null,
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/246"
+  },
+  {
+    "id": 247,
+    "name": "全州 #247 70cm FM CN",
+    "grid": "OL55mw",
+    "wgs84": [
+      111.0585,
+      25.9484
+    ],
+    "gcj02": [
+      111.063748,
+      25.945412
+    ],
+    "uplink_mhz": "434.2750",
+    "downlink_mhz": "439.2750",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": "110.9",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/247"
+  },
+  {
+    "id": 248,
+    "name": "广西链路中继台（贵港） #248 70cm FM CN",
+    "grid": "OL43sd",
+    "wgs84": [
+      109.5425,
+      23.1472
+    ],
+    "gcj02": [
+      109.546753,
+      23.14438
+    ],
+    "uplink_mhz": "434.6500",
+    "downlink_mhz": "439.6500",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": "88.5",
+    "url": "https://www.qso.cc/zh-CN/relays/248"
+  },
+  {
+    "id": 249,
+    "name": "BR7WZ #249 70cm FM CN",
+    "grid": "OL53pl",
+    "wgs84": [
+      111.2882,
+      23.4951
+    ],
+    "gcj02": [
+      111.293327,
+      23.49252
+    ],
+    "uplink_mhz": "434.9250",
+    "downlink_mhz": "439.9250",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": "88.5",
+    "url": "https://www.qso.cc/zh-CN/relays/249"
+  },
+  {
+    "id": 250,
+    "name": "BR7XX #250 2m FM CN",
+    "grid": "OL53pl",
+    "wgs84": [
+      111.2971,
+      23.4947
+    ],
+    "gcj02": [
+      111.302247,
+      23.492133
+    ],
+    "uplink_mhz": "144.4750",
+    "downlink_mhz": "147.9750",
+    "offset": "+3.5000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/250"
+  },
+  {
+    "id": 251,
+    "name": "梧州六堡 #251 70cm FM CN",
+    "grid": "OL53qt",
+    "wgs84": [
+      111.3801,
+      23.8146
+    ],
+    "gcj02": [
+      111.385466,
+      23.81212
+    ],
+    "uplink_mhz": "434.9000",
+    "downlink_mhz": "439.9000",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": "88.5",
+    "url": "https://www.qso.cc/zh-CN/relays/251"
+  },
+  {
+    "id": 252,
+    "name": "BR7WW #252 70cm FM CN",
+    "grid": "OL52lw",
+    "wgs84": [
+      110.9722,
+      22.9302
+    ],
+    "gcj02": [
+      110.976924,
+      22.927337
+    ],
+    "uplink_mhz": "434.9500",
+    "downlink_mhz": "439.9500",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/252"
+  },
+  {
+    "id": 253,
+    "name": "合浦DMR #253 70cm FM CN",
+    "grid": "OL41op",
+    "wgs84": [
+      109.1885,
+      21.6442
+    ],
+    "gcj02": [
+      109.192721,
+      21.641656
+    ],
+    "uplink_mhz": "431.1500",
+    "downlink_mhz": "439.1500",
+    "offset": "+8.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/253"
+  },
+  {
+    "id": 254,
+    "name": "北海 #254 70cm FM CN",
+    "grid": "OL41nk",
+    "wgs84": [
+      109.0942,
+      21.4456
+    ],
+    "gcj02": [
+      109.098487,
+      21.443229
+    ],
+    "uplink_mhz": "431.1000",
+    "downlink_mhz": "439.1000",
+    "offset": "+8.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/254"
+  },
+  {
+    "id": 255,
+    "name": "富川 #255 70cm FM CN",
+    "grid": "OL54pt",
+    "wgs84": [
+      111.2726,
+      24.8239
+    ],
+    "gcj02": [
+      111.277786,
+      24.821014
+    ],
+    "uplink_mhz": "433.1000",
+    "downlink_mhz": "439.6000",
+    "offset": "+6.5000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/255"
+  },
+  {
+    "id": 256,
+    "name": "钦州市区 #256 70cm FM CN",
+    "grid": "OL41iw",
+    "wgs84": [
+      108.6789,
+      21.9337
+    ],
+    "gcj02": [
+      108.682713,
+      21.930883
+    ],
+    "uplink_mhz": "431.1500",
+    "downlink_mhz": "439.1500",
+    "offset": "+8.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/256"
+  },
+  {
+    "id": 257,
+    "name": "防城港港口区 #257 70cm FM CN",
+    "grid": "OL41ep",
+    "wgs84": [
+      108.3777,
+      21.6464
+    ],
+    "gcj02": [
+      108.381725,
+      21.64396
+    ],
+    "uplink_mhz": "430.6500",
+    "downlink_mhz": "438.6500",
+    "offset": "+8.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": "88.5",
+    "url": "https://www.qso.cc/zh-CN/relays/257"
+  },
+  {
+    "id": 258,
+    "name": "平南县 #258 2m FM CN",
+    "grid": "OL53en",
+    "wgs84": [
+      110.4029,
+      23.552
+    ],
+    "gcj02": [
+      110.407578,
+      23.549572
+    ],
+    "uplink_mhz": "144.1000",
+    "downlink_mhz": "147.9000",
+    "offset": "+3.8000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/258"
+  },
+  {
+    "id": 259,
+    "name": "贵港 #259 70cm FM CN",
+    "grid": "OL43tc",
+    "wgs84": [
+      109.6297,
+      23.1178
+    ],
+    "gcj02": [
+      109.633919,
+      23.114922
+    ],
+    "uplink_mhz": "431.6000",
+    "downlink_mhz": "439.6000",
+    "offset": "+8.0000 MHz",
+    "tx_ctcss": "71.9",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/259"
+  },
+  {
+    "id": 260,
+    "name": "绵阳DMR #260 70cm DMR CN",
+    "grid": "OM21il",
+    "wgs84": [
+      104.6791,
+      31.4707
+    ],
+    "gcj02": [
+      104.681717,
+      31.468424
+    ],
+    "uplink_mhz": "430.3500",
+    "downlink_mhz": "439.3500",
+    "offset": "+9.0000 MHz",
+    "tx_ctcss": null,
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/260"
+  },
+  {
+    "id": 261,
+    "name": "绵阳应急 #261 70cm FM CN",
+    "grid": "OM21jl",
+    "wgs84": [
+      104.772,
+      31.4709
+    ],
+    "gcj02": [
+      104.774799,
+      31.468697
+    ],
+    "uplink_mhz": "444.5000",
+    "downlink_mhz": "439.5000",
+    "offset": "-5.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/261"
+  },
+  {
+    "id": 262,
+    "name": "江油 #262 2m C4FM CN",
+    "grid": "OM21is",
+    "wgs84": [
+      104.7218,
+      31.7585
+    ],
+    "gcj02": [
+      104.724552,
+      31.756292
+    ],
+    "uplink_mhz": "144.0750",
+    "downlink_mhz": "147.8750",
+    "offset": "+3.8000 MHz",
+    "tx_ctcss": null,
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/262"
+  },
+  {
+    "id": 263,
+    "name": "江油无线电 #263 70cm FM CN",
+    "grid": "OM21is",
+    "wgs84": [
+      104.7316,
+      31.7558
+    ],
+    "gcj02": [
+      104.734373,
+      31.753601
+    ],
+    "uplink_mhz": "438.6000",
+    "downlink_mhz": "430.6000",
+    "offset": "-8.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": "88.5",
+    "url": "https://www.qso.cc/zh-CN/relays/263"
+  },
+  {
+    "id": 264,
+    "name": "三台 #264 70cm FM CN",
+    "grid": "OM21mc",
+    "wgs84": [
+      105.0823,
+      31.1001
+    ],
+    "gcj02": [
+      105.085673,
+      31.097949
+    ],
+    "uplink_mhz": "434.3750",
+    "downlink_mhz": "439.2750",
+    "offset": "+4.9000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/264"
+  },
+  {
+    "id": 265,
+    "name": "盐亭高山中继 #265 70cm FM CN",
+    "grid": "OM21qf",
+    "wgs84": [
+      105.3783,
+      31.2304
+    ],
+    "gcj02": [
+      105.381999,
+      31.228312
+    ],
+    "uplink_mhz": "434.0200",
+    "downlink_mhz": "439.0200",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/265"
+  },
+  {
+    "id": 266,
+    "name": "自贡 #266 70cm FM CN",
+    "grid": "OL29ji",
+    "wgs84": [
+      104.7757,
+      29.3421
+    ],
+    "gcj02": [
+      104.778396,
+      29.339245
+    ],
+    "uplink_mhz": "431.0500",
+    "downlink_mhz": "439.1000",
+    "offset": "+8.0500 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/266"
+  },
+  {
+    "id": 267,
+    "name": "攀枝花 #267 70cm FM CN",
+    "grid": "OL06un",
+    "wgs84": [
+      101.718,
+      26.5789
+    ],
+    "gcj02": [
+      101.719574,
+      26.575332
+    ],
+    "uplink_mhz": "434.9000",
+    "downlink_mhz": "439.9000",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/267"
+  },
+  {
+    "id": 268,
+    "name": "米易海能达 #268 70cm DMR CN",
+    "grid": "OL16bv",
+    "wgs84": [
+      102.1235,
+      26.8913
+    ],
+    "gcj02": [
+      102.125181,
+      26.887942
+    ],
+    "uplink_mhz": "431.2125",
+    "downlink_mhz": "438.7250",
+    "offset": "+7.5125 MHz",
+    "tx_ctcss": null,
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/268"
+  },
+  {
+    "id": 269,
+    "name": "米易 #269 70cm FM CN",
+    "grid": "OL16bv",
+    "wgs84": [
+      102.0882,
+      26.9004
+    ],
+    "gcj02": [
+      102.089905,
+      26.897055
+    ],
+    "uplink_mhz": "431.7750",
+    "downlink_mhz": "439.7750",
+    "offset": "+8.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": "88.5",
+    "url": "https://www.qso.cc/zh-CN/relays/269"
+  },
+  {
+    "id": 271,
+    "name": "绵竹 #271 70cm FM CN",
+    "grid": "OM21ci",
+    "wgs84": [
+      104.2113,
+      31.3427
+    ],
+    "gcj02": [
+      104.213722,
+      31.340493
+    ],
+    "uplink_mhz": "430.6875",
+    "downlink_mhz": "439.7250",
+    "offset": "+9.0375 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/271"
+  },
+  {
+    "id": 272,
+    "name": "什邡应急 #272 70cm FM CN",
+    "grid": "OM21bd",
+    "wgs84": [
+      104.1633,
+      31.1297
+    ],
+    "gcj02": [
+      104.165794,
+      31.127483
+    ],
+    "uplink_mhz": "431.7500",
+    "downlink_mhz": "439.3500",
+    "offset": "+7.6000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/272"
+  },
+  {
+    "id": 273,
+    "name": "广元 #273 70cm FM CN",
+    "grid": "OM22wk",
+    "wgs84": [
+      105.8592,
+      32.4444
+    ],
+    "gcj02": [
+      105.862879,
+      32.441975
+    ],
+    "uplink_mhz": "432.8000",
+    "downlink_mhz": "438.8000",
+    "offset": "+6.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/273"
+  },
+  {
+    "id": 274,
+    "name": "苍溪 #274 70cm FM CN",
+    "grid": "OM21xr",
+    "wgs84": [
+      105.9395,
+      31.7428
+    ],
+    "gcj02": [
+      105.943151,
+      31.740474
+    ],
+    "uplink_mhz": "431.5750",
+    "downlink_mhz": "439.5750",
+    "offset": "+8.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/274"
+  },
+  {
+    "id": 275,
+    "name": "苍溪县文昌镇 #275 70cm FM CN",
+    "grid": "OM31dw",
+    "wgs84": [
+      106.3054,
+      31.9469
+    ],
+    "gcj02": [
+      106.309386,
+      31.944746
+    ],
+    "uplink_mhz": "430.7750",
+    "downlink_mhz": "438.7750",
+    "offset": "+8.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/275"
+  },
+  {
+    "id": 276,
+    "name": "剑阁县东宝镇 #276 70cm FM CN",
+    "grid": "OM21ow",
+    "wgs84": [
+      105.2208,
+      31.9448
+    ],
+    "gcj02": [
+      105.224194,
+      31.942592
+    ],
+    "uplink_mhz": "430.8000",
+    "downlink_mhz": "438.8000",
+    "offset": "+8.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/276"
+  },
+  {
+    "id": 277,
+    "name": "旺苍 #277 70cm FM CN",
+    "grid": "OM32df",
+    "wgs84": [
+      106.278,
+      32.2411
+    ],
+    "gcj02": [
+      106.281953,
+      32.238847
+    ],
+    "uplink_mhz": "431.5500",
+    "downlink_mhz": "439.5500",
+    "offset": "+8.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/277"
+  },
+  {
+    "id": 279,
+    "name": "遂宁 #279 70cm FM CN",
+    "grid": "OM20sn",
+    "wgs84": [
+      105.5755,
+      30.5428
+    ],
+    "gcj02": [
+      105.578912,
+      30.540019
+    ],
+    "uplink_mhz": "432.7250",
+    "downlink_mhz": "439.7250",
+    "offset": "+7.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/279"
+  },
+  {
+    "id": 280,
+    "name": "射洪 #280 70cm FM CN",
+    "grid": "OM20qv",
+    "wgs84": [
+      105.367,
+      30.8825
+    ],
+    "gcj02": [
+      105.370653,
+      30.88021
+    ],
+    "uplink_mhz": "430.7000",
+    "downlink_mhz": "438.7000",
+    "offset": "+8.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": "88.5",
+    "url": "https://www.qso.cc/zh-CN/relays/280"
+  },
+  {
+    "id": 281,
+    "name": "内江 #281 70cm FM CN",
+    "grid": "OL29mo",
+    "wgs84": [
+      105.0586,
+      29.5853
+    ],
+    "gcj02": [
+      105.061828,
+      29.582726
+    ],
+    "uplink_mhz": "430.5500",
+    "downlink_mhz": "439.5500",
+    "offset": "+9.0000 MHz",
+    "tx_ctcss": null,
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/281"
+  },
+  {
+    "id": 282,
+    "name": "威远 #282 70cm FM CN",
+    "grid": "OL29im",
+    "wgs84": [
+      104.6709,
+      29.5311
+    ],
+    "gcj02": [
+      104.6734,
+      29.528255
+    ],
+    "uplink_mhz": "431.1750",
+    "downlink_mhz": "439.1750",
+    "offset": "+8.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/282"
+  },
+  {
+    "id": 283,
+    "name": "乐山 #283 70cm FM CN",
+    "grid": "OL19vn",
+    "wgs84": [
+      103.7825,
+      29.5814
+    ],
+    "gcj02": [
+      103.784697,
+      29.578639
+    ],
+    "uplink_mhz": "430.8500",
+    "downlink_mhz": "439.8500",
+    "offset": "+9.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": "88.5",
+    "url": "https://www.qso.cc/zh-CN/relays/283"
+  },
+  {
+    "id": 284,
+    "name": "南充城区 #284 70cm FM CN",
+    "grid": "OM30bu",
+    "wgs84": [
+      106.0975,
+      30.8416
+    ],
+    "gcj02": [
+      106.101521,
+      30.839323
+    ],
+    "uplink_mhz": "433.1875",
+    "downlink_mhz": "439.2875",
+    "offset": "+6.1000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": "88.5",
+    "url": "https://www.qso.cc/zh-CN/relays/284"
+  },
+  {
+    "id": 286,
+    "name": "蓬安 #286 70cm FM CN",
+    "grid": "OM31fa",
+    "wgs84": [
+      106.4191,
+      31.0297
+    ],
+    "gcj02": [
+      106.423212,
+      31.027529
+    ],
+    "uplink_mhz": "431.2500",
+    "downlink_mhz": "439.2500",
+    "offset": "+8.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/286"
+  },
+  {
+    "id": 287,
+    "name": "蓬安 #287 70cm FM CN",
+    "grid": "OM31ea",
+    "wgs84": [
+      106.4007,
+      31.0299
+    ],
+    "gcj02": [
+      106.404813,
+      31.027736
+    ],
+    "uplink_mhz": "431.1500",
+    "downlink_mhz": "439.1500",
+    "offset": "+8.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/287"
+  },
+  {
+    "id": 288,
+    "name": "蓬安县应急救援协会 #288 70cm FM CN",
+    "grid": "OM31ea",
+    "wgs84": [
+      106.4097,
+      31.0306
+    ],
+    "gcj02": [
+      106.413815,
+      31.028435
+    ],
+    "uplink_mhz": "431.5000",
+    "downlink_mhz": "439.5000",
+    "offset": "+8.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/288"
+  },
+  {
+    "id": 289,
+    "name": "西充 #289 70cm FM CN",
+    "grid": "OM20wx",
+    "wgs84": [
+      105.8891,
+      30.9963
+    ],
+    "gcj02": [
+      105.892662,
+      30.993742
+    ],
+    "uplink_mhz": "430.2000",
+    "downlink_mhz": "438.2000",
+    "offset": "+8.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/289"
+  },
+  {
+    "id": 290,
+    "name": "营山 #290 70cm FM CN",
+    "grid": "OM31gb",
+    "wgs84": [
+      106.5818,
+      31.08
+    ],
+    "gcj02": [
+      106.585578,
+      31.077502
+    ],
+    "uplink_mhz": "431.8250",
+    "downlink_mhz": "439.8250",
+    "offset": "+8.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/290"
+  },
+  {
+    "id": 291,
+    "name": "阆中 #291 2m FM CN",
+    "grid": "OM21xn",
+    "wgs84": [
+      105.9978,
+      31.5667
+    ],
+    "gcj02": [
+      106.001625,
+      31.56453
+    ],
+    "uplink_mhz": "144.5250",
+    "downlink_mhz": "147.6250",
+    "offset": "+3.1000 MHz",
+    "tx_ctcss": null,
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/291"
+  },
+  {
+    "id": 292,
+    "name": "阆中 #292 70cm FM CN",
+    "grid": "OM21xo",
+    "wgs84": [
+      105.9764,
+      31.595
+    ],
+    "gcj02": [
+      105.980149,
+      31.592768
+    ],
+    "uplink_mhz": "431.2000",
+    "downlink_mhz": "439.3000",
+    "offset": "+8.1000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/292"
+  },
+  {
+    "id": 293,
+    "name": "达州 #293 70cm FM CN",
+    "grid": "OM31sc",
+    "wgs84": [
+      107.5306,
+      31.1186
+    ],
+    "gcj02": [
+      107.53505,
+      31.116228
+    ],
+    "uplink_mhz": "434.4000",
+    "downlink_mhz": "439.4000",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/293"
+  },
+  {
+    "id": 294,
+    "name": "大竹 #294 70cm FM CN",
+    "grid": "OM30nr",
+    "wgs84": [
+      107.0926,
+      30.7251
+    ],
+    "gcj02": [
+      107.097139,
+      30.722776
+    ],
+    "uplink_mhz": "431.7000",
+    "downlink_mhz": "438.7000",
+    "offset": "+7.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": "88.5",
+    "url": "https://www.qso.cc/zh-CN/relays/294"
+  },
+  {
+    "id": 295,
+    "name": "渠县 #295 70cm FM CN",
+    "grid": "OM30lu",
+    "wgs84": [
+      106.9712,
+      30.8482
+    ],
+    "gcj02": [
+      106.975347,
+      30.845671
+    ],
+    "uplink_mhz": "430.4000",
+    "downlink_mhz": "439.4000",
+    "offset": "+9.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": "88.5",
+    "url": "https://www.qso.cc/zh-CN/relays/295"
+  },
+  {
+    "id": 297,
+    "name": "汉源 #297 70cm FM CN",
+    "grid": "OL19hi",
+    "wgs84": [
+      102.6465,
+      29.3457
+    ],
+    "gcj02": [
+      102.647917,
+      29.342693
+    ],
+    "uplink_mhz": "434.1750",
+    "downlink_mhz": "439.1750",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/297"
+  },
+  {
+    "id": 298,
+    "name": "九襄 #298 70cm FM CN",
+    "grid": "OL19hl",
+    "wgs84": [
+      102.5994,
+      29.4651
+    ],
+    "gcj02": [
+      102.600752,
+      29.462113
+    ],
+    "uplink_mhz": "431.6000",
+    "downlink_mhz": "439.6000",
+    "offset": "+8.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/298"
+  },
+  {
+    "id": 299,
+    "name": "九寨沟 #299 70cm FM CN",
+    "grid": "OM23cg",
+    "wgs84": [
+      104.2382,
+      33.256
+    ],
+    "gcj02": [
+      104.240694,
+      33.254129
+    ],
+    "uplink_mhz": "430.3250",
+    "downlink_mhz": "439.3250",
+    "offset": "+9.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/299"
+  },
+  {
+    "id": 300,
+    "name": "若尔盖 #300 2m FM CN",
+    "grid": "OM13ln",
+    "wgs84": [
+      102.9608,
+      33.5814
+    ],
+    "gcj02": [
+      102.962591,
+      33.579565
+    ],
+    "uplink_mhz": "142.5500",
+    "downlink_mhz": "145.5500",
+    "offset": "+3.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/300"
+  },
+  {
+    "id": 301,
+    "name": "理塘县应急 #301 70cm FM CN",
+    "grid": "OM00da",
+    "wgs84": [
+      100.2667,
+      30.0031
+    ],
+    "gcj02": [
+      100.267912,
+      30.000369
+    ],
+    "uplink_mhz": "431.9750",
+    "downlink_mhz": "439.8750",
+    "offset": "+7.9000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/301"
+  },
+  {
+    "id": 302,
+    "name": "西昌 #302 70cm FM CN",
+    "grid": "OL17dv",
+    "wgs84": [
+      102.2625,
+      27.8918
+    ],
+    "gcj02": [
+      102.263993,
+      27.888363
+    ],
+    "uplink_mhz": "434.5250",
+    "downlink_mhz": "439.5250",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/302"
+  },
+  {
+    "id": 303,
+    "name": "广安 #303 70cm FM CN",
+    "grid": "OM30hl",
+    "wgs84": [
+      106.6316,
+      30.4597
+    ],
+    "gcj02": [
+      106.635388,
+      30.456922
+    ],
+    "uplink_mhz": "430.0750",
+    "downlink_mhz": "438.0750",
+    "offset": "+8.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/303"
+  },
+  {
+    "id": 304,
+    "name": "巴南协会 #304 70cm FM CN",
+    "grid": "OL39gj",
+    "wgs84": [
+      106.5506,
+      29.405
+    ],
+    "gcj02": [
+      106.55431,
+      29.402082
+    ],
+    "uplink_mhz": "431.1100",
+    "downlink_mhz": "437.1100",
+    "offset": "+6.0000 MHz",
+    "tx_ctcss": "118.8",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/304"
+  },
+  {
+    "id": 305,
+    "name": "长寿 #305 70cm FM CN",
+    "grid": "OL39nu",
+    "wgs84": [
+      107.0854,
+      29.8607
+    ],
+    "gcj02": [
+      107.089872,
+      29.858234
+    ],
+    "uplink_mhz": "431.4500",
+    "downlink_mhz": "439.4500",
+    "offset": "+8.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/305"
+  },
+  {
+    "id": 306,
+    "name": "歌乐山 #306 70cm FM CN",
+    "grid": "OL39en",
+    "wgs84": [
+      106.4145,
+      29.572
+    ],
+    "gcj02": [
+      106.418521,
+      29.569472
+    ],
+    "uplink_mhz": "432.7900",
+    "downlink_mhz": "438.7900",
+    "offset": "+6.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/306"
+  },
+  {
+    "id": 307,
+    "name": "江津DMR #307 70cm FM CN",
+    "grid": "OL39dh",
+    "wgs84": [
+      106.2556,
+      29.293
+    ],
+    "gcj02": [
+      106.259348,
+      29.290147
+    ],
+    "uplink_mhz": "430.0600",
+    "downlink_mhz": "439.8600",
+    "offset": "+9.8000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": "88.5",
+    "url": "https://www.qso.cc/zh-CN/relays/307"
+  },
+  {
+    "id": 308,
+    "name": "黔江区业余应急中继 #308 70cm FM CN",
+    "grid": "OL49jm",
+    "wgs84": [
+      108.7666,
+      29.536
+    ],
+    "gcj02": [
+      108.770974,
+      29.533304
+    ],
+    "uplink_mhz": "431.8250",
+    "downlink_mhz": "439.8250",
+    "offset": "+8.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/308"
+  },
+  {
+    "id": 309,
+    "name": "重庆中梁山DMR #309 70cm FM CN",
+    "grid": "OL39fl",
+    "wgs84": [
+      106.4407,
+      29.4619
+    ],
+    "gcj02": [
+      106.444691,
+      29.459298
+    ],
+    "uplink_mhz": "431.3800",
+    "downlink_mhz": "438.3800",
+    "offset": "+7.0000 MHz",
+    "tx_ctcss": "118.8",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/309"
+  },
+  {
+    "id": 310,
+    "name": "綦江打通中继 #310 70cm FM CN",
+    "grid": "OL38io",
+    "wgs84": [
+      106.67,
+      28.6156
+    ],
+    "gcj02": [
+      106.673776,
+      28.612166
+    ],
+    "uplink_mhz": "430.5200",
+    "downlink_mhz": "438.5200",
+    "offset": "+8.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/310"
+  },
+  {
+    "id": 311,
+    "name": "合川U段 #311 70cm FM CN",
+    "grid": "OM30ca",
+    "wgs84": [
+      106.237,
+      30.0025
+    ],
+    "gcj02": [
+      106.240788,
+      29.999846
+    ],
+    "uplink_mhz": "430.8500",
+    "downlink_mhz": "438.8500",
+    "offset": "+8.0000 MHz",
+    "tx_ctcss": "110.9",
+    "rx_ctcss": "110.9",
+    "url": "https://www.qso.cc/zh-CN/relays/311"
+  },
+  {
+    "id": 312,
+    "name": "黔江 #312 70cm FM CN",
+    "grid": "OL49jm",
+    "wgs84": [
+      108.7664,
+      29.5398
+    ],
+    "gcj02": [
+      108.770774,
+      29.537106
+    ],
+    "uplink_mhz": "431.8250",
+    "downlink_mhz": "439.8250",
+    "offset": "+8.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/312"
+  },
+  {
+    "id": 313,
+    "name": "永川协会 #313 2m FM CN",
+    "grid": "OL29wj",
+    "wgs84": [
+      105.8996,
+      29.3821
+    ],
+    "gcj02": [
+      105.903068,
+      29.379111
+    ],
+    "uplink_mhz": "144.2000",
+    "downlink_mhz": "147.9950",
+    "offset": "+3.7950 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": "88.5",
+    "url": "https://www.qso.cc/zh-CN/relays/313"
+  },
+  {
+    "id": 314,
+    "name": "铜梁龙乡一号 #314 70cm FM CN",
+    "grid": "OL39at",
+    "wgs84": [
+      106.0526,
+      29.8303
+    ],
+    "gcj02": [
+      106.056497,
+      29.827775
+    ],
+    "uplink_mhz": "430.9500",
+    "downlink_mhz": "438.9500",
+    "offset": "+8.0000 MHz",
+    "tx_ctcss": null,
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/314"
+  },
+  {
+    "id": 315,
+    "name": "潼南区 #315 70cm FM CN",
+    "grid": "OM20we",
+    "wgs84": [
+      105.8367,
+      30.1934
+    ],
+    "gcj02": [
+      105.840283,
+      30.190628
+    ],
+    "uplink_mhz": "433.9250",
+    "downlink_mhz": "438.9250",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/315"
+  },
+  {
+    "id": 316,
+    "name": "万州1大垭口 #316 70cm FM CN",
+    "grid": "OM40ew",
+    "wgs84": [
+      108.3398,
+      30.918
+    ],
+    "gcj02": [
+      108.344322,
+      30.915731
+    ],
+    "uplink_mhz": "430.7000",
+    "downlink_mhz": "439.8000",
+    "offset": "+9.1000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/316"
+  },
+  {
+    "id": 318,
+    "name": "赣州南康 #318 70cm FM CN",
+    "grid": "OL75jp",
+    "wgs84": [
+      114.7642,
+      25.6605
+    ],
+    "gcj02": [
+      114.769072,
+      25.657572
+    ],
+    "uplink_mhz": "434.9500",
+    "downlink_mhz": "439.9500",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/318"
+  },
+  {
+    "id": 319,
+    "name": "赣州峰山 #319 70cm FM CN",
+    "grid": "OL75ms",
+    "wgs84": [
+      115.0118,
+      25.7563
+    ],
+    "gcj02": [
+      115.016752,
+      25.753362
+    ],
+    "uplink_mhz": "434.8750",
+    "downlink_mhz": "439.8750",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/319"
+  },
+  {
+    "id": 320,
+    "name": "于都数模 #320 70cm FM CN",
+    "grid": "OL75qx",
+    "wgs84": [
+      115.4069,
+      25.9629
+    ],
+    "gcj02": [
+      115.412078,
+      25.959981
+    ],
+    "uplink_mhz": "431.6500",
+    "downlink_mhz": "439.6500",
+    "offset": "+8.0000 MHz",
+    "tx_ctcss": null,
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/320"
+  },
+  {
+    "id": 321,
+    "name": "南康蓝天户外 #321 70cm FM CN",
+    "grid": "OL75ip",
+    "wgs84": [
+      114.7427,
+      25.6658
+    ],
+    "gcj02": [
+      114.747575,
+      25.662872
+    ],
+    "uplink_mhz": "429.9500",
+    "downlink_mhz": "434.9500",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": "88.5",
+    "url": "https://www.qso.cc/zh-CN/relays/321"
+  },
+  {
+    "id": 322,
+    "name": "宜春 #322 70cm FM CN",
+    "grid": "OL77eu",
+    "wgs84": [
+      114.4112,
+      27.8352
+    ],
+    "gcj02": [
+      114.416512,
+      27.832097
+    ],
+    "uplink_mhz": "431.3700",
+    "downlink_mhz": "439.3700",
+    "offset": "+8.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/322"
+  },
+  {
+    "id": 323,
+    "name": "樟树 #323 70cm FM CN",
+    "grid": "OL78sb",
+    "wgs84": [
+      115.5592,
+      28.0696
+    ],
+    "gcj02": [
+      115.564145,
+      28.066138
+    ],
+    "uplink_mhz": "431.8500",
+    "downlink_mhz": "439.8500",
+    "offset": "+8.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/323"
+  },
+  {
+    "id": 324,
+    "name": "吉安 #324 70cm FM CN",
+    "grid": "OL77lc",
+    "wgs84": [
+      114.9945,
+      27.1194
+    ],
+    "gcj02": [
+      114.999491,
+      27.116054
+    ],
+    "uplink_mhz": "431.7750",
+    "downlink_mhz": "439.7750",
+    "offset": "+8.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/324"
+  },
+  {
+    "id": 325,
+    "name": "永丰县沙溪镇 #325 70cm FM CN",
+    "grid": "OL76tv",
+    "wgs84": [
+      115.5932,
+      26.8977
+    ],
+    "gcj02": [
+      115.598013,
+      26.894134
+    ],
+    "uplink_mhz": "431.8000",
+    "downlink_mhz": "439.8000",
+    "offset": "+8.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/325"
+  },
+  {
+    "id": 326,
+    "name": "上饶 #326 70cm FM CN",
+    "grid": "OL88xk",
+    "wgs84": [
+      117.9275,
+      28.4525
+    ],
+    "gcj02": [
+      117.93246,
+      28.44907
+    ],
+    "uplink_mhz": "433.8500",
+    "downlink_mhz": "438.8500",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": null,
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/326"
+  },
+  {
+    "id": 327,
+    "name": "玉山 #327 70cm FM CN",
+    "grid": "OL98cq",
+    "wgs84": [
+      118.249,
+      28.6929
+    ],
+    "gcj02": [
+      118.254025,
+      28.689754
+    ],
+    "uplink_mhz": "431.5250",
+    "downlink_mhz": "439.5250",
+    "offset": "+8.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": "88.5",
+    "url": "https://www.qso.cc/zh-CN/relays/327"
+  },
+  {
+    "id": 328,
+    "name": "德兴 #328 2m FM CN",
+    "grid": "OL88sw",
+    "wgs84": [
+      117.5766,
+      28.949
+    ],
+    "gcj02": [
+      117.581691,
+      28.945856
+    ],
+    "uplink_mhz": "144.1800",
+    "downlink_mhz": "147.9800",
+    "offset": "+3.8000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/328"
+  },
+  {
+    "id": 329,
+    "name": "横峰 #329 70cm FM CN",
+    "grid": "OL88tj",
+    "wgs84": [
+      117.5939,
+      28.4132
+    ],
+    "gcj02": [
+      117.598935,
+      28.409741
+    ],
+    "uplink_mhz": "439.6500",
+    "downlink_mhz": "439.6500",
+    "offset": "0.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/329"
+  },
+  {
+    "id": 330,
+    "name": "鄱阳 #330 70cm FM CN",
+    "grid": "OL89ia",
+    "wgs84": [
+      116.6932,
+      29.0131
+    ],
+    "gcj02": [
+      116.6981,
+      29.010116
+    ],
+    "uplink_mhz": "434.7000",
+    "downlink_mhz": "439.7000",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/330"
+  },
+  {
+    "id": 331,
+    "name": "九江庐山 #331 2m FM CN",
+    "grid": "OL89ak",
+    "wgs84": [
+      116.0405,
+      29.4537
+    ],
+    "gcj02": [
+      116.045681,
+      29.451184
+    ],
+    "uplink_mhz": "144.0750",
+    "downlink_mhz": "147.8750",
+    "offset": "+3.8000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/331"
+  },
+  {
+    "id": 332,
+    "name": "景德镇 #332 70cm FM CN",
+    "grid": "OL89og",
+    "wgs84": [
+      117.1836,
+      29.2767
+    ],
+    "gcj02": [
+      117.188909,
+      29.274053
+    ],
+    "uplink_mhz": "431.9000",
+    "downlink_mhz": "439.9000",
+    "offset": "+8.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/332"
+  },
+  {
+    "id": 340,
+    "name": "安亭中继 #340 70cm FM CN",
+    "grid": "PM01qf",
+    "wgs84": [
+      121.3575,
+      31.2422
+    ],
+    "gcj02": [
+      121.362107,
+      31.240331
+    ],
+    "uplink_mhz": "439.9500",
+    "downlink_mhz": "431.9500",
+    "offset": "-8.0000 MHz",
+    "tx_ctcss": null,
+    "rx_ctcss": "79.7",
+    "url": "https://www.qso.cc/zh-CN/relays/340"
+  },
+  {
+    "id": 347,
+    "name": "平度南村农业大学直频 #347 70cm FM CN",
+    "grid": "PM06bn",
+    "wgs84": [
+      120.1296,
+      36.5566
+    ],
+    "gcj02": [
+      120.134963,
+      36.557025
+    ],
+    "uplink_mhz": "438.6500",
+    "downlink_mhz": "438.6500",
+    "offset": "0.0000 MHz",
+    "tx_ctcss": null,
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/347"
+  },
+  {
+    "id": 351,
+    "name": "乌鲁木齐业余无线电中继台 #351 2m FM CN",
+    "grid": "NN33tt",
+    "wgs84": [
+      87.6029,
+      43.8121
+    ],
+    "gcj02": [
+      87.60574,
+      43.813306
+    ],
+    "uplink_mhz": "144.1000",
+    "downlink_mhz": "144.7000",
+    "offset": "+0.6000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/351"
+  },
+  {
+    "id": 361,
+    "name": "虹桥1125 #361 70cm FM CN",
+    "grid": "OM20dl",
+    "wgs84": [
+      104.2912,
+      30.4999
+    ],
+    "gcj02": [
+      104.293619,
+      30.497293
+    ],
+    "uplink_mhz": "439.4000",
+    "downlink_mhz": "430.8500",
+    "offset": "-8.5500 MHz",
+    "tx_ctcss": "136.5",
+    "rx_ctcss": "136.5",
+    "url": "https://www.qso.cc/zh-CN/relays/361"
+  },
+  {
+    "id": 365,
+    "name": "黄石无线电协会中继台 #365 70cm FM CN",
+    "grid": "OM70mf",
+    "wgs84": [
+      115.0477,
+      30.245
+    ],
+    "gcj02": [
+      115.053117,
+      30.242601
+    ],
+    "uplink_mhz": "432.6750",
+    "downlink_mhz": "439.6750",
+    "offset": "+7.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": "88.5",
+    "url": "https://www.qso.cc/zh-CN/relays/365"
+  },
+  {
+    "id": 367,
+    "name": "蕲春中继 #367 70cm FM CN",
+    "grid": "OM70ue",
+    "wgs84": [
+      115.6716,
+      30.1827
+    ],
+    "gcj02": [
+      115.676752,
+      30.180082
+    ],
+    "uplink_mhz": "430.7250",
+    "downlink_mhz": "439.7250",
+    "offset": "+9.0000 MHz",
+    "tx_ctcss": null,
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/367"
+  },
+  {
+    "id": 378,
+    "name": "龙口业余无线电中继 #378 70cm FM CN",
+    "grid": "PM07gp",
+    "wgs84": [
+      120.5129,
+      37.6426
+    ],
+    "gcj02": [
+      120.517866,
+      37.643402
+    ],
+    "uplink_mhz": "434.0750",
+    "downlink_mhz": "439.0750",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": "110.9",
+    "rx_ctcss": "110.9",
+    "url": "https://www.qso.cc/zh-CN/relays/378"
+  },
+  {
+    "id": 381,
+    "name": "BR3GDC #381 70cm FM CN",
+    "grid": "ON50ut",
+    "wgs84": [
+      111.6694,
+      40.8146
+    ],
+    "gcj02": [
+      111.676176,
+      40.815924
+    ],
+    "uplink_mhz": "431.6000",
+    "downlink_mhz": "439.6000",
+    "offset": "+8.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/381"
+  },
+  {
+    "id": 390,
+    "name": "酒泉业余无线电高山中继 #390 70cm FM CN",
+    "grid": "NM99fh",
+    "wgs84": [
+      98.4662,
+      39.3018
+    ],
+    "gcj02": [
+      98.466915,
+      39.302574
+    ],
+    "uplink_mhz": "431.3900",
+    "downlink_mhz": "439.3900",
+    "offset": "+8.0000 MHz",
+    "tx_ctcss": null,
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/390"
+  },
+  {
+    "id": 391,
+    "name": "酒泉业余无线电城市中继 #391 70cm FM CN",
+    "grid": "NM99gr",
+    "wgs84": [
+      98.5122,
+      39.7169
+    ],
+    "gcj02": [
+      98.512772,
+      39.717668
+    ],
+    "uplink_mhz": "431.3500",
+    "downlink_mhz": "439.3500",
+    "offset": "+8.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/391"
+  },
+  {
+    "id": 394,
+    "name": "BR7IAU #394 70cm FM CN",
+    "grid": "OL52ss",
+    "wgs84": [
+      111.5731,
+      22.7523
+    ],
+    "gcj02": [
+      111.5781,
+      22.749284
+    ],
+    "uplink_mhz": "434.4250",
+    "downlink_mhz": "439.4250",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/394"
+  },
+  {
+    "id": 395,
+    "name": "BR7IAF #395 70cm FM CN",
+    "grid": "OL52xw",
+    "wgs84": [
+      111.9815,
+      22.9572
+    ],
+    "gcj02": [
+      111.986642,
+      22.954382
+    ],
+    "uplink_mhz": "434.7250",
+    "downlink_mhz": "439.7250",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/395"
+  },
+  {
+    "id": 396,
+    "name": "兰陵县 #396 70cm FM CN",
+    "grid": "OM94au",
+    "wgs84": [
+      118.0583,
+      34.8415
+    ],
+    "gcj02": [
+      118.064166,
+      34.840816
+    ],
+    "uplink_mhz": "434.5250",
+    "downlink_mhz": "439.5250",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/396"
+  },
+  {
+    "id": 397,
+    "name": "黄骅中继台 #397 70cm FM CN",
+    "grid": "OM88pi",
+    "wgs84": [
+      117.3304,
+      38.3698
+    ],
+    "gcj02": [
+      117.336737,
+      38.37058
+    ],
+    "uplink_mhz": "431.8100",
+    "downlink_mhz": "439.8100",
+    "offset": "+8.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/397"
+  },
+  {
+    "id": 398,
+    "name": "定远中继 #398 70cm FM CN",
+    "grid": "OM82um",
+    "wgs84": [
+      117.6875,
+      32.5123
+    ],
+    "gcj02": [
+      117.69302,
+      32.510162
+    ],
+    "uplink_mhz": "430.8750",
+    "downlink_mhz": "439.8750",
+    "offset": "+9.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/398"
+  },
+  {
+    "id": 400,
+    "name": "张家口中继 #400 70cm FM CN",
+    "grid": "ON70kt",
+    "wgs84": [
+      114.8587,
+      40.793
+    ],
+    "gcj02": [
+      114.864849,
+      40.794333
+    ],
+    "uplink_mhz": "439.2750",
+    "downlink_mhz": "434.2750",
+    "offset": "-5.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/400"
+  },
+  {
+    "id": 402,
+    "name": "蒙山中继 #402 70cm FM CN",
+    "grid": "OM85wm",
+    "wgs84": [
+      117.8629,
+      35.5284
+    ],
+    "gcj02": [
+      117.868561,
+      35.528088
+    ],
+    "uplink_mhz": "434.7500",
+    "downlink_mhz": "439.7500",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/402"
+  },
+  {
+    "id": 403,
+    "name": "BR7IAR #403 70cm FM CN",
+    "grid": "OL62de",
+    "wgs84": [
+      112.2986,
+      22.1793
+    ],
+    "gcj02": [
+      112.303744,
+      22.176522
+    ],
+    "uplink_mhz": "439.2250",
+    "downlink_mhz": "434.2250",
+    "offset": "-5.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": "88.5",
+    "url": "https://www.qso.cc/zh-CN/relays/403"
+  },
+  {
+    "id": 404,
+    "name": "BR7JCB #404 70cm FM CN",
+    "grid": "OL62qw",
+    "wgs84": [
+      113.3777,
+      22.9357
+    ],
+    "gcj02": [
+      113.3832,
+      22.933111
+    ],
+    "uplink_mhz": "434.4750",
+    "downlink_mhz": "439.4750",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": "88.5",
+    "url": "https://www.qso.cc/zh-CN/relays/404"
+  },
+  {
+    "id": 405,
+    "name": "BR7JCC #405 70cm FM CN",
+    "grid": "OL63pc",
+    "wgs84": [
+      113.3121,
+      23.0868
+    ],
+    "gcj02": [
+      113.317495,
+      23.084167
+    ],
+    "uplink_mhz": "434.3250",
+    "downlink_mhz": "439.3250",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": "107.2",
+    "rx_ctcss": "107.2",
+    "url": "https://www.qso.cc/zh-CN/relays/405"
+  },
+  {
+    "id": 406,
+    "name": "BR4JJ #406 70cm FM CN",
+    "grid": "OM97dm",
+    "wgs84": [
+      118.2514,
+      37.5036
+    ],
+    "gcj02": [
+      118.257284,
+      37.504377
+    ],
+    "uplink_mhz": "434.3250",
+    "downlink_mhz": "439.3250",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/406"
+  },
+  {
+    "id": 407,
+    "name": "南阳北 #407 70cm FM CN",
+    "grid": "OM63ga",
+    "wgs84": [
+      112.5433,
+      33.0266
+    ],
+    "gcj02": [
+      112.549104,
+      33.024588
+    ],
+    "uplink_mhz": "434.7250",
+    "downlink_mhz": "439.7250",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": null,
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/407"
+  },
+  {
+    "id": 408,
+    "name": "438700 #408 70cm FM CN",
+    "grid": "OL15ib",
+    "wgs84": [
+      102.71,
+      25.0421
+    ],
+    "gcj02": [
+      102.711437,
+      25.039124
+    ],
+    "uplink_mhz": "430.7000",
+    "downlink_mhz": "438.7000",
+    "offset": "+8.0000 MHz",
+    "tx_ctcss": null,
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/408"
+  },
+  {
+    "id": 409,
+    "name": "BG8ODX #409 70cm FM CN",
+    "grid": "OL26vb",
+    "wgs84": [
+      105.7521,
+      26.0619
+    ],
+    "gcj02": [
+      105.755557,
+      26.058628
+    ],
+    "uplink_mhz": "431.8500",
+    "downlink_mhz": "439.8500",
+    "offset": "+8.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/409"
+  },
+  {
+    "id": 410,
+    "name": "BR4JI #410 70cm FM CN",
+    "grid": "OM97gk",
+    "wgs84": [
+      118.5414,
+      37.4575
+    ],
+    "gcj02": [
+      118.547046,
+      37.458156
+    ],
+    "uplink_mhz": "434.7750",
+    "downlink_mhz": "439.7750",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": "88.5",
+    "url": "https://www.qso.cc/zh-CN/relays/410"
+  },
+  {
+    "id": 411,
+    "name": "BR3GE #411 70cm FM CN",
+    "grid": "ON40wp",
+    "wgs84": [
+      109.8394,
+      40.6303
+    ],
+    "gcj02": [
+      109.845103,
+      40.631432
+    ],
+    "uplink_mhz": "438.8000",
+    "downlink_mhz": "433.8000",
+    "offset": "-5.0000 MHz",
+    "tx_ctcss": "94.8",
+    "rx_ctcss": "94.8",
+    "url": "https://www.qso.cc/zh-CN/relays/411"
+  },
+  {
+    "id": 412,
+    "name": "BR5AI #412 2m FM CN",
+    "grid": "OL99ut",
+    "wgs84": [
+      119.7124,
+      29.8257
+    ],
+    "gcj02": [
+      119.717253,
+      29.823198
+    ],
+    "uplink_mhz": "144.8000",
+    "downlink_mhz": "145.4000",
+    "offset": "+0.6000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/412"
+  },
+  {
+    "id": 413,
+    "name": "BR4QC #413 70cm FM CN",
+    "grid": "OM86lo",
+    "wgs84": [
+      116.9658,
+      36.6195
+    ],
+    "gcj02": [
+      116.971495,
+      36.619635
+    ],
+    "uplink_mhz": "439.3150",
+    "downlink_mhz": "434.3150",
+    "offset": "-5.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/413"
+  },
+  {
+    "id": 414,
+    "name": "BR4JG #414 70cm FM CN",
+    "grid": "PM06gv",
+    "wgs84": [
+      120.5289,
+      36.9117
+    ],
+    "gcj02": [
+      120.533726,
+      36.912116
+    ],
+    "uplink_mhz": "439.0750",
+    "downlink_mhz": "434.0750",
+    "offset": "-5.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": "88.5",
+    "url": "https://www.qso.cc/zh-CN/relays/414"
+  },
+  {
+    "id": 415,
+    "name": "德州市业余无线电中继台 #415 70cm FM CN",
+    "grid": "OM87el",
+    "wgs84": [
+      116.3403,
+      37.4983
+    ],
+    "gcj02": [
+      116.346173,
+      37.499153
+    ],
+    "uplink_mhz": "432.7000",
+    "downlink_mhz": "439.7000",
+    "offset": "+7.0000 MHz",
+    "tx_ctcss": "94.8",
+    "rx_ctcss": "94.8",
+    "url": "https://www.qso.cc/zh-CN/relays/415"
+  },
+  {
+    "id": 416,
+    "name": "BR4IM #416 70cm FM CN",
+    "grid": "PM16ew",
+    "wgs84": [
+      122.4049,
+      36.9175
+    ],
+    "gcj02": [
+      122.409865,
+      36.918226
+    ],
+    "uplink_mhz": "438.6500",
+    "downlink_mhz": "433.6500",
+    "offset": "-5.0000 MHz",
+    "tx_ctcss": "110.9",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/416"
+  },
+  {
+    "id": 417,
+    "name": "BY3MJ #417 70cm FM CN",
+    "grid": "OM78eb",
+    "wgs84": [
+      114.4114,
+      38.0705
+    ],
+    "gcj02": [
+      114.417706,
+      38.071338
+    ],
+    "uplink_mhz": "433.7750",
+    "downlink_mhz": "439.7750",
+    "offset": "+6.0000 MHz",
+    "tx_ctcss": "91.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/417"
+  },
+  {
+    "id": 418,
+    "name": "439400 #418 70cm FM CN",
+    "grid": "OM78eb",
+    "wgs84": [
+      114.4113,
+      38.0711
+    ],
+    "gcj02": [
+      114.417606,
+      38.071938
+    ],
+    "uplink_mhz": "430.3750",
+    "downlink_mhz": "439.4000",
+    "offset": "+9.0250 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/418"
+  },
+  {
+    "id": 420,
+    "name": "石家庄DMR互联 #420 70cm DMR CN",
+    "grid": "OM78eb",
+    "wgs84": [
+      114.4113,
+      38.0709
+    ],
+    "gcj02": [
+      114.417606,
+      38.071738
+    ],
+    "uplink_mhz": "430.6500",
+    "downlink_mhz": "439.6500",
+    "offset": "+9.0000 MHz",
+    "tx_ctcss": null,
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/420"
+  },
+  {
+    "id": 421,
+    "name": "无锡中继 #421 70cm FM CN",
+    "grid": "PM01cn",
+    "wgs84": [
+      120.2466,
+      31.5794
+    ],
+    "gcj02": [
+      120.251188,
+      31.577456
+    ],
+    "uplink_mhz": "431.5500",
+    "downlink_mhz": "438.5500",
+    "offset": "+7.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/421"
+  },
+  {
+    "id": 425,
+    "name": "利津县业余中继台 #425 70cm FM CN",
+    "grid": "OM97dm",
+    "wgs84": [
+      118.2514,
+      37.5036
+    ],
+    "gcj02": [
+      118.257284,
+      37.504377
+    ],
+    "uplink_mhz": "434.4000",
+    "downlink_mhz": "439.4000",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/425"
+  },
+  {
+    "id": 426,
+    "name": "BR7JDJ #426 70cm FM CN",
+    "grid": "OL63re",
+    "wgs84": [
+      113.4785,
+      23.1781
+    ],
+    "gcj02": [
+      113.483885,
+      23.175504
+    ],
+    "uplink_mhz": "439.4000",
+    "downlink_mhz": "434.4000",
+    "offset": "-5.0000 MHz",
+    "tx_ctcss": null,
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/426"
+  },
+  {
+    "id": 428,
+    "name": "BR7JDA #428 70cm FM CN",
+    "grid": "OL63pd",
+    "wgs84": [
+      113.2663,
+      23.1301
+    ],
+    "gcj02": [
+      113.271631,
+      23.127425
+    ],
+    "uplink_mhz": "434.1000",
+    "downlink_mhz": "439.1000",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": "110.9",
+    "rx_ctcss": "110.9",
+    "url": "https://www.qso.cc/zh-CN/relays/428"
+  },
+  {
+    "id": 429,
+    "name": "BR7JDK #429 70cm FM CN",
+    "grid": "OL63oc",
+    "wgs84": [
+      113.2169,
+      23.0866
+    ],
+    "gcj02": [
+      113.222239,
+      23.083922
+    ],
+    "uplink_mhz": "434.3750",
+    "downlink_mhz": "439.3750",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": "118.8",
+    "rx_ctcss": "118.8",
+    "url": "https://www.qso.cc/zh-CN/relays/429"
+  },
+  {
+    "id": 430,
+    "name": "BR4MT #430 70cm FM CN",
+    "grid": "OM86ng",
+    "wgs84": [
+      117.1047,
+      36.2791
+    ],
+    "gcj02": [
+      117.110788,
+      36.279373
+    ],
+    "uplink_mhz": "434.1000",
+    "downlink_mhz": "439.1000",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": null,
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/430"
+  },
+  {
+    "id": 431,
+    "name": "淮安市无线电运动协会中继 #431 70cm FM CN",
+    "grid": "OM93mo",
+    "wgs84": [
+      119.0187,
+      33.623
+    ],
+    "gcj02": [
+      119.024171,
+      33.62162
+    ],
+    "uplink_mhz": "439.5250",
+    "downlink_mhz": "430.5250",
+    "offset": "-9.0000 MHz",
+    "tx_ctcss": null,
+    "rx_ctcss": "88.5",
+    "url": "https://www.qso.cc/zh-CN/relays/431"
+  },
+  {
+    "id": 433,
+    "name": "博州火腿业余中继 #433 70cm FM CN",
+    "grid": "NN14au",
+    "wgs84": [
+      82.0608,
+      44.855
+    ],
+    "gcj02": [
+      82.064069,
+      44.856006
+    ],
+    "uplink_mhz": "439.8500",
+    "downlink_mhz": "434.8500",
+    "offset": "-5.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": "88.5",
+    "url": "https://www.qso.cc/zh-CN/relays/433"
+  },
+  {
+    "id": 434,
+    "name": "驻马店中继 #434 70cm FM CN",
+    "grid": "OM73aa",
+    "wgs84": [
+      114.0517,
+      33.0072
+    ],
+    "gcj02": [
+      114.057646,
+      33.005458
+    ],
+    "uplink_mhz": "432.4250",
+    "downlink_mhz": "439.4250",
+    "offset": "+7.0000 MHz",
+    "tx_ctcss": "97.4",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/434"
+  },
+  {
+    "id": 435,
+    "name": "西平中继 #435 70cm FM CN",
+    "grid": "OM73aj",
+    "wgs84": [
+      114.0127,
+      33.3785
+    ],
+    "gcj02": [
+      114.018594,
+      33.376904
+    ],
+    "uplink_mhz": "431.8750",
+    "downlink_mhz": "439.8750",
+    "offset": "+8.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/435"
+  },
+  {
+    "id": 437,
+    "name": "石狮测试 #437 70cm FM CN",
+    "grid": "OL94ir",
+    "wgs84": [
+      118.6825,
+      24.7246
+    ],
+    "gcj02": [
+      118.68705,
+      24.721689
+    ],
+    "uplink_mhz": "434.4250",
+    "downlink_mhz": "439.6500",
+    "offset": "+5.2250 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/437"
+  },
+  {
+    "id": 438,
+    "name": "永安直频 #438 70cm FM CN",
+    "grid": "OL85qx",
+    "wgs84": [
+      117.3626,
+      25.9724
+    ],
+    "gcj02": [
+      117.367801,
+      25.969464
+    ],
+    "uplink_mhz": "433.6900",
+    "downlink_mhz": "433.6900",
+    "offset": "0.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/438"
+  },
+  {
+    "id": 439,
+    "name": "BR6QZZ #439 70cm FM CN",
+    "grid": "OM70dp",
+    "wgs84": [
+      114.2586,
+      30.6461
+    ],
+    "gcj02": [
+      114.264019,
+      30.64366
+    ],
+    "uplink_mhz": "430.8000",
+    "downlink_mhz": "438.8000",
+    "offset": "+8.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": "88.5",
+    "url": "https://www.qso.cc/zh-CN/relays/439"
+  },
+  {
+    "id": 440,
+    "name": "武汉DMR数模中继台 #440 70cm FM CN",
+    "grid": "OM70dp",
+    "wgs84": [
+      114.2587,
+      30.6462
+    ],
+    "gcj02": [
+      114.264119,
+      30.64376
+    ],
+    "uplink_mhz": "431.1000",
+    "downlink_mhz": "439.1000",
+    "offset": "+8.0000 MHz",
+    "tx_ctcss": null,
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/440"
+  },
+  {
+    "id": 441,
+    "name": "武汉750数模联网中继 #441 70cm FM CN",
+    "grid": "OM70dp",
+    "wgs84": [
+      114.2588,
+      30.6463
+    ],
+    "gcj02": [
+      114.264219,
+      30.643861
+    ],
+    "uplink_mhz": "431.7500",
+    "downlink_mhz": "439.7500",
+    "offset": "+8.0000 MHz",
+    "tx_ctcss": null,
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/441"
+  },
+  {
+    "id": 442,
+    "name": "武汉438450中继 #442 70cm FM CN",
+    "grid": "OM70dp",
+    "wgs84": [
+      114.2589,
+      30.6464
+    ],
+    "gcj02": [
+      114.264319,
+      30.643961
+    ],
+    "uplink_mhz": "430.4500",
+    "downlink_mhz": "438.4500",
+    "offset": "+8.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": "88.5",
+    "url": "https://www.qso.cc/zh-CN/relays/442"
+  },
+  {
+    "id": 443,
+    "name": "武汉438600数字联网中继 #443 70cm CN",
+    "grid": "OM70dp",
+    "wgs84": [
+      114.259,
+      30.6465
+    ],
+    "gcj02": [
+      114.264419,
+      30.644061
+    ],
+    "uplink_mhz": "430.6000",
+    "downlink_mhz": "438.6000",
+    "offset": "+8.0000 MHz",
+    "tx_ctcss": null,
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/443"
+  },
+  {
+    "id": 444,
+    "name": "确山业余无线电中继台 #444 70cm FM CN",
+    "grid": "OM72as",
+    "wgs84": [
+      114.0195,
+      32.79
+    ],
+    "gcj02": [
+      114.025355,
+      32.788037
+    ],
+    "uplink_mhz": "431.7650",
+    "downlink_mhz": "439.7650",
+    "offset": "+8.0000 MHz",
+    "tx_ctcss": "97.4",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/444"
+  },
+  {
+    "id": 445,
+    "name": "BR3OM #445 70cm FM CN",
+    "grid": "OM99co",
+    "wgs84": [
+      118.193,
+      39.62
+    ],
+    "gcj02": [
+      118.19924,
+      39.621283
+    ],
+    "uplink_mhz": "432.6700",
+    "downlink_mhz": "438.9700",
+    "offset": "+6.3000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/445"
+  },
+  {
+    "id": 446,
+    "name": "BR6LX #446 70cm FM CN",
+    "grid": "OM64kl",
+    "wgs84": [
+      112.8406,
+      34.4933
+    ],
+    "gcj02": [
+      112.846625,
+      34.49194
+    ],
+    "uplink_mhz": "430.1500",
+    "downlink_mhz": "439.6500",
+    "offset": "+9.5000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/446"
+  },
+  {
+    "id": 447,
+    "name": "罗田天堂寨 #447 70cm FM CN",
+    "grid": "OM71vc",
+    "wgs84": [
+      115.7683,
+      31.1086
+    ],
+    "gcj02": [
+      115.7736,
+      31.106428
+    ],
+    "uplink_mhz": "430.9375",
+    "downlink_mhz": "438.9375",
+    "offset": "+8.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/447"
+  },
+  {
+    "id": 448,
+    "name": "BR2JJL #448 70cm FM CN",
+    "grid": "PN33gu",
+    "wgs84": [
+      126.5377,
+      43.8668
+    ],
+    "gcj02": [
+      126.543432,
+      43.869064
+    ],
+    "uplink_mhz": "434.7500",
+    "downlink_mhz": "439.7500",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": "88.5",
+    "url": "https://www.qso.cc/zh-CN/relays/448"
+  },
+  {
+    "id": 449,
+    "name": "BG2GZL #449 70cm FM CN",
+    "grid": "PN35xe",
+    "wgs84": [
+      127.9597,
+      45.1978
+    ],
+    "gcj02": [
+      127.965975,
+      45.199842
+    ],
+    "uplink_mhz": "438.8500",
+    "downlink_mhz": "438.8500",
+    "offset": "0.0000 MHz",
+    "tx_ctcss": null,
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/449"
+  },
+  {
+    "id": 450,
+    "name": "平原县业余无线电中继台 #450 70cm FM CN",
+    "grid": "OM87db",
+    "wgs84": [
+      116.2672,
+      37.0447
+    ],
+    "gcj02": [
+      116.272897,
+      37.045215
+    ],
+    "uplink_mhz": "434.2350",
+    "downlink_mhz": "439.2350",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/450"
+  },
+  {
+    "id": 451,
+    "name": "K82 #451 70cm FM CN",
+    "grid": "OL59dj",
+    "wgs84": [
+      110.2565,
+      29.4135
+    ],
+    "gcj02": [
+      110.261329,
+      29.410774
+    ],
+    "uplink_mhz": "431.7250",
+    "downlink_mhz": "453.2250",
+    "offset": "+21.5000 MHz",
+    "tx_ctcss": null,
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/451"
+  },
+  {
+    "id": 453,
+    "name": "王集业余中继 #453 70cm FM CN",
+    "grid": "OM83ux",
+    "wgs84": [
+      117.7366,
+      33.9947
+    ],
+    "gcj02": [
+      117.742329,
+      33.993335
+    ],
+    "uplink_mhz": "439.4500",
+    "downlink_mhz": "430.4500",
+    "offset": "-9.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": "88.5",
+    "url": "https://www.qso.cc/zh-CN/relays/453"
+  },
+  {
+    "id": 455,
+    "name": "徐州城西中继 #455 70cm FM CN",
+    "grid": "OM84ng",
+    "wgs84": [
+      117.13,
+      34.2522
+    ],
+    "gcj02": [
+      117.135858,
+      34.251068
+    ],
+    "uplink_mhz": "431.6500",
+    "downlink_mhz": "439.6500",
+    "offset": "+8.0000 MHz",
+    "tx_ctcss": "103.5",
+    "rx_ctcss": "103.5",
+    "url": "https://www.qso.cc/zh-CN/relays/455"
+  },
+  {
+    "id": 456,
+    "name": "南京610中继 #456 70cm FM CN",
+    "grid": "OM92kb",
+    "wgs84": [
+      118.8451,
+      32.0723
+    ],
+    "gcj02": [
+      118.850187,
+      32.070135
+    ],
+    "uplink_mhz": "430.6100",
+    "downlink_mhz": "439.6100",
+    "offset": "+9.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": "88.5",
+    "url": "https://www.qso.cc/zh-CN/relays/456"
+  },
+  {
+    "id": 457,
+    "name": "微山中继 #457 70cm FM CN",
+    "grid": "OM84ns",
+    "wgs84": [
+      117.1442,
+      34.7827
+    ],
+    "gcj02": [
+      117.150097,
+      34.781931
+    ],
+    "uplink_mhz": "434.0750",
+    "downlink_mhz": "439.0750",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": "88.5",
+    "url": "https://www.qso.cc/zh-CN/relays/457"
+  },
+  {
+    "id": 458,
+    "name": "沛县模拟 #458 70cm FM CN",
+    "grid": "OM84ls",
+    "wgs84": [
+      116.9245,
+      34.7738
+    ],
+    "gcj02": [
+      116.929885,
+      34.7727
+    ],
+    "uplink_mhz": "434.8500",
+    "downlink_mhz": "439.8500",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": null,
+    "rx_ctcss": "88.5",
+    "url": "https://www.qso.cc/zh-CN/relays/458"
+  },
+  {
+    "id": 459,
+    "name": "睢宁模拟 #459 70cm FM CN",
+    "grid": "OM83xv",
+    "wgs84": [
+      117.9528,
+      33.8998
+    ],
+    "gcj02": [
+      117.958285,
+      33.898293
+    ],
+    "uplink_mhz": "431.5500",
+    "downlink_mhz": "439.4500",
+    "offset": "+7.9000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": "88.5",
+    "url": "https://www.qso.cc/zh-CN/relays/459"
+  },
+  {
+    "id": 460,
+    "name": "BR4KK #460 70cm FM CN",
+    "grid": "OM84ts",
+    "wgs84": [
+      117.6,
+      34.7786
+    ],
+    "gcj02": [
+      117.605616,
+      34.777506
+    ],
+    "uplink_mhz": "434.5500",
+    "downlink_mhz": "439.5500",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": null,
+    "rx_ctcss": "88.5",
+    "url": "https://www.qso.cc/zh-CN/relays/460"
+  },
+  {
+    "id": 461,
+    "name": "BR4IX #461 70cm FM CN",
+    "grid": "OM76uu",
+    "wgs84": [
+      115.7153,
+      36.8391
+    ],
+    "gcj02": [
+      115.721167,
+      36.83943
+    ],
+    "uplink_mhz": "434.6500",
+    "downlink_mhz": "439.6500",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/461"
+  },
+  {
+    "id": 462,
+    "name": "鄂尔多斯中继台 #462 70cm FM CN",
+    "grid": "OM49xt",
+    "wgs84": [
+      109.9628,
+      39.8158
+    ],
+    "gcj02": [
+      109.968425,
+      39.816763
+    ],
+    "uplink_mhz": "434.7500",
+    "downlink_mhz": "439.7500",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/462"
+  },
+  {
+    "id": 463,
+    "name": "保山 #463 70cm FM CN",
+    "grid": "NL95od",
+    "wgs84": [
+      99.1991,
+      25.1405
+    ],
+    "gcj02": [
+      99.199974,
+      25.137577
+    ],
+    "uplink_mhz": "431.8750",
+    "downlink_mhz": "439.8750",
+    "offset": "+8.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/463"
+  },
+  {
+    "id": 464,
+    "name": "敦煌V段 #464 2m FM CN",
+    "grid": "NN70hd",
+    "wgs84": [
+      94.6658,
+      40.1359
+    ],
+    "gcj02": [
+      94.666853,
+      40.136534
+    ],
+    "uplink_mhz": "144.1850",
+    "downlink_mhz": "147.9850",
+    "offset": "+3.8000 MHz",
+    "tx_ctcss": "91.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/464"
+  },
+  {
+    "id": 465,
+    "name": "BR6QAB #465 70cm FM CN",
+    "grid": "OM70di",
+    "wgs84": [
+      114.3253,
+      30.3646
+    ],
+    "gcj02": [
+      114.330756,
+      30.362164
+    ],
+    "uplink_mhz": "431.9000",
+    "downlink_mhz": "438.9000",
+    "offset": "+7.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/465"
+  },
+  {
+    "id": 466,
+    "name": "BR2JYB #466 70cm FM CN",
+    "grid": "PN42sv",
+    "wgs84": [
+      129.5075,
+      42.8932
+    ],
+    "gcj02": [
+      129.514436,
+      42.895665
+    ],
+    "uplink_mhz": "439.8500",
+    "downlink_mhz": "434.8500",
+    "offset": "-5.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": "88.5",
+    "url": "https://www.qso.cc/zh-CN/relays/466"
+  },
+  {
+    "id": 467,
+    "name": "BR2JCC #467 70cm FM CN",
+    "grid": "PN23pu",
+    "wgs84": [
+      125.3066,
+      43.8657
+    ],
+    "gcj02": [
+      125.313069,
+      43.868093
+    ],
+    "uplink_mhz": "434.8500",
+    "downlink_mhz": "439.8500",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/467"
+  },
+  {
+    "id": 468,
+    "name": "崇州爱好者中继 #468 70cm FM CN",
+    "grid": "OM10uo",
+    "wgs84": [
+      103.701,
+      30.6024
+    ],
+    "gcj02": [
+      103.703193,
+      30.599747
+    ],
+    "uplink_mhz": "430.1500",
+    "downlink_mhz": "439.1500",
+    "offset": "+9.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/468"
+  },
+  {
+    "id": 472,
+    "name": "海田中继 #472 70cm FM CN",
+    "grid": "OL51eg",
+    "wgs84": [
+      110.3776,
+      21.278
+    ],
+    "gcj02": [
+      110.382126,
+      21.275641
+    ],
+    "uplink_mhz": "434.1000",
+    "downlink_mhz": "439.1000",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": null,
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/472"
+  },
+  {
+    "id": 473,
+    "name": "BH2UGM #473 70cm FM CN",
+    "grid": "PN12qm",
+    "wgs84": [
+      123.4082,
+      42.5139
+    ],
+    "gcj02": [
+      123.414452,
+      42.516318
+    ],
+    "uplink_mhz": "438.9000",
+    "downlink_mhz": "430.9000",
+    "offset": "-8.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/473"
+  },
+  {
+    "id": 474,
+    "name": "北京业余无线电协会中继 #474 70cm FM CN",
+    "grid": "OM89hu",
+    "wgs84": [
+      116.6504,
+      39.8339
+    ],
+    "gcj02": [
+      116.656259,
+      39.834987
+    ],
+    "uplink_mhz": "432.9500",
+    "downlink_mhz": "438.4500",
+    "offset": "+5.5000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/474"
+  },
+  {
+    "id": 475,
+    "name": "BG6TPT #475 70cm DMR CN",
+    "grid": "OM70ep",
+    "wgs84": [
+      114.3899,
+      30.6303
+    ],
+    "gcj02": [
+      114.395452,
+      30.628036
+    ],
+    "uplink_mhz": "431.7500",
+    "downlink_mhz": "439.7500",
+    "offset": "+8.0000 MHz",
+    "tx_ctcss": null,
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/475"
+  },
+  {
+    "id": 476,
+    "name": "武汉数字联网中继438600 #476 70cm DMR CN",
+    "grid": "OM70dm",
+    "wgs84": [
+      114.3313,
+      30.5354
+    ],
+    "gcj02": [
+      114.33678,
+      30.533018
+    ],
+    "uplink_mhz": "430.6000",
+    "downlink_mhz": "438.6000",
+    "offset": "+8.0000 MHz",
+    "tx_ctcss": null,
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/476"
+  },
+  {
+    "id": 477,
+    "name": "武汉数字联网中继438450 #477 70cm DMR CN",
+    "grid": "OM70cp",
+    "wgs84": [
+      114.2103,
+      30.6467
+    ],
+    "gcj02": [
+      114.215782,
+      30.644287
+    ],
+    "uplink_mhz": "430.4500",
+    "downlink_mhz": "438.4500",
+    "offset": "+8.0000 MHz",
+    "tx_ctcss": null,
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/477"
+  },
+  {
+    "id": 478,
+    "name": "BG6TXF #478 70cm DMR CN",
+    "grid": "OM70co",
+    "wgs84": [
+      114.1739,
+      30.6113
+    ],
+    "gcj02": [
+      114.179476,
+      30.608934
+    ],
+    "uplink_mhz": "431.1750",
+    "downlink_mhz": "438.1750",
+    "offset": "+7.0000 MHz",
+    "tx_ctcss": null,
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/478"
+  },
+  {
+    "id": 479,
+    "name": "武汉数字联网中继439575 #479 70cm DMR CN",
+    "grid": "OM70bk",
+    "wgs84": [
+      114.1401,
+      30.4358
+    ],
+    "gcj02": [
+      114.145754,
+      30.433437
+    ],
+    "uplink_mhz": "431.5750",
+    "downlink_mhz": "439.5750",
+    "offset": "+8.0000 MHz",
+    "tx_ctcss": null,
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/479"
+  },
+  {
+    "id": 480,
+    "name": "成都650爱好者俱乐部 #480 70cm FM CN",
+    "grid": "OM20bo",
+    "wgs84": [
+      104.1235,
+      30.6003
+    ],
+    "gcj02": [
+      104.12603,
+      30.597865
+    ],
+    "uplink_mhz": "431.1625",
+    "downlink_mhz": "439.6500",
+    "offset": "+8.4875 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/480"
+  },
+  {
+    "id": 481,
+    "name": "武汉数字联网中继439100 #481 70cm FM CN",
+    "grid": "OM70dp",
+    "wgs84": [
+      114.3022,
+      30.646
+    ],
+    "gcj02": [
+      114.307645,
+      30.643607
+    ],
+    "uplink_mhz": "431.1000",
+    "downlink_mhz": "439.1000",
+    "offset": "+8.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/481"
+  },
+  {
+    "id": 482,
+    "name": "虹桥1125俱乐部（高山中继） #482 70cm FM CN",
+    "grid": "OM20dm",
+    "wgs84": [
+      104.2923,
+      30.5003
+    ],
+    "gcj02": [
+      104.294722,
+      30.497694
+    ],
+    "uplink_mhz": "431.3750",
+    "downlink_mhz": "439.4000",
+    "offset": "+8.0250 MHz",
+    "tx_ctcss": "136.5",
+    "rx_ctcss": "136.5",
+    "url": "https://www.qso.cc/zh-CN/relays/482"
+  },
+  {
+    "id": 483,
+    "name": "虹桥1125俱乐部（市区中继） #483 70cm FM CN",
+    "grid": "OM20bp",
+    "wgs84": [
+      104.0841,
+      30.6304
+    ],
+    "gcj02": [
+      104.086632,
+      30.627986
+    ],
+    "uplink_mhz": "430.8500",
+    "downlink_mhz": "439.3750",
+    "offset": "+8.5250 MHz",
+    "tx_ctcss": "136.5",
+    "rx_ctcss": "136.5",
+    "url": "https://www.qso.cc/zh-CN/relays/483"
+  },
+  {
+    "id": 484,
+    "name": "玉林业余无线电 #484 70cm FM CN",
+    "grid": "OL52bp",
+    "wgs84": [
+      110.131,
+      22.636
+    ],
+    "gcj02": [
+      110.135557,
+      22.63328
+    ],
+    "uplink_mhz": "431.6500",
+    "downlink_mhz": "439.6500",
+    "offset": "+8.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/484"
+  },
+  {
+    "id": 485,
+    "name": "偃师神鹰救援大队 #485 70cm FM CN",
+    "grid": "OM64jr",
+    "wgs84": [
+      112.8082,
+      34.7386
+    ],
+    "gcj02": [
+      112.814312,
+      34.737507
+    ],
+    "uplink_mhz": "430.9800",
+    "downlink_mhz": "438.9800",
+    "offset": "+8.0000 MHz",
+    "tx_ctcss": "118.8",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/485"
+  },
+  {
+    "id": 486,
+    "name": "赣榆区DX俱乐部 #486 70cm FM CN",
+    "grid": "OM94ou",
+    "wgs84": [
+      119.1735,
+      34.8416
+    ],
+    "gcj02": [
+      119.17915,
+      34.840877
+    ],
+    "uplink_mhz": "433.4000",
+    "downlink_mhz": "438.4000",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/486"
+  },
+  {
+    "id": 487,
+    "name": "车行周刊800（U段模拟） #487 70cm FM CN",
+    "grid": "OM20dn",
+    "wgs84": [
+      104.3196,
+      30.5418
+    ],
+    "gcj02": [
+      104.322089,
+      30.539253
+    ],
+    "uplink_mhz": "430.8125",
+    "downlink_mhz": "439.8000",
+    "offset": "+8.9875 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": "88.5",
+    "url": "https://www.qso.cc/zh-CN/relays/487"
+  },
+  {
+    "id": 488,
+    "name": "车行周刊800（V段模拟） #488 2m FM CN",
+    "grid": "OM20dn",
+    "wgs84": [
+      104.3196,
+      30.5418
+    ],
+    "gcj02": [
+      104.322089,
+      30.539253
+    ],
+    "uplink_mhz": "144.0750",
+    "downlink_mhz": "147.8000",
+    "offset": "+3.7250 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": "88.5",
+    "url": "https://www.qso.cc/zh-CN/relays/488"
+  },
+  {
+    "id": 489,
+    "name": "省协会225（应急总队） #489 70cm FM CN",
+    "grid": "OM20dn",
+    "wgs84": [
+      104.3199,
+      30.5419
+    ],
+    "gcj02": [
+      104.32239,
+      30.539354
+    ],
+    "uplink_mhz": "430.2250",
+    "downlink_mhz": "439.2250",
+    "offset": "+9.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": "88.5",
+    "url": "https://www.qso.cc/zh-CN/relays/489"
+  },
+  {
+    "id": 490,
+    "name": "厦门思北中继 #490 70cm FM CN",
+    "grid": "OL94ak",
+    "wgs84": [
+      118.0828,
+      24.4569
+    ],
+    "gcj02": [
+      118.087775,
+      24.454254
+    ],
+    "uplink_mhz": "439.8500",
+    "downlink_mhz": "434.8500",
+    "offset": "-5.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": "88.5",
+    "url": "https://www.qso.cc/zh-CN/relays/490"
+  },
+  {
+    "id": 491,
+    "name": "莱西月湖业余无线电 #491 70cm FM CN",
+    "grid": "PM06gv",
+    "wgs84": [
+      120.5318,
+      36.8937
+    ],
+    "gcj02": [
+      120.536614,
+      36.894095
+    ],
+    "uplink_mhz": "434.0750",
+    "downlink_mhz": "439.0750",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": null,
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/491"
+  },
+  {
+    "id": 492,
+    "name": "丹阳中继 #492 70cm FM CN",
+    "grid": "OM91sx",
+    "wgs84": [
+      119.5818,
+      31.99
+    ],
+    "gcj02": [
+      119.586746,
+      31.987812
+    ],
+    "uplink_mhz": "430.2750",
+    "downlink_mhz": "439.2750",
+    "offset": "+9.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/492"
+  },
+  {
+    "id": 493,
+    "name": "梁平区业余无线电频率 #493 70cm FM CN",
+    "grid": "OM30vp",
+    "wgs84": [
+      107.7991,
+      30.6656
+    ],
+    "gcj02": [
+      107.803559,
+      30.663032
+    ],
+    "uplink_mhz": "430.2150",
+    "downlink_mhz": "438.2150",
+    "offset": "+8.0000 MHz",
+    "tx_ctcss": null,
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/493"
+  },
+  {
+    "id": 494,
+    "name": "枣庄850中继 #494 70cm FM CN",
+    "grid": "OM84tt",
+    "wgs84": [
+      117.5853,
+      34.8303
+    ],
+    "gcj02": [
+      117.590926,
+      34.829264
+    ],
+    "uplink_mhz": "430.8500",
+    "downlink_mhz": "439.8500",
+    "offset": "+9.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/494"
+  },
+  {
+    "id": 495,
+    "name": "BX6XY #495 70cm FM CN",
+    "grid": "OM62bb",
+    "wgs84": [
+      112.1277,
+      32.0455
+    ],
+    "gcj02": [
+      112.133777,
+      32.043529
+    ],
+    "uplink_mhz": "431.8500",
+    "downlink_mhz": "439.8500",
+    "offset": "+8.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/495"
+  },
+  {
+    "id": 496,
+    "name": "BR9NX #496 70cm FM CN",
+    "grid": "OM38cl",
+    "wgs84": [
+      106.1784,
+      38.4747
+    ],
+    "gcj02": [
+      106.18288,
+      38.475232
+    ],
+    "uplink_mhz": "431.7000",
+    "downlink_mhz": "439.7000",
+    "offset": "+8.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/496"
+  },
+  {
+    "id": 497,
+    "name": "K5TRA #497 70cm FM",
+    "grid": null,
+    "wgs84": null,
+    "gcj02": null,
+    "uplink_mhz": "448.0750",
+    "downlink_mhz": "443.0750",
+    "offset": "-5.0000 MHz",
+    "tx_ctcss": null,
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/497"
+  },
+  {
+    "id": 498,
+    "name": "🇰🇷 韩国瑞山市业余无线电中继 #498 70cm FM KR",
+    "grid": "PM36hq",
+    "wgs84": [
+      126.6074,
+      36.702
+    ],
+    "gcj02": [
+      126.612128,
+      36.702291
+    ],
+    "uplink_mhz": "439.3400",
+    "downlink_mhz": "434.3400",
+    "offset": "-5.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/498"
+  },
+  {
+    "id": 499,
+    "name": "VR2UTM #499 70cm FM CN",
+    "grid": "OL72ak",
+    "wgs84": [
+      114.0041,
+      22.4491
+    ],
+    "gcj02": [
+      114.009099,
+      22.446245
+    ],
+    "uplink_mhz": "430.2250",
+    "downlink_mhz": "435.2250",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": "110.9",
+    "rx_ctcss": "110.9",
+    "url": "https://www.qso.cc/zh-CN/relays/499"
+  },
+  {
+    "id": 500,
+    "name": "VR2R #500 70cm FM CN",
+    "grid": "OL72bk",
+    "wgs84": [
+      114.1266,
+      22.4168
+    ],
+    "gcj02": [
+      114.131677,
+      22.414104
+    ],
+    "uplink_mhz": "430.4000",
+    "downlink_mhz": "435.4000",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": "110.9",
+    "rx_ctcss": "110.9",
+    "url": "https://www.qso.cc/zh-CN/relays/500"
+  },
+  {
+    "id": 501,
+    "name": "老挝 高山中继 #501 70cm FM",
+    "grid": "OL00fp",
+    "wgs84": [
+      100.4593,
+      20.6443
+    ],
+    "gcj02": [
+      100.460425,
+      20.641851
+    ],
+    "uplink_mhz": "433.0760",
+    "downlink_mhz": "438.0760",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": null,
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/501"
+  },
+  {
+    "id": 502,
+    "name": "黄石 #502 70cm FM CN",
+    "grid": "OM70mf",
+    "wgs84": [
+      115.0479,
+      30.245
+    ],
+    "gcj02": [
+      115.053318,
+      30.242602
+    ],
+    "uplink_mhz": "432.7500",
+    "downlink_mhz": "439.7500",
+    "offset": "+7.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": "88.5",
+    "url": "https://www.qso.cc/zh-CN/relays/502"
+  },
+  {
+    "id": 503,
+    "name": "BH8CZG #503 70cm FM CN",
+    "grid": "OM20dx",
+    "wgs84": [
+      104.297,
+      30.9904
+    ],
+    "gcj02": [
+      104.299454,
+      30.988036
+    ],
+    "uplink_mhz": "434.8500",
+    "downlink_mhz": "439.8500",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": "192.8",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/503"
+  },
+  {
+    "id": 504,
+    "name": "BH8CZG #504 70cm FM CN",
+    "grid": "OM20dx",
+    "wgs84": [
+      104.297,
+      30.9904
+    ],
+    "gcj02": [
+      104.299454,
+      30.988036
+    ],
+    "uplink_mhz": "434.8500",
+    "downlink_mhz": "439.8500",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": "192.8",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/504"
+  },
+  {
+    "id": 505,
+    "name": "BH8CZG #505 70cm FM CN",
+    "grid": "OM20dx",
+    "wgs84": [
+      104.297,
+      30.9904
+    ],
+    "gcj02": [
+      104.299454,
+      30.988036
+    ],
+    "uplink_mhz": "434.8500",
+    "downlink_mhz": "439.8500",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": "192.8",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/505"
+  },
+  {
+    "id": 506,
+    "name": "BH8CZG #506 70cm FM CN",
+    "grid": "OM20dx",
+    "wgs84": [
+      104.297,
+      30.9904
+    ],
+    "gcj02": [
+      104.299454,
+      30.988036
+    ],
+    "uplink_mhz": "434.8500",
+    "downlink_mhz": "439.8500",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": "192.8",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/506"
+  },
+  {
+    "id": 507,
+    "name": "BR7IAB #507 70cm FM CN",
+    "grid": "OL63na",
+    "wgs84": [
+      113.1416,
+      23.0313
+    ],
+    "gcj02": [
+      113.14706,
+      23.028726
+    ],
+    "uplink_mhz": "434.4750",
+    "downlink_mhz": "439.4750",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": null,
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/507"
+  },
+  {
+    "id": 508,
+    "name": "BR9GF #508 70cm FM CN",
+    "grid": "OM18no",
+    "wgs84": [
+      103.0913,
+      38.6241
+    ],
+    "gcj02": [
+      103.093797,
+      38.624702
+    ],
+    "uplink_mhz": "430.9750",
+    "downlink_mhz": "439.9750",
+    "offset": "+9.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/508"
+  },
+  {
+    "id": 509,
+    "name": "BR9GF #509 70cm FM CN",
+    "grid": "OM18kk",
+    "wgs84": [
+      102.8711,
+      38.41
+    ],
+    "gcj02": [
+      102.872963,
+      38.410209
+    ],
+    "uplink_mhz": "434.2500",
+    "downlink_mhz": "439.2500",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/509"
+  },
+  {
+    "id": 510,
+    "name": "BR4IV #510 70cm FM CN",
+    "grid": "PM06db",
+    "wgs84": [
+      120.3291,
+      36.0686
+    ],
+    "gcj02": [
+      120.334168,
+      36.068795
+    ],
+    "uplink_mhz": "433.5500",
+    "downlink_mhz": "438.5500",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": null,
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/510"
+  },
+  {
+    "id": 511,
+    "name": "BR9AC #511 70cm FM CN",
+    "grid": "OM33lf",
+    "wgs84": [
+      106.9419,
+      33.2262
+    ],
+    "gcj02": [
+      106.94611,
+      33.224203
+    ],
+    "uplink_mhz": "438.1100",
+    "downlink_mhz": "433.1100",
+    "offset": "-5.0000 MHz",
+    "tx_ctcss": null,
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/511"
+  },
+  {
+    "id": 513,
+    "name": "徐州新沂中继 #513 70cm FM CN",
+    "grid": "OM94ei",
+    "wgs84": [
+      118.3545,
+      34.3696
+    ],
+    "gcj02": [
+      118.360174,
+      34.368521
+    ],
+    "uplink_mhz": "433.6000",
+    "downlink_mhz": "438.6000",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/513"
+  },
+  {
+    "id": 514,
+    "name": "BR4UCC #514 70cm FM CN",
+    "grid": "PM01lx",
+    "wgs84": [
+      120.9189,
+      31.9652
+    ],
+    "gcj02": [
+      120.923123,
+      31.963039
+    ],
+    "uplink_mhz": "439.0625",
+    "downlink_mhz": "431.0625",
+    "offset": "-8.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": "88.5",
+    "url": "https://www.qso.cc/zh-CN/relays/514"
+  },
+  {
+    "id": 515,
+    "name": "睢县蓝天综合应急救援队中继 #515 70cm FM CN",
+    "grid": "OM74mk",
+    "wgs84": [
+      115.0609,
+      34.4427
+    ],
+    "gcj02": [
+      115.066744,
+      34.441618
+    ],
+    "uplink_mhz": "430.8500",
+    "downlink_mhz": "438.8500",
+    "offset": "+8.0000 MHz",
+    "tx_ctcss": null,
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/515"
+  },
+  {
+    "id": 518,
+    "name": "BR4IAJ #518 70cm FM CN",
+    "grid": "OM85nb",
+    "wgs84": [
+      117.166,
+      35.0707
+    ],
+    "gcj02": [
+      117.171892,
+      35.070209
+    ],
+    "uplink_mhz": "434.0625",
+    "downlink_mhz": "439.0625",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": "88.5",
+    "url": "https://www.qso.cc/zh-CN/relays/518"
+  },
+  {
+    "id": 519,
+    "name": "西藏业余无线电测试中继 #519 70cm FM CN",
+    "grid": "NL59oo",
+    "wgs84": [
+      91.218,
+      29.6081
+    ],
+    "gcj02": [
+      91.219382,
+      29.605225
+    ],
+    "uplink_mhz": "431.8875",
+    "downlink_mhz": "439.8875",
+    "offset": "+8.0000 MHz",
+    "tx_ctcss": "82.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/519"
+  },
+  {
+    "id": 520,
+    "name": "日喀则测试中继 #520 70cm FM CN",
+    "grid": "NL49kg",
+    "wgs84": [
+      88.8688,
+      29.275
+    ],
+    "gcj02": [
+      88.870848,
+      29.271753
+    ],
+    "uplink_mhz": "431.8875",
+    "downlink_mhz": "439.8875",
+    "offset": "+8.0000 MHz",
+    "tx_ctcss": "82.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/520"
+  },
+  {
+    "id": 521,
+    "name": "甘南州Ham直频 #521 70cm FM CN",
+    "grid": "OM14kx",
+    "wgs84": [
+      102.9102,
+      34.9834
+    ],
+    "gcj02": [
+      102.911922,
+      34.982262
+    ],
+    "uplink_mhz": "438.5000",
+    "downlink_mhz": "438.5000",
+    "offset": "0.0000 MHz",
+    "tx_ctcss": null,
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/521"
+  },
+  {
+    "id": 522,
+    "name": "安国中继 #522 70cm FM CN",
+    "grid": "OM78pk",
+    "wgs84": [
+      115.3329,
+      38.4191
+    ],
+    "gcj02": [
+      115.339167,
+      38.419845
+    ],
+    "uplink_mhz": "430.6750",
+    "downlink_mhz": "438.6750",
+    "offset": "+8.0000 MHz",
+    "tx_ctcss": "79.7",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/522"
+  },
+  {
+    "id": 523,
+    "name": "BD8Fl #523 70cm FM CN",
+    "grid": "OM30ei",
+    "wgs84": [
+      106.3795,
+      30.3477
+    ],
+    "gcj02": [
+      106.383549,
+      30.345234
+    ],
+    "uplink_mhz": "431.7510",
+    "downlink_mhz": "438.7510",
+    "offset": "+7.0000 MHz",
+    "tx_ctcss": null,
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/523"
+  },
+  {
+    "id": 524,
+    "name": "渠县高山模拟中继 #524 70cm FM CN",
+    "grid": "OM30nr",
+    "wgs84": [
+      107.091,
+      30.7256
+    ],
+    "gcj02": [
+      107.095538,
+      30.723276
+    ],
+    "uplink_mhz": "431.3250",
+    "downlink_mhz": "438.3250",
+    "offset": "+7.0000 MHz",
+    "tx_ctcss": "91.5",
+    "rx_ctcss": "91.5",
+    "url": "https://www.qso.cc/zh-CN/relays/524"
+  },
+  {
+    "id": 525,
+    "name": "湘潭岳塘区 #525 70cm FM CN",
+    "grid": "OL67lu",
+    "wgs84": [
+      112.9276,
+      27.8514
+    ],
+    "gcj02": [
+      112.932999,
+      27.847923
+    ],
+    "uplink_mhz": "431.8000",
+    "downlink_mhz": "439.8000",
+    "offset": "+8.0000 MHz",
+    "tx_ctcss": null,
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/525"
+  },
+  {
+    "id": 526,
+    "name": "德阳应急 #526 70cm FM CN",
+    "grid": "OM21ed",
+    "wgs84": [
+      104.392,
+      31.1287
+    ],
+    "gcj02": [
+      104.394677,
+      31.126558
+    ],
+    "uplink_mhz": "431.3000",
+    "downlink_mhz": "439.3000",
+    "offset": "+8.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/526"
+  },
+  {
+    "id": 527,
+    "name": "阜阳 #527 70cm FM CN",
+    "grid": "OM72vv",
+    "wgs84": [
+      115.8128,
+      32.8893
+    ],
+    "gcj02": [
+      115.818174,
+      32.887304
+    ],
+    "uplink_mhz": "430.6500",
+    "downlink_mhz": "439.6500",
+    "offset": "+9.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/527"
+  },
+  {
+    "id": 528,
+    "name": "阜阳中继 #528 70cm FM CN",
+    "grid": "OM72vv",
+    "wgs84": [
+      115.8111,
+      32.8793
+    ],
+    "gcj02": [
+      115.816478,
+      32.8773
+    ],
+    "uplink_mhz": "430.4000",
+    "downlink_mhz": "438.4000",
+    "offset": "+8.0000 MHz",
+    "tx_ctcss": null,
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/528"
+  },
+  {
+    "id": 529,
+    "name": "渠县城区C4FM数字中继 #529 70cm C4FM CN",
+    "grid": "OM30lu",
+    "wgs84": [
+      106.9717,
+      30.8473
+    ],
+    "gcj02": [
+      106.975849,
+      30.844772
+    ],
+    "uplink_mhz": "431.6625",
+    "downlink_mhz": "439.6625",
+    "offset": "+8.0000 MHz",
+    "tx_ctcss": null,
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/529"
+  },
+  {
+    "id": 530,
+    "name": "渠县高山DMR数字中继 #530 70cm FM DMR CN",
+    "grid": "OM30nr",
+    "wgs84": [
+      107.0916,
+      30.726
+    ],
+    "gcj02": [
+      107.096138,
+      30.723676
+    ],
+    "uplink_mhz": "431.7500",
+    "downlink_mhz": "438.7500",
+    "offset": "+7.0000 MHz",
+    "tx_ctcss": null,
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/530"
+  },
+  {
+    "id": 531,
+    "name": "金华中继 #531 2m FM CN",
+    "grid": "OL99te",
+    "wgs84": [
+      119.6538,
+      29.1886
+    ],
+    "gcj02": [
+      119.658522,
+      29.185721
+    ],
+    "uplink_mhz": "144.9200",
+    "downlink_mhz": "145.5200",
+    "offset": "+0.6000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/531"
+  },
+  {
+    "id": 532,
+    "name": "BR5UNI #532 70cm FM C4FM CN",
+    "grid": "OL96pb",
+    "wgs84": [
+      119.2983,
+      26.0785
+    ],
+    "gcj02": [
+      119.303103,
+      26.075398
+    ],
+    "uplink_mhz": "434.5500",
+    "downlink_mhz": "439.5500",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": "88.5",
+    "url": "https://www.qso.cc/zh-CN/relays/532"
+  },
+  {
+    "id": 533,
+    "name": "邯郸广平中继 #533 70cm FM CN",
+    "grid": "OM76ll",
+    "wgs84": [
+      114.9609,
+      36.4779
+    ],
+    "gcj02": [
+      114.966612,
+      36.477911
+    ],
+    "uplink_mhz": "431.0500",
+    "downlink_mhz": "439.0500",
+    "offset": "+8.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/533"
+  },
+  {
+    "id": 534,
+    "name": "南宁 #534 70cm FM CN",
+    "grid": "OL42ft",
+    "wgs84": [
+      108.4206,
+      22.8157
+    ],
+    "gcj02": [
+      108.424689,
+      22.813031
+    ],
+    "uplink_mhz": "434.5000",
+    "downlink_mhz": "439.5000",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": null,
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/534"
+  },
+  {
+    "id": 552,
+    "name": "BR3AO #552 70cm FM CN",
+    "grid": "OM89oc",
+    "wgs84": [
+      117.2015,
+      39.0852
+    ],
+    "gcj02": [
+      117.207797,
+      39.086206
+    ],
+    "uplink_mhz": "431.9500",
+    "downlink_mhz": "439.9500",
+    "offset": "+8.0000 MHz",
+    "tx_ctcss": "118.8",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/552"
+  },
+  {
+    "id": 553,
+    "name": "BR4IN #553 70cm FM CN",
+    "grid": "OM86mp",
+    "wgs84": [
+      117.0313,
+      36.6438
+    ],
+    "gcj02": [
+      117.03727,
+      36.644139
+    ],
+    "uplink_mhz": "434.1100",
+    "downlink_mhz": "439.1100",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/553"
+  },
+  {
+    "id": 554,
+    "name": "武清中继 #554 70cm FM C4FM CN",
+    "grid": "OM89oc",
+    "wgs84": [
+      117.2015,
+      39.0852
+    ],
+    "gcj02": [
+      117.207797,
+      39.086206
+    ],
+    "uplink_mhz": "433.5250",
+    "downlink_mhz": "438.5250",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/554"
+  },
+  {
+    "id": 555,
+    "name": "滨海中继 #555 70cm FM CN",
+    "grid": "OM89ua",
+    "wgs84": [
+      117.698,
+      39.0176
+    ],
+    "gcj02": [
+      117.704256,
+      39.018487
+    ],
+    "uplink_mhz": "430.3000",
+    "downlink_mhz": "439.3000",
+    "offset": "+9.0000 MHz",
+    "tx_ctcss": null,
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/555"
+  },
+  {
+    "id": 556,
+    "name": "茌平中继 #556",
+    "grid": null,
+    "wgs84": [
+      116.2591,
+      36.5843
+    ],
+    "gcj02": [
+      116.264744,
+      36.584501
+    ],
+    "uplink_mhz": "433.3750",
+    "downlink_mhz": "438.3750",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/556"
+  },
+  {
+    "id": 557,
+    "name": "徐州城南铜山新区 #557",
+    "grid": null,
+    "wgs84": [
+      117.1534,
+      34.1733
+    ],
+    "gcj02": [
+      117.159219,
+      34.172104
+    ],
+    "uplink_mhz": "434.7500",
+    "downlink_mhz": "439.7500",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/557"
+  },
+  {
+    "id": 558,
+    "name": "江苏省徐州市云龙山中继 #558",
+    "grid": null,
+    "wgs84": [
+      117.1768,
+      34.2385
+    ],
+    "gcj02": [
+      117.182585,
+      34.237284
+    ],
+    "uplink_mhz": "431.1100",
+    "downlink_mhz": "439.2800",
+    "offset": "+8.1700 MHz",
+    "tx_ctcss": "91.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/558"
+  },
+  {
+    "id": 559,
+    "name": "延津业余无线电 #559",
+    "grid": null,
+    "wgs84": [
+      114.1967,
+      35.1683
+    ],
+    "gcj02": [
+      114.202648,
+      35.167804
+    ],
+    "uplink_mhz": "431.8500",
+    "downlink_mhz": "438.8500",
+    "offset": "+7.0000 MHz",
+    "tx_ctcss": null,
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/559"
+  },
+  {
+    "id": 665,
+    "name": "卫辉中继 #665",
+    "grid": null,
+    "wgs84": [
+      114.0893,
+      35.4009
+    ],
+    "gcj02": [
+      114.095519,
+      35.40076
+    ],
+    "uplink_mhz": "430.7375",
+    "downlink_mhz": "439.7375",
+    "offset": "+9.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": "88.5",
+    "url": "https://www.qso.cc/zh-CN/relays/665"
+  },
+  {
+    "id": 666,
+    "name": "BR9GF #666 FM CN",
+    "grid": null,
+    "wgs84": [
+      103.5441,
+      38.9797
+    ],
+    "gcj02": [
+      103.546544,
+      38.980179
+    ],
+    "uplink_mhz": "430.4300",
+    "downlink_mhz": "439.4300",
+    "offset": "+9.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/666"
+  },
+  {
+    "id": 667,
+    "name": "VR2A #667",
+    "grid": null,
+    "wgs84": [
+      114.158,
+      22.283
+    ],
+    "gcj02": [
+      114.162995,
+      22.280281
+    ],
+    "uplink_mhz": "145.6250",
+    "downlink_mhz": "145.0250",
+    "offset": "-0.6000 MHz",
+    "tx_ctcss": "110.9",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/667"
+  },
+  {
+    "id": 668,
+    "name": "VR2FAN #668",
+    "grid": null,
+    "wgs84": [
+      114.1465,
+      22.488
+    ],
+    "gcj02": [
+      114.151538,
+      22.485273
+    ],
+    "uplink_mhz": "430.7250",
+    "downlink_mhz": "435.7250",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": "110.9",
+    "rx_ctcss": "110.9",
+    "url": "https://www.qso.cc/zh-CN/relays/668"
+  },
+  {
+    "id": 669,
+    "name": "海城临溟无限 #669",
+    "grid": null,
+    "wgs84": [
+      122.7588,
+      40.8392
+    ],
+    "gcj02": [
+      122.764108,
+      40.840902
+    ],
+    "uplink_mhz": "430.8750",
+    "downlink_mhz": "438.8750",
+    "offset": "+8.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/669"
+  },
+  {
+    "id": 670,
+    "name": "BR9GG #670 FM CN",
+    "grid": null,
+    "wgs84": [
+      102.4508,
+      37.8883
+    ],
+    "gcj02": [
+      102.452824,
+      37.888876
+    ],
+    "uplink_mhz": "434.5250",
+    "downlink_mhz": "439.5250",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": "88.5",
+    "url": "https://www.qso.cc/zh-CN/relays/670"
+  },
+  {
+    "id": 671,
+    "name": "BR4LI #671",
+    "grid": null,
+    "wgs84": [
+      120.1583,
+      35.9464
+    ],
+    "gcj02": [
+      120.163518,
+      35.946586
+    ],
+    "uplink_mhz": "430.6300",
+    "downlink_mhz": "439.6300",
+    "offset": "+9.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": "88.5",
+    "url": "https://www.qso.cc/zh-CN/relays/671"
+  },
+  {
+    "id": 672,
+    "name": "兰州V段中继 #672 FM CN",
+    "grid": null,
+    "wgs84": [
+      103.7887,
+      36.1025
+    ],
+    "gcj02": [
+      103.791192,
+      36.10226
+    ],
+    "uplink_mhz": "144.1700",
+    "downlink_mhz": "147.9700",
+    "offset": "+3.8000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": null,
+    "url": "https://www.qso.cc/zh-CN/relays/672"
+  },
+  {
+    "id": 673,
+    "name": "BG3SJG #673 FM CN",
+    "grid": null,
+    "wgs84": [
+      112.7922,
+      35.5674
+    ],
+    "gcj02": [
+      112.798426,
+      35.567141
+    ],
+    "uplink_mhz": "434.7500",
+    "downlink_mhz": "439.7500",
+    "offset": "+5.0000 MHz",
+    "tx_ctcss": "88.5",
+    "rx_ctcss": "88.5",
+    "url": "https://www.qso.cc/zh-CN/relays/673"
+  }
+]

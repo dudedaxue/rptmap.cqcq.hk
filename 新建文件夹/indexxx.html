@@ -1,0 +1,464 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#0d1117" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="中继台地图" />
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+  <title>中国业余无线电中继台卫星图</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <style>
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0; padding: 0;
+      width: 100%; height: 100dvh;
+      background: #0d1117; overflow: hidden;
+    }
+    #map {
+      position: fixed; inset: 0;
+      width: 100%; height: 100%;
+      background: #0d1117;
+    }
+    .panel {
+      position: fixed;
+      top: calc(12px + env(safe-area-inset-top));
+      left: calc(54px + env(safe-area-inset-left));
+      z-index: 1000;
+      display: flex; flex-wrap: wrap; align-items: center; gap: 10px;
+      background: rgba(16, 22, 29, 0.90); color: #e6edf3;
+      padding: 10px 14px; border-radius: 8px;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      font: 13px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", sans-serif;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+      max-width: calc(100vw - 70px - env(safe-area-inset-left) - env(safe-area-inset-right));
+    }
+    .panel input[type="text"] {
+      width: 190px; padding: 4px 8px; border-radius: 4px;
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      background: rgba(255, 255, 255, 0.08); color: #fff;
+      font-size: 13px; outline: none;
+    }
+    .panel input[type="text"]:focus { border-color: #58a6ff; }
+    .panel label { cursor: pointer; user-select: none; white-space: nowrap; }
+    .panel button {
+      padding: 4px 10px; cursor: pointer;
+      background: #238636; color: #fff; border: 0; border-radius: 4px;
+      font-size: 13px;
+    }
+    .panel button:hover { background: #2ea043; }
+    .panel button.secondary { background: #1f6feb; }
+    .panel button.secondary:hover { background: #388bfd; }
+    .panel button[hidden] { display: none; }
+
+    /* 将定位按钮与 Leaflet + / - 缩放控件合并为同一组 */
+    .leaflet-top.leaflet-left {
+      top: env(safe-area-inset-top);
+      left: env(safe-area-inset-left);
+    }
+    .leaflet-control-locate a {
+      display: flex; align-items: center; justify-content: center;
+      width: 30px; height: 30px; line-height: 30px;
+      color: #1f2328; background: #fff; text-decoration: none;
+      font-size: 16px; font-weight: 700; cursor: pointer;
+    }
+    .leaflet-control-locate a:hover { background: #f4f4f4; }
+    .leaflet-control-locate a.locating { color: #1f6feb; }
+
+    /* iOS 添加到主屏幕引导弹窗 */
+    .ios-guide-backdrop {
+      position: fixed; inset: 0; z-index: 2000;
+      display: none; align-items: flex-end; justify-content: center;
+      padding: 16px calc(16px + env(safe-area-inset-right)) calc(20px + env(safe-area-inset-bottom)) calc(16px + env(safe-area-inset-left));
+      background: rgba(0, 0, 0, 0.58);
+      font: 14px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", sans-serif;
+    }
+    .ios-guide-backdrop.show { display: flex; }
+    .ios-guide-card {
+      width: 100%; max-width: 420px;
+      background: #161b22; color: #e6edf3;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      border-radius: 14px; padding: 18px;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.55);
+    }
+    .ios-guide-title { font-size: 16px; font-weight: 700; margin-bottom: 8px; }
+    .ios-guide-steps { margin: 0 0 14px; padding-left: 20px; color: #c9d1d9; }
+    .ios-guide-steps li { margin-bottom: 6px; }
+    .ios-guide-actions { display: flex; justify-content: flex-end; gap: 8px; }
+    .ios-guide-close {
+      padding: 6px 14px; border: 0; border-radius: 6px;
+      background: #238636; color: #fff; font-size: 13px; cursor: pointer;
+    }
+
+    .relay-tip {
+      background: rgba(13, 17, 23, 0.78); color: #fff;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      border-radius: 3px; padding: 1px 5px;
+      font-weight: 600; font-size: 11px; box-shadow: none;
+    }
+    .relay-tip::before { display: none; }
+    .popup-box {
+      font: 13px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", sans-serif;
+      min-width: 220px; color: #1f2328;
+    }
+    .popup-title {
+      font-size: 15px; font-weight: 700; margin-bottom: 6px;
+      padding-bottom: 4px; border-bottom: 1px solid #d0d7de;
+    }
+    .popup-table { width: 100%; border-collapse: collapse; }
+    .popup-table td { padding: 2px 0; vertical-align: top; }
+    .popup-table td:first-child { color: #57606a; padding-right: 10px; white-space: nowrap; }
+    .popup-table td:last-child { font-weight: 500; text-align: right; }
+
+    .err-banner {
+      position: fixed; bottom: calc(28px + env(safe-area-inset-bottom)); left: 12px;
+      z-index: 1500; max-width: calc(100vw - 24px);
+      background: rgba(153, 27, 27, 0.92); color: #fff;
+      padding: 8px 12px; border-radius: 6px; display: none;
+      font: 12px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", sans-serif;
+    }
+    .err-banner.show { display: block; }
+  </style>
+</head>
+<body>
+  <div class="panel">
+    <input type="text" id="searchInput" placeholder="搜索名称 / 网格 / 频率..." />
+    <label><input type="checkbox" id="toggleRoad" checked /> 路网注记</label>
+    <label><input type="checkbox" id="toggleLabel" /> 显示名称</label>
+    <button id="fitBtn">全景</button>
+    <button id="reloadBtn">刷新</button>
+    <button id="installBtn" class="secondary" hidden>添加到主屏幕</button>
+  </div>
+  <div id="map"></div>
+  <div id="errBanner" class="err-banner"></div>
+
+  <div id="iosGuide" class="ios-guide-backdrop" role="dialog" aria-modal="true" aria-labelledby="iosGuideTitle">
+    <div class="ios-guide-card">
+      <div id="iosGuideTitle" class="ios-guide-title">添加到主屏幕（全屏模式）</div>
+      <ol class="ios-guide-steps">
+        <li>在 Safari 底部或顶部点击<strong>分享</strong>按钮（方框向上箭头）。</li>
+        <li>向下滑动并选择<strong>「添加到主屏幕」</strong>。</li>
+        <li>确认名称后点击右上角<strong>「添加」</strong>，即可全屏启动。</li>
+      </ol>
+      <div class="ios-guide-actions">
+        <button id="iosGuideClose" class="ios-guide-close">知道了</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script>
+    const errBanner = document.getElementById("errBanner");
+    function showError(msg) {
+      errBanner.textContent = msg;
+      errBanner.classList.add("show");
+      console.error(msg);
+    }
+
+    if (typeof L === "undefined") {
+      showError("Leaflet 脚本加载失败，请检查网络连接或 CDN。");
+    }
+
+    const map = L.map("map", { zoomControl: true }).setView([34.2, 108.9], 5);
+
+    const amapAttribution = "&copy; 2026 AutoNavi Software Co., Ltd. (高德地图) | GS(2026)4728号";
+
+    // 高德卫星底图（GCJ-02 瓦片）
+    const satelliteLayer = L.tileLayer(
+      "https://webst0{s}.is.autonavi.com/appmaptile?style=6&x={x}&y={y}&z={z}",
+      { subdomains: "1234", maxZoom: 18, attribution: amapAttribution }
+    ).addTo(map);
+
+    // 路网 + 中文注记
+    const roadLayer = L.tileLayer(
+      "https://webst0{s}.is.autonavi.com/appmaptile?style=8&x={x}&y={y}&z={z}",
+      { subdomains: "1234", maxZoom: 18, attribution: amapAttribution }
+    ).addTo(map);
+
+    satelliteLayer.on("tileerror", () => showError("高德卫星瓦片加载失败，请检查网络或代理设置。"));
+
+    const markerGroup = L.layerGroup().addTo(map);
+    const locationGroup = L.layerGroup().addTo(map);
+
+    const searchInput = document.getElementById("searchInput");
+    const toggleRoad = document.getElementById("toggleRoad");
+    const toggleLabel = document.getElementById("toggleLabel");
+    const installBtn = document.getElementById("installBtn");
+    const iosGuide = document.getElementById("iosGuide");
+    const iosGuideClose = document.getElementById("iosGuideClose");
+
+    let allRelays = [];
+    let currentBounds = [];
+    let deferredPrompt = null;
+    let locateLink = null;
+
+    // 将定位按钮附加到 Leaflet 原生 + / - 缩放控件组内
+    const zoomContainer = map.zoomControl.getContainer();
+    const locateWrap = L.DomUtil.create("div", "leaflet-control-locate", zoomContainer);
+    locateLink = L.DomUtil.create("a", "", locateWrap);
+    locateLink.href = "#";
+    locateLink.title = "定位当前位置";
+    locateLink.setAttribute("role", "button");
+    locateLink.setAttribute("aria-label", "定位当前位置");
+    locateLink.innerHTML = "◎";
+
+    L.DomEvent.disableClickPropagation(locateWrap);
+    L.DomEvent.on(locateLink, "click", (e) => {
+      L.DomEvent.preventDefault(e);
+      locateUser();
+    });
+
+    function fixMapSize() {
+      requestAnimationFrame(() => map.invalidateSize({ animate: false }));
+    }
+    window.addEventListener("resize", fixMapSize);
+    window.addEventListener("pageshow", fixMapSize);
+    document.addEventListener("visibilitychange", () => {
+      if (!document.hidden) fixMapSize();
+    });
+
+    function wgs84ToGcj02(lon, lat) {
+      const a = 6378245.0;
+      const ee = 0.00669342162296594323;
+      const pi = Math.PI;
+      if (lon < 72.004 || lon > 137.8347 || lat < 0.8293 || lat > 55.8271) {
+        return [lon, lat];
+      }
+      function tlat(x, y) {
+        let r = -100.0 + 2.0 * x + 3.0 * y + 0.2 * y * y + 0.1 * x * y + 0.2 * Math.sqrt(Math.abs(x));
+        r += (20.0 * Math.sin(6.0 * x * pi) + 20.0 * Math.sin(2.0 * x * pi)) * 2.0 / 3.0;
+        r += (20.0 * Math.sin(y * pi) + 40.0 * Math.sin(y / 3.0 * pi)) * 2.0 / 3.0;
+        r += (160.0 * Math.sin(y / 12.0 * pi) + 320 * Math.sin(y * pi / 30.0)) * 2.0 / 3.0;
+        return r;
+      }
+      function tlon(x, y) {
+        let r = 300.0 + x + 2.0 * y + 0.1 * x * x + 0.1 * x * y + 0.1 * Math.sqrt(Math.abs(x));
+        r += (20.0 * Math.sin(6.0 * x * pi) + 20.0 * Math.sin(2.0 * x * pi)) * 2.0 / 3.0;
+        r += (20.0 * Math.sin(x * pi) + 40.0 * Math.sin(x / 3.0 * pi)) * 2.0 / 3.0;
+        r += (150.0 * Math.sin(x / 12.0 * pi) + 300.0 * Math.sin(x / 30.0 * pi)) * 2.0 / 3.0;
+        return r;
+      }
+      let dlat = tlat(lon - 105.0, lat - 35.0);
+      let dlon = tlon(lon - 105.0, lat - 35.0);
+      const radLat = lat / 180.0 * pi;
+      const magic = 1.0 - ee * Math.sin(radLat) ** 2;
+      const sm = Math.sqrt(magic);
+      dlat = (dlat * 180.0) / ((a * (1.0 - ee)) / (magic * sm) * pi);
+      dlon = (dlon * 180.0) / (a / sm * Math.cos(radLat) * pi);
+      return [lon + dlon, lat + dlat];
+    }
+
+    function cleanName(name) {
+      if (!name) return "未命名中继";
+      return String(name).replace(/^🇨🇳\s*/, "").replace(/\s*#.*$/, "").trim() || "未命名中继";
+    }
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function formatCoord(wgs84) {
+      if (!Array.isArray(wgs84) || wgs84.length !== 2) return "-";
+      const [lon, lat] = wgs84;
+      const latStr = `${Math.abs(lat).toFixed(4)}°${lat >= 0 ? "N" : "S"}`;
+      const lonStr = `${Math.abs(lon).toFixed(4)}°${lon >= 0 ? "E" : "W"}`;
+      return `${latStr}, ${lonStr}`;
+    }
+
+    function buildPopup(r, displayName) {
+      const rows = [
+        ["网格 (Grid)", r.grid || "-"],
+        ["坐标 (WGS-84)", formatCoord(r.wgs84)],
+        ["下行频率", r.downlink_mhz ? `${r.downlink_mhz} MHz` : "-"],
+        ["上行频率", r.uplink_mhz ? `${r.uplink_mhz} MHz` : "-"],
+        ["频差 / OFFSET", r.offset || "-"],
+        ["发射 CTCSS", r.tx_ctcss ? `${r.tx_ctcss} Hz` : "-"],
+        ["接收 CTCSS", r.rx_ctcss ? `${r.rx_ctcss} Hz` : "-"]
+      ];
+      const trs = rows
+        .map(([k, v]) => `<tr><td>${k}</td><td>${escapeHtml(v)}</td></tr>`)
+        .join("");
+      return `<div class="popup-box"><div class="popup-title">${escapeHtml(displayName)}</div><table class="popup-table">${trs}</table></div>`;
+    }
+
+    function renderRelays(fitView = false) {
+      markerGroup.clearLayers();
+      const kw = searchInput.value.trim().toLowerCase();
+      const showLabel = toggleLabel.checked;
+      const bounds = [];
+
+      for (const r of allRelays) {
+        if (!Array.isArray(r.gcj02) || r.gcj02.length !== 2) continue;
+
+        const displayName = cleanName(r.name);
+        if (kw) {
+          const haystack = [
+            displayName,
+            r.grid || "",
+            r.uplink_mhz || "",
+            r.downlink_mhz || ""
+          ].join(" ").toLowerCase();
+          if (!haystack.includes(kw)) continue;
+        }
+
+        const [lng, lat] = r.gcj02;
+        const marker = L.circleMarker([lat, lng], {
+          radius: 6,
+          color: "#ffffff",
+          weight: 1.5,
+          fillColor: "#ff6b35",
+          fillOpacity: 0.92
+        });
+
+        if (showLabel) {
+          marker.bindTooltip(displayName, {
+            permanent: true,
+            direction: "top",
+            offset: [0, -6],
+            className: "relay-tip"
+          });
+        }
+
+        marker.bindPopup(buildPopup(r, displayName));
+        marker.addTo(markerGroup);
+        bounds.push([lat, lng]);
+      }
+
+      currentBounds = bounds;
+      fixMapSize();
+      if (fitView && bounds.length > 0) {
+        map.fitBounds(bounds, { padding: [40, 40], maxZoom: 12 });
+      }
+    }
+
+    async function loadData(fitView = true) {
+      try {
+        const res = await fetch(`./relays_full.json?t=${Date.now()}`);
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        allRelays = await res.json();
+        renderRelays(fitView);
+      } catch (err) {
+        showError(`数据加载失败: ${err.message}`);
+      }
+    }
+
+    function locateUser() {
+      if (!navigator.geolocation) {
+        alert("当前浏览器不支持定位功能");
+        return;
+      }
+      locateLink.classList.add("locating");
+      locateLink.innerHTML = "…";
+
+      navigator.geolocation.getCurrentPosition(
+        (pos) => {
+          const { latitude, longitude, accuracy } = pos.coords;
+          const [glng, glat] = wgs84ToGcj02(longitude, latitude);
+
+          locationGroup.clearLayers();
+          L.circle([glat, glng], {
+            radius: Math.max(accuracy || 30, 20),
+            color: "#388bfd",
+            weight: 1,
+            fillColor: "#388bfd",
+            fillOpacity: 0.16
+          }).addTo(locationGroup);
+
+          L.circleMarker([glat, glng], {
+            radius: 7,
+            color: "#ffffff",
+            weight: 2,
+            fillColor: "#1f6feb",
+            fillOpacity: 1
+          })
+            .bindPopup(`当前位置<br>精度约 ${Math.round(accuracy || 0)} m`)
+            .addTo(locationGroup);
+
+          map.setView([glat, glng], Math.max(map.getZoom(), 12));
+          locateLink.classList.remove("locating");
+          locateLink.innerHTML = "◎";
+        },
+        (err) => {
+          alert(`定位失败: ${err.message || "请检查定位权限或 HTTPS 环境"}`);
+          locateLink.classList.remove("locating");
+          locateLink.innerHTML = "◎";
+        },
+        { enableHighAccuracy: true, timeout: 12000, maximumAge: 30000 }
+      );
+    }
+
+    function isIosSafari() {
+      const ua = navigator.userAgent;
+      const isIos = /iPad|iPhone|iPod/.test(ua) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+      const isStandalone = window.navigator.standalone === true || window.matchMedia("(display-mode: standalone)").matches;
+      return isIos && !isStandalone;
+    }
+
+    if (isIosSafari()) {
+      installBtn.hidden = false;
+    }
+
+    toggleRoad.addEventListener("change", () => {
+      if (toggleRoad.checked) roadLayer.addTo(map);
+      else map.removeLayer(roadLayer);
+    });
+
+    toggleLabel.addEventListener("change", () => renderRelays(false));
+    searchInput.addEventListener("input", () => renderRelays(false));
+    searchInput.addEventListener("keydown", (e) => {
+      if (e.key === "Enter" && currentBounds.length > 0) {
+        map.fitBounds(currentBounds, { padding: [50, 50], maxZoom: 12 });
+      }
+    });
+    document.getElementById("fitBtn").addEventListener("click", () => {
+      if (currentBounds.length > 0) {
+        map.fitBounds(currentBounds, { padding: [40, 40], maxZoom: 12 });
+      }
+    });
+    document.getElementById("reloadBtn").addEventListener("click", () => loadData(true));
+
+    window.addEventListener("beforeinstallprompt", (e) => {
+      e.preventDefault();
+      deferredPrompt = e;
+      installBtn.hidden = false;
+    });
+
+    installBtn.addEventListener("click", async () => {
+      if (deferredPrompt) {
+        deferredPrompt.prompt();
+        await deferredPrompt.userChoice;
+        deferredPrompt = null;
+        installBtn.hidden = true;
+        return;
+      }
+      if (isIosSafari()) {
+        iosGuide.classList.add("show");
+      }
+    });
+
+    iosGuideClose.addEventListener("click", () => iosGuide.classList.remove("show"));
+    iosGuide.addEventListener("click", (e) => {
+      if (e.target === iosGuide) iosGuide.classList.remove("show"));
+    });
+
+    if ("serviceWorker" in navigator) {
+      window.addEventListener("load", () => {
+        navigator.serviceWorker.register("./sw.js").catch((err) => {
+          console.warn("SW 注册失败:", err);
+        });
+      });
+    }
+
+    fixMapSize();
+    loadData(true);
+  </script>
+</body>
+</html>
