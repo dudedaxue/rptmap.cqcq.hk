@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SAT-TRACKER UV - 卫星追踪与瞄准下载</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background-color: #f4f6f8;
+      color: #333333;
+      line-height: 1.6;
+      padding: 24px 16px;
+    }
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+      background-color: #ffffff;
+      border: 1px solid #e1e4e8;
+    }
+    /* 顶部深色导航头 */
+    .header {
+      background-color: #2b3e50;
+      color: #ffffff;
+      padding: 28px 24px;
+      text-align: center;
+      border-bottom: 4px solid #0066cc;
+    }
+    .header h1 {
+      font-size: 26px;
+      letter-spacing: 1px;
+      margin-bottom: 6px;
+    }
+    .header p {
+      font-size: 14px;
+      color: #cfd8dc;
+    }
+    .callsign-tag {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 3px 10px;
+      background-color: rgba(255, 255, 255, 0.12);
+      font-size: 12px;
+      color: #ffffff;
+      letter-spacing: 0.5px;
+    }
+    /* 主体区域 */
+    .content {
+      padding: 24px;
+    }
+    .section-title {
+      font-size: 18px;
+      color: #2b3e50;
+      border-left: 4px solid #0066cc;
+      padding-left: 10px;
+      margin-bottom: 16px;
+      font-weight: bold;
+    }
+    /* 下载卡片网格 */
+    .download-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+    .dl-card {
+      background-color: #f8f9fa;
+      border: 1px solid #e1e4e8;
+      padding: 20px;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .dl-icon {
+      font-size: 32px;
+      margin-bottom: 8px;
+    }
+    .dl-name {
+      font-size: 17px;
+      font-weight: bold;
+      color: #2b3e50;
+      margin-bottom: 4px;
+    }
+    .dl-meta {
+      font-size: 12px;
+      color: #666666;
+      margin-bottom: 16px;
+    }
+    .dl-btn {
+      display: block;
+      padding: 11px 16px;
+      background-color: #0066cc;
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 14px;
+      transition: background-color 0.2s;
+    }
+    .dl-btn:hover {
+      background-color: #0052a3;
+    }
+    /* 提示框 */
+    .tips-box {
+      background-color: #f8f9fa;
+      border: 1px solid #e1e4e8;
+      padding: 16px;
+      margin-bottom: 28px;
+      font-size: 13px;
+      color: #444444;
+    }
+    .tip-item {
+      margin-bottom: 10px;
+      padding-bottom: 10px;
+      border-bottom: 1px dashed #dcdcdc;
+    }
+    .tip-item:last-child {
+      margin-bottom: 0;
+      padding-bottom: 0;
+      border-bottom: none;
+    }
+    .tip-en {
+      display: block;
+      color: #666666;
+      font-size: 12px;
+      margin-top: 2px;
+    }
+    /* 功能特性列表 */
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 12px;
+      margin-bottom: 28px;
+    }
+    .feat-item {
+      background-color: #f8f9fa;
+      border: 1px solid #e1e4e8;
+      padding: 12px 14px;
+      font-size: 13px;
+    }
+    .feat-item strong {
+      display: block;
+      color: #2b3e50;
+      margin-bottom: 2px;
+    }
+    /* 预览图 */
+    .preview-box {
+      border: 1px solid #e1e4e8;
+      background-color: #f8f9fa;
+      padding: 8px;
+      text-align: center;
+    }
+    .preview-box img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+    .footer {
+      text-align: center;
+      padding: 16px;
+      font-size: 12px;
+      color: #777777;
+      border-top: 1px solid #e1e4e8;
+      background-color: #fafafa;
+    }
+    .footer a {
+      color: #0066cc;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <!-- 顶部标题 -->
+    <div class="header">
+      <h1>🎯 SAT-TRACKER UV · 业余无线电卫星追踪</h1>
+      <p>Handheld UV Yagi Satellite Tracker &amp; Aiming (rptmap.cqcq.hk/sat)</p>
+      <div class="callsign-tag">73 de BA4VDC &amp; VR2UJN ·</div>
+    </div>
+
+    <div class="content">
+      <!-- 1. 多端下载与访问 -->
+      <div class="section-title">多平台下载与访问 / Downloads &amp; Web Access</div>
+      <div class="download-grid">
+        <!-- Web / iOS -->
+        <div class="dl-card">
+          <div>
+            <div class="dl-icon">🌐</div>
+            <div class="dl-name">Web / iOS 在线版</div>
+            <div class="dl-meta">免安装 · PWA 离线支持<br>No Install · Browser &amp; iOS Safari</div>
+          </div>
+          <a href="https://rptmap.cqcq.hk/sat/" target="_blank" rel="noopener" class="dl-btn">立即打开 / Open Tracker</a>
+        </div>
+
+        <!-- Windows -->
+        <div class="dl-card">
+          <div>
+            <div class="dl-icon">💻</div>
+            <div class="dl-name">Windows 桌面版</div>
+            <div class="dl-meta">Windows 10 / 11 (64-bit)<br>独立可执行程序 · sat.exe</div>
+          </div>
+          <a href="https://rptmap.cqcq.hk/sat/sat.exe" class="dl-btn">下载 / Download (.exe)</a>
+        </div>
+
+        <!-- Android -->
+        <div class="dl-card">
+          <div>
+            <div class="dl-icon">📱</div>
+            <div class="dl-name">Android 安卓版</div>
+            <div class="dl-meta">Android 手机 / 平板<br>安装包 · sat.apk</div>
+          </div>
+          <a href="https://rptmap.cqcq.hk/sat/sat.apk" class="dl-btn">下载 / Download (.apk)</a>
+        </div>
+      </div>
+
+      <!-- 2. 安装与防拦截说明 -->
+      <div class="tips-box">
+        <div class="tip-item">
+          <strong>🍎 iOS 添加到主屏幕 / Add to Home Screen：</strong>
+          使用 Safari 打开上方 Web 在线版，点击底部「分享」按钮并选择「添加到主屏幕」，即可获得全屏原生 App 体验。
+          <span class="tip-en">Open the Web version in Safari, tap the <strong>Share</strong> icon and select <strong>"Add to Home Screen"</strong>.</span>
+        </div>
+        <div class="tip-item">
+          <strong>🛡️ Windows 浏览器下载拦截提示 / Chrome &amp; Edge Tip：</strong>
+          因独立开发软件未购买商业数字签名，Chrome / Edge 下载 <code>apk.exe</code> 时若提示“不常下载”或拦截，请在浏览器右上角下载栏点击<strong>「保留 (Keep)」→「仍然保留 (Keep anyway)」</strong>即可正常运行。
+          <span class="tip-en">If Chrome or Edge flags the unsigned <code>apk.exe</code>, click <strong>Keep</strong> &rarr; <strong>Keep anyway</strong> in your browser's download manager.</span>
+        </div>
+        <div class="tip-item">
+          <strong>🤖 Android 安装提示 / Android Install Tip：</strong>
+          下载 <code>sat.apk</code> 后，若系统提示“未知来源应用”，请在系统设置中允许当前浏览器或文件管理器安装应用。
+          <span class="tip-en">Allow "Install unknown apps" for your browser or file manager when prompted by Android.</span>
+        </div>
+      </div>
+
+      <!-- 3. 核心功能 -->
+      <div class="section-title">核心功能 / Key Features</div>
+      <div class="features">
+        <div class="feat-item">
+          <strong>🛰️ SGP4 过境与多普勒修正 / Pass &amp; Doppler</strong>
+          支持 18 颗常用 FM/线性/APRS 卫星过境预测与上下行多普勒频移参考，通联更从容。<br>
+          <span class="tip-en">SGP4 pass prediction &amp; Doppler shift guidance for 18 FM, linear, and APRS satellites.</span>
+        </div>
+        <div class="feat-item">
+          <strong>🧭 罗盘与仰角瞄准 · 八木对准 / Az-El &amp; Yagi Aiming</strong>
+          结合方位角与仰角指示，手持 UV 八木天线也能快速对准过境卫星。<br>
+          <span class="tip-en">Azimuth &amp; elevation cues for quick handheld UV Yagi satellite tracking.</span>
+        </div>
+        <div class="feat-item">
+          <strong>📍 QTH 网格定位与离线缓存 / QTH Grid &amp; Offline PWA</strong>
+          自动获取经纬度与梅登黑德网格，支持 PWA 缓存以应对野外弱网环境。<br>
+          <span class="tip-en">Auto GPS Maidenhead QTH locator with PWA caching for low-connectivity field ops.</span>
+        </div>
+      </div>
+
+      <!-- 4. 界面预览 -->
+      <div class="section-title">界面预览 / Screenshot Preview</div>
+      <div class="preview-box">
+        <a href="https://rptmap.cqcq.hk/sat/" target="_blank" rel="noopener">
+          <img src="sat.jpg" alt="SAT-TRACKER UV Preview" />
+        </a>
+      </div>
+    </div>
+
+    <!-- 底部版权 -->
+    <div class="footer">
+      <a href="https://www.qrz.com/db/BA4VDC" target="_blank" rel="noopener">BA4VDC</a> &amp;
+      <a href="https://www.qrz.com/db/VR2UJN" target="_blank" rel="noopener">VR2UJN</a> ·
+      <a href="https://rptmap.cqcq.hk/sat/" target="_blank" rel="noopener">rptmap.cqcq.hk/sat</a> ·
+      <a href="https://www.qrz.com" target="_blank" rel="noopener">73</a>
+    </div>
+  </div>
+
+</body>
+</html>
