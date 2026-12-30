@@ -2,21 +2,21 @@
   "name": "SAT-TRACKER UV | 手持UV八木卫星追踪",
   "short_name": "SAT-UV",
   "description": "手持UV八木业余无线电卫星追踪、多普勒频移与实时罗盘瞄准辅助",
-  "start_url": "./index.html",
-  "scope": "./",
+  "start_url": "/sat/index.html",
+  "scope": "/sat/",
   "display": "standalone",
   "orientation": "portrait",
   "background_color": "#0a0e14",
   "theme_color": "#0a0e14",
   "icons": [
     {
-      "src": "https://rptmap.cqcq.hk/favicon.ico",
+      "src": "https://rptmap.cqcq.hk/sat/favicon.ico",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any maskable"
     },
     {
-      "src": "https://rptmap.cqcq.hk/favicon.ico",
+      "src": "https://rptmap.cqcq.hk/sat/favicon.ico",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any maskable"

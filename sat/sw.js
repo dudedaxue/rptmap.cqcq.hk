@@ -1,7 +1,7 @@
 const CACHE_NAME = 'sat-tracker-uv-v1';
 const ASSETS = [
-  './index.html',
-  './manifest.json'
+  '/sat/index.html',
+  '/sat/manifest.json'
 ];
 
 self.addEventListener('install', (event) => {
