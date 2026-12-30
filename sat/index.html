@@ -46,13 +46,8 @@
             user-select: none;
         }
         /* 自定义滚动条隐藏（适合移动端横向卫星栏） */
-        .no-scrollbar::-webkit-scrollbar {
-            display: none;
-        }
-        .no-scrollbar {
-            -ms-overflow-style: none;
-            scrollbar-width: none;
-        }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
         /* 战术发光效果 */
         .glow-cyan { text-shadow: 0 0 10px rgba(0, 240, 255, 0.5); }
         .glow-green { text-shadow: 0 0 12px rgba(0, 230, 118, 0.7); }
@@ -123,7 +118,7 @@
 
             <!-- 模式筛选标签栏 -->
             <div id="category-tabs" class="flex gap-1.5 overflow-x-auto no-scrollbar pb-1.5">
-                <button data-cat="all" class="cat-btn shrink-0 px-2.5 py-0.5 rounded-full font-mono text-[10px] font-bold border border-tac-cyan bg-tac-cyan/20 text-tac-cyan transition active:scale-95">全部 (18)</button>
+                <button id="cat-all-btn" data-cat="all" class="cat-btn shrink-0 px-2.5 py-0.5 rounded-full font-mono text-[10px] font-bold border border-tac-cyan bg-tac-cyan/20 text-tac-cyan transition active:scale-95">全部 (18)</button>
                 <button data-cat="fm" class="cat-btn shrink-0 px-2.5 py-0.5 rounded-full font-mono text-[10px] font-bold border border-tac-border bg-tac-panel text-tac-muted hover:text-white transition active:scale-95">FM语音</button>
                 <button data-cat="linear" class="cat-btn shrink-0 px-2.5 py-0.5 rounded-full font-mono text-[10px] font-bold border border-tac-border bg-tac-panel text-tac-muted hover:text-white transition active:scale-95">线性SSB/CW</button>
                 <button data-cat="digital" class="cat-btn shrink-0 px-2.5 py-0.5 rounded-full font-mono text-[10px] font-bold border border-tac-border bg-tac-panel text-tac-muted hover:text-white transition active:scale-95">APRS/图像</button>
@@ -257,13 +252,13 @@
             <div id="sim-controls" class="space-y-2 pt-2 border-t border-tac-border/70">
                 <div class="flex items-center gap-2 text-xs font-mono">
                     <span class="w-16 text-tac-muted">方位 AZ</span>
-                    <input type="range" id="slider-az" min="0" max="360" value="180" step="0.5" class="flex-1">
-                    <span id="slider-az-val" class="w-12 text-right text-white font-bold">180°</span>
+                    <input type="range" id="slider-az" min="0" max="360" value="245" step="0.5" class="flex-1">
+                    <span id="slider-az-val" class="w-12 text-right text-white font-bold">245°</span>
                 </div>
                 <div class="flex items-center gap-2 text-xs font-mono">
                     <span class="w-16 text-tac-muted">仰角 EL</span>
-                    <input type="range" id="slider-el" min="0" max="90" value="35" step="0.5" class="flex-1">
-                    <span id="slider-el-val" class="w-12 text-right text-tac-amber font-bold">35°</span>
+                    <input type="range" id="slider-el" min="0" max="90" value="38" step="0.5" class="flex-1">
+                    <span id="slider-el-val" class="w-12 text-right text-tac-amber font-bold">38°</span>
                 </div>
                 <div id="demo-time-row" class="flex items-center gap-2 text-xs font-mono pt-1">
                     <span class="w-16 text-tac-cyan">过境进度</span>
@@ -281,7 +276,7 @@
                 <h2 class="text-xs font-mono font-bold text-white flex items-center gap-1.5">
                     <i class="fa-regular fa-clock text-tac-cyan"></i> 实际过境预测 (AOS → MAX → LOS)
                 </h2>
-                <span id="qth-display" class="text-[10px] font-mono text-tac-muted">QTH: 34.00°N, 118.28°W</span>
+                <span id="qth-display" class="text-[10px] font-mono text-tac-muted">QTH: 32.06°N, 118.88°E · OM92KB</span>
             </div>
             <!-- 实时过境状态与倒计时提示条 -->
             <div id="next-pass-alert" class="mb-2 px-2.5 py-1.5 rounded bg-tac-cyan/10 border border-tac-cyan/40 text-[11px] font-mono text-tac-cyan flex items-center justify-between gap-2">
@@ -345,10 +340,10 @@
                 <button id="btn-close-settings" class="text-tac-muted hover:text-white text-lg px-2">&times;</button>
             </div>
 
-            <!-- 1. QTH 定位 -->
+            <!-- 1. QTH 定位 (GPS <-> 网格双向联动) -->
             <div class="mb-4">
                 <div class="flex items-center justify-between mb-1.5">
-                    <label class="text-xs font-bold text-tac-cyan">1. 台站位置 (QTH / GPS)</label>
+                    <label class="text-xs font-bold text-tac-cyan">1. 台站位置 (GPS ↔ Maidenhead 双向联动)</label>
                     <button id="btn-get-gps" class="px-2 py-0.5 rounded bg-tac-cyan/15 border border-tac-cyan text-tac-cyan text-[10px] active:scale-95">
                         <i class="fa-solid fa-location-crosshairs mr-1"></i>获取GPS
                     </button>
@@ -356,19 +351,20 @@
                 <div class="grid grid-cols-2 gap-2 mb-2">
                     <div>
                         <span class="text-[10px] text-tac-muted">纬度 Lat (°)</span>
-                        <input id="input-lat" type="number" step="0.0001" class="w-full bg-tac-bg border border-tac-border rounded px-2 py-1 text-xs text-white focus:border-tac-cyan outline-none">
+                        <input id="input-lat" type="number" step="0.0001" min="-90" max="90" class="w-full bg-tac-bg border border-tac-border rounded px-2 py-1 text-xs text-white focus:border-tac-cyan outline-none">
                     </div>
                     <div>
                         <span class="text-[10px] text-tac-muted">经度 Lon (°)</span>
-                        <input id="input-lon" type="number" step="0.0001" class="w-full bg-tac-bg border border-tac-border rounded px-2 py-1 text-xs text-white focus:border-tac-cyan outline-none">
+                        <input id="input-lon" type="number" step="0.0001" min="-180" max="180" class="w-full bg-tac-bg border border-tac-border rounded px-2 py-1 text-xs text-white focus:border-tac-cyan outline-none">
                     </div>
                 </div>
                 <div class="flex gap-2 items-end">
                     <div class="flex-1">
-                        <span class="text-[10px] text-tac-muted">梅登黑德网格 (如 DM04xa / OM89)</span>
-                        <input id="input-grid" type="text" placeholder="DM03gx" class="w-full bg-tac-bg border border-tac-border rounded px-2 py-1 text-xs text-white uppercase focus:border-tac-cyan outline-none">
+                        <span class="text-[10px] text-tac-muted">梅登黑德网格 (默认 OM92KB)</span>
+                        <input id="input-grid" type="text" maxlength="6" placeholder="OM92KB" class="w-full bg-tac-bg border border-tac-border rounded px-2 py-1 text-xs text-white uppercase focus:border-tac-cyan outline-none">
                     </div>
-                    <button id="btn-apply-grid" class="px-3 py-1 rounded bg-tac-border text-white text-xs hover:bg-tac-cyan/30">转换网格</button>
+                    <button id="btn-apply-grid" class="px-2.5 py-1 rounded bg-tac-border text-white text-xs hover:bg-tac-cyan/30">网格→GPS</button>
+                    <button id="btn-apply-gps" class="px-2.5 py-1 rounded bg-tac-border text-white text-xs hover:bg-tac-cyan/30">GPS→网格</button>
                 </div>
             </div>
 
@@ -384,12 +380,17 @@
 
             <!-- 3. 添加自定义卫星 -->
             <div class="pt-3 border-t border-tac-border">
-                <label class="text-xs font-bold text-tac-green block mb-1.5">3. 添加自定义 FM 卫星</label>
+                <label class="text-xs font-bold text-tac-green block mb-1.5">3. 添加自定义卫星</label>
                 <div class="grid grid-cols-2 gap-2 text-xs">
                     <input id="add-name" type="text" placeholder="名称 (如 RS-44)" class="bg-tac-bg border border-tac-border rounded px-2 py-1 text-white">
+                    <select id="add-category" class="bg-tac-bg border border-tac-border rounded px-2 py-1 text-white">
+                        <option value="fm">FM语音</option>
+                        <option value="linear">线性SSB/CW</option>
+                        <option value="digital">APRS/图像</option>
+                    </select>
                     <input id="add-ctcss" type="text" placeholder="亚音 (如 67.0 Hz)" class="bg-tac-bg border border-tac-border rounded px-2 py-1 text-white">
                     <input id="add-tx" type="number" step="0.001" placeholder="上行 MHz (TX)" class="bg-tac-bg border border-tac-border rounded px-2 py-1 text-white">
-                    <input id="add-rx" type="number" step="0.001" placeholder="下行 MHz (RX)" class="bg-tac-bg border border-tac-border rounded px-2 py-1 text-white">
+                    <input id="add-rx" type="number" step="0.001" placeholder="下行 MHz (RX)" class="col-span-2 bg-tac-bg border border-tac-border rounded px-2 py-1 text-white">
                 </div>
                 <button id="btn-add-sat" class="mt-2 w-full py-1.5 rounded bg-tac-green/20 border border-tac-green text-tac-green text-xs font-bold active:scale-95">
                     + 添加至卫星列表
@@ -723,82 +724,163 @@
 
         /**
          * =========================================================================
-         * 2. 全局状态管理
+         * 2. Maidenhead 网格与 GPS 双向转换 & 默认 QTH (OM92KB)
+         * =========================================================================
+         */
+        function maidenheadToLatLon(grid) {
+            if (!grid) return null;
+            const g = grid.trim().toUpperCase();
+            if (!/^[A-R]{2}[0-9]{2}([A-X]{2})?$/.test(g)) return null;
+            const A = 65;
+            let lon = (g.charCodeAt(0) - A) * 20 - 180;
+            let lat = (g.charCodeAt(1) - A) * 10 - 90;
+            lon += parseInt(g[2], 10) * 2;
+            lat += parseInt(g[3], 10) * 1;
+            if (g.length === 6) {
+                lon += (g.charCodeAt(4) - A) * (2 / 24) + (1 / 24);
+                lat += (g.charCodeAt(5) - A) * (1 / 24) + (0.5 / 24);
+            } else {
+                lon += 1;
+                lat += 0.5;
+            }
+            return { lat: parseFloat(lat.toFixed(4)), lon: parseFloat(lon.toFixed(4)), grid: g };
+        }
+
+        function latLonToMaidenhead(lat, lon) {
+            const cLat = Math.max(-89.9999, Math.min(89.9999, Number(lat)));
+            const cLon = ((((Number(lon) + 180) % 360) + 360) % 360) - 180;
+            const A = 65;
+            const lonAdj = cLon + 180;
+            const latAdj = cLat + 90;
+            const f1 = String.fromCharCode(A + Math.floor(lonAdj / 20));
+            const f2 = String.fromCharCode(A + Math.floor(latAdj / 10));
+            const s1 = String(Math.floor((lonAdj % 20) / 2));
+            const s2 = String(Math.floor((latAdj % 10) / 1));
+            const q1 = String.fromCharCode(A + Math.floor((lonAdj % 2) / (2 / 24)));
+            const q2 = String.fromCharCode(A + Math.floor((latAdj % 1) / (1 / 24)));
+            return `${f1}${f2}${s1}${s2}${q1}${q2}`;
+        }
+
+        const DEFAULT_GRID = 'OM92KB';
+        const DEFAULT_QTH = { ...maidenheadToLatLon(DEFAULT_GRID), grid: DEFAULT_GRID, alt: 0.05 };
+
+        function safeJsonParse(key, fallback) {
+            try {
+                const raw = localStorage.getItem(key);
+                if (!raw) return fallback;
+                return JSON.parse(raw);
+            } catch {
+                return fallback;
+            }
+        }
+
+        const savedQth = safeJsonParse('sat_uv_qth', DEFAULT_QTH);
+        if (!savedQth.grid) savedQth.grid = latLonToMaidenhead(savedQth.lat, savedQth.lon);
+
+        /**
+         * =========================================================================
+         * 3. 全局状态管理
          * =========================================================================
          */
         const state = {
-            satellites: JSON.parse(localStorage.getItem('sat_uv_db_v2')) || DEFAULT_SATELLITES,
-            activeCategory: 'all', // 'all' | 'fm' | 'linear' | 'digital'
+            satellites: safeJsonParse('sat_uv_db_v2', DEFAULT_SATELLITES),
+            activeCategory: 'all',
             selectedId: 'so-50',
-            mode: 'demo', // 'demo' 演示过境模拟 | 'real' 实时SGP4轨道计算
-            simSensor: true, // 是否启用模拟滑块替代手机陀螺仪
+            mode: 'demo',
+            simSensor: true,
             soundEnabled: false,
             isPlayingDemo: true,
-            demoProgress: 30, // 0 ~ 100%
-            // 默认位置 (可根据 GPS 更新)
-            qth: JSON.parse(localStorage.getItem('sat_uv_qth')) || { lat: 34.00, lon: -118.28, alt: 0.05 },
-            // 当前天线指向
+            demoProgress: 30,
+            qth: savedQth,
             antAz: 245,
             antEl: 38,
-            // 目标卫星当前位置与物理量
             satAz: 270,
             satEl: 52,
             rangeKm: 920,
-            rangeRateKms: -4.2, // 负值表示靠近(蓝移)，正值表示远离(红移)
-            passTrack: [], // [{az, el}]
-            isLocked: false,
+            rangeRateKms: -4.2,
+            passTrack: [],
+            trackStartLabel: '',
+            trackEndLabel: '',
             lastBeepTime: 0,
             audioCtx: null,
-            previewPassIndex: null // 选中的未来过境窗口索引（用于雷达预瞄）
+            previewPassIndex: null,
+            orientationBound: false
         };
 
-        // 辅助：获取当前选中卫星对象
         function getActiveSat() {
             return state.satellites.find(s => s.id === state.selectedId) || state.satellites[0];
         }
 
-        // 辅助：保存数据库到 localStorage
         function saveDB() {
-            localStorage.setItem('sat_uv_db_v2', JSON.stringify(state.satellites));
-            localStorage.setItem('sat_uv_qth', JSON.stringify(state.qth));
+            try {
+                localStorage.setItem('sat_uv_db_v2', JSON.stringify(state.satellites));
+                localStorage.setItem('sat_uv_qth', JSON.stringify(state.qth));
+            } catch {}
+        }
+
+        function updateAllCounts() {
+            const allBtn = document.getElementById('cat-all-btn');
+            if (allBtn) allBtn.textContent = `全部 (${state.satellites.length})`;
+        }
+
+        function updateQthLabel() {
+            const ns = state.qth.lat >= 0 ? 'N' : 'S';
+            const ew = state.qth.lon >= 0 ? 'E' : 'W';
+            const grid = state.qth.grid || latLonToMaidenhead(state.qth.lat, state.qth.lon);
+            document.getElementById('qth-display').textContent =
+                `QTH: ${Math.abs(state.qth.lat).toFixed(2)}°${ns}, ${Math.abs(state.qth.lon).toFixed(2)}°${ew} · ${grid}`;
+        }
+
+        function applyQthAndRecalculate(lat, lon, gridOverride = null, toastMsg = '') {
+            const nLat = Number(lat);
+            const nLon = Number(lon);
+            if (!Number.isFinite(nLat) || !Number.isFinite(nLon) || nLat < -90 || nLat > 90 || nLon < -180 || nLon > 180) {
+                showToast('经纬度超出有效范围');
+                return false;
+            }
+            const grid = gridOverride || latLonToMaidenhead(nLat, nLon);
+            state.qth = { lat: parseFloat(nLat.toFixed(4)), lon: parseFloat(nLon.toFixed(4)), grid, alt: state.qth.alt || 0.05 };
+            document.getElementById('input-lat').value = state.qth.lat;
+            document.getElementById('input-lon').value = state.qth.lon;
+            document.getElementById('input-grid').value = state.qth.grid;
+            saveDB();
+            updateQthLabel();
+            state.previewPassIndex = null;
+            updateOrbitalState(0);
+            calculateUpcomingPasses(true);
+            if (toastMsg) showToast(toastMsg);
+            return true;
         }
 
         /**
          * =========================================================================
-         * 3. 轨道计算与演示过境轨迹引擎
+         * 4. 轨道计算与演示过境轨迹引擎
          * =========================================================================
          */
-        function normalizeAz(az) {
-            return ((az % 360) + 360) % 360;
-        }
-
-        // 计算两个方位角之间的最短有符号差值 (-180 ~ +180)
+        function normalizeAz(az) { return ((az % 360) + 360) % 360; }
         function azDiff(targetAz, currentAz) {
-            let diff = (targetAz - currentAz + 540) % 360 - 180;
+            const diff = ((targetAz - currentAz + 540) % 360) - 180;
             return diff === -180 ? 180 : diff;
         }
 
-        // 球面插值生成演示过境轨迹
         function computeDemoPoint(arc, t) {
-            // t: 0 (AOS) -> 0.5 (MAX) -> 1.0 (LOS)
             const el = Math.sin(t * Math.PI) * arc.maxEl;
-            let az;
-            if (t <= 0.5) {
-                const f = t * 2;
-                az = normalizeAz(arc.aosAz + azDiff(arc.maxAz, arc.aosAz) * f);
-            } else {
-                const f = (t - 0.5) * 2;
-                az = normalizeAz(arc.maxAz + azDiff(arc.losAz, arc.maxAz) * f);
-            }
-            // 估算斜距 (km) 与径向速度 (km/s)
+            const az = t <= 0.5
+                ? normalizeAz(arc.aosAz + azDiff(arc.maxAz, arc.aosAz) * (t * 2))
+                : normalizeAz(arc.maxAz + azDiff(arc.losAz, arc.maxAz) * ((t - 0.5) * 2));
             const rangeKm = Math.round(2200 - Math.sin(t * Math.PI) * (1550 - (90 - arc.maxEl) * 5));
-            const rangeRateKms = Math.cos(t * Math.PI) * 6.8; // -6.8 靠近 -> 0 -> +6.8 远离
+            const rangeRateKms = -Math.cos(t * Math.PI) * 6.8;
             return { az, el, rangeKm, rangeRateKms };
         }
 
-        // 使用 satellite.js 进行真实 SGP4 轨道推算
+        function isValidTlePair(tle1, tle2) {
+            return typeof tle1 === 'string' && typeof tle2 === 'string'
+                && tle1.trim().startsWith('1 ') && tle2.trim().startsWith('2 ')
+                && tle1.trim().length >= 60 && tle2.trim().length >= 60;
+        }
+
         function computeRealPosition(sat, dateObj) {
-            if (typeof satellite === 'undefined') return null;
+            if (typeof satellite === 'undefined' || !isValidTlePair(sat.tle1, sat.tle2)) return null;
             try {
                 const satrec = satellite.twoline2satrec(sat.tle1.trim(), sat.tle2.trim());
                 const posVel = satellite.propagate(satrec, dateObj);
@@ -813,7 +895,6 @@
                 const positionEcf = satellite.eciToEcf(posVel.position, gmst);
                 const lookAngles = satellite.ecfToLookAngles(observerGd, positionEcf);
 
-                // 计算近似径向速度 (range rate) 用于多普勒频移
                 const nextDate = new Date(dateObj.getTime() + 1000);
                 const nextPosVel = satellite.propagate(satrec, nextDate);
                 let rangeRate = 0;
@@ -830,130 +911,38 @@
                     rangeKm: Math.round(lookAngles.rangeSat),
                     rangeRateKms: rangeRate
                 };
-            } catch (e) {
+            } catch {
                 return null;
             }
         }
 
-        // 更新轨迹与过境卡片信息
-        function updateOrbitalState(dtSeconds) {
-            const sat = getActiveSat();
-
-            // 如果用户点击选中了某条未来过境窗口，则进入“未来过境预瞄”模式
-            if (state.previewPassIndex !== null && cachedPasses[state.previewPassIndex]) {
-                const p = cachedPasses[state.previewPassIndex];
-                state.satAz = p.aosAz;
-                state.satEl = 0; // 预瞄进站地平线方位
-                state.rangeKm = 2200;
-                state.rangeRateKms = -6.0;
-
-                // 计算该次过境的完整轨迹弧线用于雷达绘制
-                state.passTrack = [];
-                const durMs = Math.max(60000, p.losTime - p.aosTime);
-                const steps = 28;
-                for (let i = 0; i <= steps; i++) {
-                    const t = new Date(p.aosTime.getTime() + (durMs * i) / steps);
-                    const pt = computeRealPosition(sat, t);
-                    if (pt && pt.el >= 0) state.passTrack.push({ az: pt.az, el: pt.el });
-                }
-                document.getElementById('hud-pass-state').textContent = `预瞄 ${fmtTime(p.aosTime)}`;
-                return;
-            }
-
-            if (state.mode === 'demo') {
-                if (state.isPlayingDemo) {
-                    state.demoProgress += dtSeconds * 1.4; // 约70秒完成一次完整模拟过境
-                    if (state.demoProgress > 100) state.demoProgress = 0;
-                    document.getElementById('slider-pass').value = state.demoProgress;
-                }
-                const t = state.demoProgress / 100;
-                const pt = computeDemoPoint(sat.demoArc, t);
-                state.satAz = pt.az;
-                state.satEl = pt.el;
-                state.rangeKm = pt.rangeKm;
-                state.rangeRateKms = pt.rangeRateKms;
-
-                // 生成完整轨迹数组用于雷达绘制
-                state.passTrack = [];
-                for (let i = 0; i <= 40; i++) {
-                    const p = computeDemoPoint(sat.demoArc, i / 40);
-                    state.passTrack.push({ az: p.az, el: p.el });
-                }
-
-                // 演示模式下也显示真实推算的过境提示，并把当前模拟弧段用于雷达
-                document.getElementById('hud-pass-state').textContent = '演示过境中';
-            } else {
-                // 实时 SGP4 计算模式
-                const now = new Date();
-                const pt = computeRealPosition(sat, now);
-                if (pt) {
-                    state.satAz = pt.az;
-                    state.satEl = pt.el;
-                    state.rangeKm = pt.rangeKm;
-                    state.rangeRateKms = pt.rangeRateKms;
-                }
-                // 生成整段可见过境轨迹弧线（若当前在过境窗口内，优先用缓存窗口起止点）
-                state.passTrack = [];
-                const activePass = cachedPasses.find(p => now >= p.aosTime && now <= p.losTime);
-                if (activePass) {
-                    const durMs = Math.max(60000, activePass.losTime - activePass.aosTime);
-                    for (let i = 0; i <= 28; i++) {
-                        const t = new Date(activePass.aosTime.getTime() + (durMs * i) / 28);
-                        const p = computeRealPosition(sat, t);
-                        if (p && p.el >= 0) state.passTrack.push({ az: p.az, el: p.el });
-                    }
-                } else {
-                    for (let m = -6; m <= 6; m += 0.5) {
-                        const p = computeRealPosition(sat, new Date(now.getTime() + m * 60000));
-                        if (p && p.el >= 0) state.passTrack.push({ az: p.az, el: p.el });
-                    }
-                }
-                if (state.satEl >= 0) {
-                    const trend = state.rangeRateKms < -0.3 ? '靠近·频偏↑' : (state.rangeRateKms > 0.3 ? '远离·频偏↓' : '过顶·频偏≈0');
-                    document.getElementById('hud-pass-state').textContent = `过境中·${trend}`;
-                } else {
-                    document.getElementById('hud-pass-state').textContent = '地平线下';
-                }
-            }
-        }
-
-        /**
-         * =========================================================================
-         * 3.5 未来 24 小时实际过境预测引擎 (AOS / MAX / LOS + 倒计时)
-         * =========================================================================
-         */
         let cachedPasses = [];
         let lastPassCalcKey = '';
 
-        function fmtTime(d) {
-            return d.toTimeString().slice(0, 5);
-        }
+        function fmtTime(d) { return d.toTimeString().slice(0, 5); }
         function fmtDuration(ms) {
             if (ms <= 0) return '00:00';
             const totalSec = Math.floor(ms / 1000);
             const h = Math.floor(totalSec / 3600);
             const m = Math.floor((totalSec % 3600) / 60);
             const s = totalSec % 60;
-            if (h > 0) return `${h}时${String(m).padStart(2, '0')}分`;
-            return `${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}`;
+            return h > 0 ? `${h}时${String(m).padStart(2, '0')}分` : `${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}`;
         }
         function getLocalTzLabel() {
             const offsetMin = -new Date().getTimezoneOffset();
             const sign = offsetMin >= 0 ? '+' : '-';
-            const h = Math.floor(Math.abs(offsetMin) / 60);
-            return `UTC${sign}${h}`;
+            return `UTC${sign}${Math.floor(Math.abs(offsetMin) / 60)}`;
         }
 
-        // 计算未来 24 小时内所有仰角 >= 10° 的实际过境窗口
         function calculateUpcomingPasses(force = false) {
             const sat = getActiveSat();
-            const key = `${sat.id}_${state.qth.lat}_${state.qth.lon}_${sat.tle2}`;
+            const key = `${sat.id}_${state.qth.lat}_${state.qth.lon}_${sat.tle1}_${sat.tle2}`;
             if (!force && key === lastPassCalcKey && cachedPasses.length > 0) return;
             lastPassCalcKey = key;
 
             const passes = [];
             const now = new Date();
-            const stepSec = 30; // 30秒步长快速扫描
+            const stepSec = 30;
             const totalSteps = Math.floor((24 * 3600) / stepSec);
 
             let inPass = false;
@@ -963,19 +952,10 @@
                 const t = new Date(now.getTime() + i * stepSec * 1000);
                 const pt = computeRealPosition(sat, t);
                 if (!pt) continue;
-
                 if (pt.el >= 0) {
                     if (!inPass) {
                         inPass = true;
-                        currentPass = {
-                            aosTime: t,
-                            aosAz: pt.az,
-                            maxTime: t,
-                            maxEl: pt.el,
-                            maxAz: pt.az,
-                            losTime: t,
-                            losAz: pt.az
-                        };
+                        currentPass = { aosTime: t, aosAz: pt.az, maxTime: t, maxEl: pt.el, maxAz: pt.az, losTime: t, losAz: pt.az };
                     } else {
                         if (pt.el > currentPass.maxEl) {
                             currentPass.maxEl = pt.el;
@@ -987,16 +967,12 @@
                     }
                 } else if (inPass) {
                     inPass = false;
-                    if (currentPass.maxEl >= 10) {
-                        passes.push(currentPass);
-                    }
+                    if (currentPass.maxEl >= 10) passes.push(currentPass);
                     currentPass = null;
                     if (passes.length >= 6) break;
                 }
             }
-            if (inPass && currentPass && currentPass.maxEl >= 10) {
-                passes.push(currentPass);
-            }
+            if (inPass && currentPass && currentPass.maxEl >= 10) passes.push(currentPass);
 
             cachedPasses = passes;
             if (state.previewPassIndex !== null && state.previewPassIndex >= cachedPasses.length) {
@@ -1005,15 +981,11 @@
             renderUpcomingPasses();
         }
 
-        window.selectPreviewPass = function(idx) {
-            if (state.previewPassIndex === idx) {
-                state.previewPassIndex = null;
-            } else {
-                state.previewPassIndex = idx;
-            }
+        function selectPreviewPass(idx) {
+            state.previewPassIndex = state.previewPassIndex === idx ? null : idx;
             updateOrbitalState(0);
             renderUpcomingPasses();
-        };
+        }
 
         function renderUpcomingPasses() {
             const alertBox = document.getElementById('next-pass-alert');
@@ -1025,11 +997,8 @@
                 alertBox.className = 'mb-2 px-2.5 py-1.5 rounded bg-tac-amber/10 border border-tac-amber/40 text-[11px] font-mono text-tac-amber flex items-center justify-between';
                 alertText.innerHTML = '<i class="fa-solid fa-triangle-exclamation mr-1"></i>未来24小时内无高仰角(≥10°)过境，请更新TLE';
                 countdownEl.textContent = '--:--';
-                document.getElementById('pass-aos-time').textContent = '--:--';
+                ['pass-aos-time', 'pass-max-el', 'pass-max-time', 'pass-los-time'].forEach(id => document.getElementById(id).textContent = '--:--');
                 document.getElementById('pass-aos-az').textContent = 'Az ---°';
-                document.getElementById('pass-max-el').textContent = '--°';
-                document.getElementById('pass-max-time').textContent = '--:--';
-                document.getElementById('pass-los-time').textContent = '--:--';
                 document.getElementById('pass-los-az').textContent = 'Az ---°';
                 listEl.innerHTML = '<div class="text-center text-tac-muted py-1">暂无可用过境窗口</div>';
                 return;
@@ -1039,7 +1008,6 @@
             const isPreview = state.previewPassIndex !== null && cachedPasses[state.previewPassIndex];
             const next = isPreview ? cachedPasses[state.previewPassIndex] : cachedPasses[0];
 
-            // 填充顶部 AOS / MAX / LOS 卡片
             document.getElementById('pass-aos-time').textContent = fmtTime(next.aosTime);
             document.getElementById('pass-aos-az').textContent = `Az ${next.aosAz.toFixed(0)}°`;
             document.getElementById('pass-max-el').textContent = `${next.maxEl.toFixed(0)}°`;
@@ -1047,11 +1015,12 @@
             document.getElementById('pass-los-time').textContent = fmtTime(next.losTime);
             document.getElementById('pass-los-az').textContent = `Az ${next.losAz.toFixed(0)}°`;
 
-            // 倒计时提示条
             if (isPreview) {
                 alertBox.className = 'mb-2 px-2.5 py-1.5 rounded bg-tac-amber/15 border border-tac-amber text-[11px] font-mono text-tac-amber flex items-center justify-between';
-                alertText.innerHTML = `<i class="fa-solid fa-crosshairs mr-1"></i>预瞄中: ${fmtTime(next.aosTime)} 进站 Az ${next.aosAz.toFixed(0)}° <button onclick="window.selectPreviewPass(${state.previewPassIndex})" class="ml-1.5 underline text-white">退出</button>`;
+                alertText.innerHTML = `<i class="fa-solid fa-crosshairs mr-1"></i>预瞄中: ${fmtTime(next.aosTime)} 进站 Az ${next.aosAz.toFixed(0)}° <button id="btn-exit-preview" class="ml-1.5 underline text-white">退出</button>`;
                 countdownEl.textContent = fmtDuration(next.aosTime - now);
+                const exitBtn = document.getElementById('btn-exit-preview');
+                if (exitBtn) exitBtn.onclick = () => selectPreviewPass(state.previewPassIndex);
             } else if (now >= next.aosTime && now <= next.losTime) {
                 alertBox.className = 'mb-2 px-2.5 py-1.5 rounded bg-tac-green/15 border border-tac-green text-[11px] font-mono text-tac-green flex items-center justify-between';
                 alertText.innerHTML = '<i class="fa-solid fa-signal mr-1 animate-pulse"></i>卫星正在实际过境中！';
@@ -1062,45 +1031,119 @@
                 countdownEl.textContent = fmtDuration(next.aosTime - now);
             }
 
-            // 渲染过境简表（点击可切换雷达预瞄）
-            listEl.innerHTML = cachedPasses.map((p, idx) => {
+            listEl.innerHTML = '';
+            cachedPasses.forEach((p, idx) => {
                 const isSelected = state.previewPassIndex === idx;
                 const isFirst = idx === 0 && state.previewPassIndex === null;
-                const durMin = Math.round((p.losTime - p.aosTime) / 60000);
+                const durMin = Math.max(1, Math.round((p.losTime - p.aosTime) / 60000));
                 const rowClass = isSelected
                     ? 'bg-tac-amber/20 border border-tac-amber text-white'
                     : (isFirst ? 'bg-tac-cyan/10 border border-tac-cyan/30 text-white' : 'bg-tac-bg/50 border border-tac-border/40 text-tac-muted hover:border-tac-cyan/50');
-                return `
-                    <div onclick="window.selectPreviewPass(${idx})" class="cursor-pointer transition flex items-center justify-between px-2 py-1.5 rounded ${rowClass}">
-                        <span><b class="${isSelected ? 'text-tac-amber' : (isFirst ? 'text-tac-cyan' : 'text-white')}">${fmtTime(p.aosTime)}</b> → ${fmtTime(p.losTime)} (${durMin}分)</span>
-                        <span>最高 <b class="text-tac-green">${p.maxEl.toFixed(0)}°</b></span>
-                        <span>Az ${p.aosAz.toFixed(0)}°→${p.losAz.toFixed(0)}° ${isSelected ? '<i class="fa-solid fa-crosshairs text-tac-amber ml-1"></i>' : ''}</span>
-                    </div>
-                `;
-            }).join('');
+                const row = document.createElement('div');
+                row.className = `cursor-pointer transition flex items-center justify-between px-2 py-1.5 rounded ${rowClass}`;
+                row.innerHTML = `<span><b class="${isSelected ? 'text-tac-amber' : (isFirst ? 'text-tac-cyan' : 'text-white')}">${fmtTime(p.aosTime)}</b> → ${fmtTime(p.losTime)} (${durMin}分)</span><span>最高 <b class="text-tac-green">${p.maxEl.toFixed(0)}°</b></span><span>Az ${p.aosAz.toFixed(0)}°→${p.losAz.toFixed(0)}° ${isSelected ? '<i class="fa-solid fa-crosshairs text-tac-amber ml-1"></i>' : ''}</span>`;
+                row.onclick = () => selectPreviewPass(idx);
+                listEl.appendChild(row);
+            });
         }
 
-        /**
-         * =========================================================================
-         * 4. 多普勒频移计算与频率显示
-         * =========================================================================
-         */
+        function updateOrbitalState(dtSeconds) {
+            const sat = getActiveSat();
+            if (state.previewPassIndex !== null && cachedPasses[state.previewPassIndex]) {
+                const p = cachedPasses[state.previewPassIndex];
+                state.satAz = p.aosAz;
+                state.satEl = 0;
+                state.rangeKm = 2200;
+                state.rangeRateKms = -6.0;
+                state.passTrack = [];
+                const durMs = Math.max(60000, p.losTime - p.aosTime);
+                for (let i = 0; i <= 28; i++) {
+                    const pt = computeRealPosition(sat, new Date(p.aosTime.getTime() + (durMs * i) / 28));
+                    if (pt && pt.el >= 0) state.passTrack.push({ az: pt.az, el: pt.el });
+                }
+                state.trackStartLabel = fmtTime(p.aosTime);
+                state.trackEndLabel = fmtTime(p.losTime);
+                document.getElementById('hud-pass-state').textContent = `预瞄 ${fmtTime(p.aosTime)}`;
+                return;
+            }
+            if (state.mode === 'demo') {
+                if (state.isPlayingDemo) {
+                    state.demoProgress += dtSeconds * 1.4;
+                    if (state.demoProgress > 100) state.demoProgress = 0;
+                    document.getElementById('slider-pass').value = state.demoProgress;
+                }
+                const nextPass = cachedPasses.length > 0 ? cachedPasses[0] : null;
+                if (nextPass) {
+                    const durMs = Math.max(60000, nextPass.losTime - nextPass.aosTime);
+                    const simTime = new Date(nextPass.aosTime.getTime() + (durMs * state.demoProgress) / 100);
+                    const pt = computeRealPosition(sat, simTime);
+                    if (pt) {
+                        state.satAz = pt.az;
+                        state.satEl = Math.max(0, pt.el);
+                        state.rangeKm = pt.rangeKm;
+                        state.rangeRateKms = pt.rangeRateKms;
+                    }
+                    state.passTrack = [];
+                    for (let i = 0; i <= 40; i++) {
+                        const p = computeRealPosition(sat, new Date(nextPass.aosTime.getTime() + (durMs * i) / 40));
+                        if (p && p.el >= 0) state.passTrack.push({ az: p.az, el: p.el });
+                    }
+                    state.trackStartLabel = fmtTime(nextPass.aosTime);
+                    state.trackEndLabel = fmtTime(nextPass.losTime);
+                    document.getElementById('hud-pass-state').textContent = `演示 ${fmtTime(simTime)}`;
+                } else {
+                    const pt = computeDemoPoint(sat.demoArc, state.demoProgress / 100);
+                    state.satAz = pt.az; state.satEl = pt.el; state.rangeKm = pt.rangeKm; state.rangeRateKms = pt.rangeRateKms;
+                    state.passTrack = [];
+                    for (let i = 0; i <= 40; i++) {
+                        const p = computeDemoPoint(sat.demoArc, i / 40);
+                        state.passTrack.push({ az: p.az, el: p.el });
+                    }
+                    state.trackStartLabel = '';
+                    state.trackEndLabel = '';
+                    document.getElementById('hud-pass-state').textContent = '演示过境(无真实窗口)';
+                }
+            } else {
+                const now = new Date();
+                const pt = computeRealPosition(sat, now);
+                if (pt) {
+                    state.satAz = pt.az; state.satEl = pt.el; state.rangeKm = pt.rangeKm; state.rangeRateKms = pt.rangeRateKms;
+                }
+                state.passTrack = [];
+                const activePass = cachedPasses.find(p => now >= p.aosTime && now <= p.losTime);
+                if (activePass) {
+                    const durMs = Math.max(60000, activePass.losTime - activePass.aosTime);
+                    for (let i = 0; i <= 28; i++) {
+                        const p = computeRealPosition(sat, new Date(activePass.aosTime.getTime() + (durMs * i) / 28));
+                        if (p && p.el >= 0) state.passTrack.push({ az: p.az, el: p.el });
+                    }
+                    state.trackStartLabel = fmtTime(activePass.aosTime);
+                    state.trackEndLabel = fmtTime(activePass.losTime);
+                } else {
+                    for (let m = -6; m <= 6; m += 0.5) {
+                        const p = computeRealPosition(sat, new Date(now.getTime() + m * 60000));
+                        if (p && p.el >= 0) state.passTrack.push({ az: p.az, el: p.el });
+                    }
+                    state.trackStartLabel = '';
+                    state.trackEndLabel = '';
+                }
+                if (state.satEl >= 0) {
+                    const trend = state.rangeRateKms < -0.3 ? '靠近·频偏↑' : (state.rangeRateKms > 0.3 ? '远离·频偏↓' : '过顶·频偏≈0');
+                    document.getElementById('hud-pass-state').textContent = `过境中·${trend}`;
+                } else {
+                    document.getElementById('hud-pass-state').textContent = '地平线下';
+                }
+            }
+        }
+
         function updateDopplerDisplay() {
             const sat = getActiveSat();
-            const c = 299792.458; // 光速 km/s
-            // 多普勒系数: 接近时(rangeRate<0)接收频率变高，发射需略低
+            const c = 299792.458;
             const dopplerFactor = state.rangeRateKms / c;
-
-            // 下行 RX: f_rx_obs = f_rx * (1 - v/c)
             const rxOffsetMHz = sat.rx > 0 ? -sat.rx * dopplerFactor : 0;
-            const rxCorrected = sat.rx > 0 ? sat.rx + rxOffsetMHz : 0;
-
-            // 上行 TX: f_tx_send = f_tx * (1 + v/c)
             const txOffsetMHz = sat.tx > 0 ? sat.tx * dopplerFactor : 0;
-            const txCorrected = sat.tx > 0 ? sat.tx + txOffsetMHz : 0;
-
-            document.getElementById('disp-tx-freq').textContent = sat.tx > 0 ? txCorrected.toFixed(4) : '— 仅接收 —';
-            document.getElementById('disp-rx-freq').textContent = sat.rx > 0 ? rxCorrected.toFixed(4) : '—';
+            document.getElementById('disp-tx-freq').textContent = sat.tx > 0 ? (sat.tx + txOffsetMHz).toFixed(4) : '— 仅接收 —';
+            document.getElementById('disp-rx-freq').textContent = sat.rx > 0 ? (sat.rx + rxOffsetMHz).toFixed(4) : '—';
             document.getElementById('disp-tx-doppler').textContent = sat.tx > 0 ? `${txOffsetMHz >= 0 ? '+' : ''}${(txOffsetMHz * 1000).toFixed(1)} kHz` : (sat.txLabel || '—');
             document.getElementById('disp-rx-doppler').textContent = sat.rx > 0 ? `${rxOffsetMHz >= 0 ? '+' : ''}${(rxOffsetMHz * 1000).toFixed(1)} kHz` : '';
             document.getElementById('sat-ctcss').textContent = sat.ctcss;
@@ -1120,24 +1163,20 @@
             const container = document.getElementById('radar-container');
             const rect = container.getBoundingClientRect();
             const dpr = window.devicePixelRatio || 1;
+            if (rect.width === 0 || rect.height === 0) return;
             canvas.width = rect.width * dpr;
             canvas.height = rect.height * dpr;
             ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
         }
         window.addEventListener('resize', resizeCanvas);
 
-        // 将极坐标 (Az, El) 转换为雷达画布坐标 (x, y)
         function polarToCanvas(az, el, cx, cy, R) {
             const clampedEl = Math.max(0, Math.min(90, el));
             const r = ((90 - clampedEl) / 90) * R;
-            const rad = (az - 90) * Math.PI / 180; // 0° 朝北(上方)
-            return {
-                x: cx + r * Math.cos(rad),
-                y: cy + r * Math.sin(rad)
-            };
+            const rad = (az - 90) * Math.PI / 180;
+            return { x: cx + r * Math.cos(rad), y: cy + r * Math.sin(rad) };
         }
 
-        // 对准提示音 (Web Audio API)
         function playLockBeep() {
             if (!state.soundEnabled) return;
             const now = Date.now();
@@ -1156,7 +1195,7 @@
                 osc.start();
                 osc.stop(state.audioCtx.currentTime + 0.12);
                 if (navigator.vibrate) navigator.vibrate(40);
-            } catch (e) {}
+            } catch {}
         }
 
         function drawRadar() {
@@ -1171,7 +1210,6 @@
 
             ctx.clearRect(0, 0, w, h);
 
-            // 1. 背景同心圆（0°, 30°, 60° 仰角）
             ctx.strokeStyle = 'rgba(31, 45, 61, 0.9)';
             ctx.lineWidth = 1;
             [0, 30, 60].forEach(el => {
@@ -1181,7 +1219,6 @@
                 ctx.stroke();
             });
 
-            // 2. 十字方位线与 N/E/S/W 标记
             ctx.beginPath();
             ctx.moveTo(cx, cy - R);
             ctx.lineTo(cx, cy + R);
@@ -1198,13 +1235,11 @@
             ctx.fillText('E', cx + R + 11, cy);
             ctx.fillText('W', cx - R - 11, cy);
 
-            // 仰角刻度标签
             ctx.font = '9px "JetBrains Mono", monospace';
             ctx.fillStyle = 'rgba(108, 129, 153, 0.65)';
             ctx.fillText('60°', cx + 14, cy - R / 3 + 4);
             ctx.fillText('30°', cx + 14, cy - (R * 2) / 3 + 4);
 
-            // 3. 绘制整条过境轨迹 (AOS -> MAX -> LOS)
             if (state.passTrack.length > 1) {
                 ctx.beginPath();
                 state.passTrack.forEach((p, idx) => {
@@ -1218,16 +1253,35 @@
                 ctx.stroke();
                 ctx.setLineDash([]);
 
-                // AOS / LOS 端点标记
                 const aosPt = polarToCanvas(state.passTrack[0].az, state.passTrack[0].el, cx, cy, R);
                 const losPt = polarToCanvas(state.passTrack[state.passTrack.length - 1].az, state.passTrack[state.passTrack.length - 1].el, cx, cy, R);
                 ctx.fillStyle = '#00e676';
                 ctx.beginPath(); ctx.arc(aosPt.x, aosPt.y, 4, 0, Math.PI * 2); ctx.fill();
                 ctx.fillStyle = '#ff3d00';
                 ctx.beginPath(); ctx.arc(losPt.x, losPt.y, 4, 0, Math.PI * 2); ctx.fill();
+
+                if (state.trackStartLabel) {
+                    ctx.save();
+                    ctx.font = 'bold 10px "JetBrains Mono", monospace';
+                    ctx.textBaseline = 'middle';
+                    const drawTimeTag = (pt, text, color) => {
+                        const dx = cx - pt.x;
+                        const dy = cy - pt.y;
+                        const d = Math.hypot(dx, dy) || 1;
+                        const lx = pt.x + (dx / d) * 24;
+                        const ly = pt.y + (dy / d) * 14;
+                        ctx.fillStyle = 'rgba(10, 14, 20, 0.85)';
+                        ctx.fillRect(lx - 18, ly - 7, 36, 14);
+                        ctx.fillStyle = color;
+                        ctx.textAlign = 'center';
+                        ctx.fillText(text, lx, ly);
+                    };
+                    drawTimeTag(aosPt, state.trackStartLabel, '#00e676');
+                    if (state.trackEndLabel) drawTimeTag(losPt, state.trackEndLabel, '#ff3d00');
+                    ctx.restore();
+                }
             }
 
-            // 4. 当前卫星位置光点
             const satPt = polarToCanvas(state.satAz, state.satEl, cx, cy, R);
             if (state.satEl >= 0) {
                 ctx.beginPath();
@@ -1239,7 +1293,6 @@
                 ctx.fillStyle = '#00f0ff';
                 ctx.fill();
             } else {
-                // 地平线下：在雷达边缘画出虚线三角形/圆点，辅助预瞄方向
                 const edgePt = polarToCanvas(state.satAz, 0, cx, cy, R);
                 ctx.save();
                 ctx.beginPath();
@@ -1256,31 +1309,26 @@
                 ctx.restore();
             }
 
-            // 计算当前天线指向与目标卫星的角误差与向量
             const dAz = azDiff(state.satAz, state.antAz);
             const dEl = state.satEl - state.antEl;
             const angularErr = Math.sqrt(dAz * dAz + dEl * dEl);
             const guideColor = angularErr <= 5 ? '#00e676' : (angularErr < 20 ? '#ffb300' : '#ff3d00');
 
-            // 屏幕中心准星环
             ctx.beginPath();
             ctx.arc(cx, cy, angularErr <= 5 ? 24 : 18, 0, Math.PI * 2);
             ctx.strokeStyle = angularErr <= 5 ? '#00e676' : 'rgba(255, 255, 255, 0.35)';
             ctx.lineWidth = angularErr <= 5 ? 3 : 1.5;
             ctx.stroke();
 
-            // 传感器指向箭头：方向 = 传感器方位角 AZ，长度 = 传感器俯仰角 EL
-            // 与雷达极坐标一致：仰角越高越靠近圆心（箭头越短），仰角越低越靠近地平圈（箭头越长）
             const antPt = polarToCanvas(state.antAz, state.antEl, cx, cy, R);
             let arrowLen = Math.hypot(antPt.x - cx, antPt.y - cy);
             const dirRad = arrowLen > 0.5
                 ? Math.atan2(antPt.y - cy, antPt.x - cx)
-                : (state.antAz - 90) * Math.PI / 180; // 接近天顶时保留方位朝向
+                : (state.antAz - 90) * Math.PI / 180;
             arrowLen = Math.max(16, Math.min(R, arrowLen));
             const tx = cx + Math.cos(dirRad) * arrowLen;
             const ty = cy + Math.sin(dirRad) * arrowLen;
 
-            // 发光向量线
             ctx.save();
             ctx.strokeStyle = guideColor;
             ctx.lineWidth = 5;
@@ -1292,7 +1340,6 @@
             ctx.lineTo(tx, ty);
             ctx.stroke();
 
-            // 箭头头部
             const headLen = 13;
             ctx.fillStyle = guideColor;
             ctx.beginPath();
@@ -1303,7 +1350,6 @@
             ctx.fill();
             ctx.restore();
 
-            // 箭头末端标注：传感器当前指向点
             ctx.save();
             ctx.beginPath();
             ctx.arc(tx, ty, 3, 0, Math.PI * 2);
@@ -1318,7 +1364,6 @@
             ctx.restore();
 
             if (angularErr <= 5) {
-                // 锁定状态：中心绿色脉冲实心环
                 ctx.save();
                 ctx.fillStyle = 'rgba(0, 230, 118, 0.25)';
                 ctx.beginPath();
@@ -1332,7 +1377,6 @@
                 playLockBeep();
             }
 
-            // 更新文字指引横幅与 HUD 数值
             updateGuideUI(dAz, dEl, angularErr, guideColor);
         }
 
@@ -1385,7 +1429,7 @@
 
         /**
          * =========================================================================
-         * 6. 卫星列表渲染与梅登黑德网格转换
+         * 6. 卫星列表渲染（保留 badge 提示如“必打常青树”）
          * =========================================================================
          */
         function renderSatTabs() {
@@ -1419,9 +1463,9 @@
                 };
                 container.appendChild(btn);
             });
+            updateAllCounts();
         }
 
-        // 模式筛选标签点击事件
         document.querySelectorAll('.cat-btn').forEach(btn => {
             btn.onclick = () => {
                 state.activeCategory = btn.dataset.cat;
@@ -1438,32 +1482,6 @@
             };
         });
 
-        // 梅登黑德网格转经纬度
-        function maidenheadToLatLon(grid) {
-            grid = grid.trim().toUpperCase();
-            if (grid.length < 4) return null;
-            const A = 65;
-            let lon = (grid.charCodeAt(0) - A) * 20 - 180;
-            let lat = (grid.charCodeAt(1) - A) * 10 - 90;
-            lon += parseInt(grid[2], 10) * 2;
-            lat += parseInt(grid[3], 10) * 1;
-            if (grid.length >= 6) {
-                lon += (grid.charCodeAt(4) - A) * (2 / 24) + (1 / 24);
-                lat += (grid.charCodeAt(5) - A) * (1 / 24) + (0.5 / 24);
-            } else {
-                lon += 1;
-                lat += 0.5;
-            }
-            return { lat: parseFloat(lat.toFixed(4)), lon: parseFloat(lon.toFixed(4)) };
-        }
-
-        function updateQthLabel() {
-            const ns = state.qth.lat >= 0 ? 'N' : 'S';
-            const ew = state.qth.lon >= 0 ? 'E' : 'W';
-            document.getElementById('qth-display').textContent =
-                `QTH: ${Math.abs(state.qth.lat).toFixed(2)}°${ns}, ${Math.abs(state.qth.lon).toFixed(2)}°${ew}`;
-        }
-
         /**
          * =========================================================================
          * 7. 事件绑定与传感器 (DeviceOrientation + Geolocation)
@@ -1471,11 +1489,16 @@
          */
         function handleOrientation(e) {
             if (state.simSensor) return;
-            // 优先使用 iOS webkitCompassHeading，其次使用 alpha
-            let heading = e.webkitCompassHeading !== undefined ? e.webkitCompassHeading : (e.alpha !== null ? (360 - e.alpha) : null);
-            let beta = e.beta; // 手机仰角: 平放=0, 竖直=90
+            const heading = e.webkitCompassHeading !== undefined ? e.webkitCompassHeading : (e.alpha !== null ? (360 - e.alpha) : null);
             if (heading !== null) state.antAz = normalizeAz(heading);
-            if (beta !== null) state.antEl = Math.max(0, Math.min(90, beta));
+            if (e.beta !== null) state.antEl = Math.max(0, Math.min(90, Math.abs(e.beta)));
+        }
+
+        function syncSlidersToAnt() {
+            document.getElementById('slider-az').value = state.antAz;
+            document.getElementById('slider-az-val').textContent = `${state.antAz.toFixed(0)}°`;
+            document.getElementById('slider-el').value = state.antEl;
+            document.getElementById('slider-el-val').textContent = `${state.antEl.toFixed(0)}°`;
         }
 
         document.getElementById('btn-sensor-auth').onclick = async () => {
@@ -1484,13 +1507,16 @@
                     const res = await DeviceOrientationEvent.requestPermission();
                     if (res !== 'granted') return;
                 }
-                window.addEventListener('deviceorientation', handleOrientation, true);
+                if (!state.orientationBound) {
+                    window.addEventListener('deviceorientation', handleOrientation, true);
+                    state.orientationBound = true;
+                }
                 state.simSensor = false;
                 document.getElementById('sim-controls').classList.add('opacity-40', 'pointer-events-none');
                 document.getElementById('btn-sim-toggle').textContent = '模拟滑块: 关';
                 document.getElementById('sensor-badge').textContent = '陀螺仪';
                 document.getElementById('sensor-auth-label').textContent = '传感器已连接';
-            } catch (err) {
+            } catch {
                 document.getElementById('sensor-auth-label').textContent = '当前设备无陀螺仪';
             }
         };
@@ -1499,6 +1525,7 @@
             state.simSensor = !state.simSensor;
             const controls = document.getElementById('sim-controls');
             if (state.simSensor) {
+                syncSlidersToAnt();
                 controls.classList.remove('opacity-40', 'pointer-events-none');
                 document.getElementById('btn-sim-toggle').textContent = '模拟滑块: 开';
                 document.getElementById('sensor-badge').textContent = '模拟';
@@ -1534,9 +1561,7 @@
             calculateUpcomingPasses(true);
         };
 
-        document.getElementById('btn-recalc-pass').onclick = () => {
-            calculateUpcomingPasses(true);
-        };
+        document.getElementById('btn-recalc-pass').onclick = () => calculateUpcomingPasses(true);
 
         document.getElementById('btn-live-pass-assist').onclick = () => {
             state.mode = 'real';
@@ -1545,13 +1570,7 @@
             calculateUpcomingPasses(true);
             const now = new Date();
             const activeIdx = cachedPasses.findIndex(p => now >= p.aosTime && now <= p.losTime);
-            if (activeIdx !== -1) {
-                // 正在实际过境：退出预瞄，直接对准实时卫星
-                state.previewPassIndex = null;
-            } else if (cachedPasses.length > 0) {
-                // 尚未进站：自动进入下次过境的 AOS 进站方位预瞄
-                state.previewPassIndex = 0;
-            }
+            state.previewPassIndex = activeIdx !== -1 ? null : (cachedPasses.length > 0 ? 0 : null);
             updateOrbitalState(0);
             renderUpcomingPasses();
         };
@@ -1561,12 +1580,12 @@
             document.getElementById('sound-icon').className = state.soundEnabled ? 'fa-solid fa-volume-high text-tac-green' : 'fa-solid fa-volume-xmark';
         };
 
-        // 设置弹窗开关
         const modal = document.getElementById('modal-settings');
         function openSettings() {
             const sat = getActiveSat();
             document.getElementById('input-lat').value = state.qth.lat;
             document.getElementById('input-lon').value = state.qth.lon;
+            document.getElementById('input-grid').value = state.qth.grid || latLonToMaidenhead(state.qth.lat, state.qth.lon);
             document.getElementById('tle-sat-name').textContent = sat.name;
             document.getElementById('input-tle').value = `${sat.tle1}\n${sat.tle2}`;
             document.getElementById('modal-toast').classList.add('hidden');
@@ -1586,67 +1605,66 @@
         document.getElementById('btn-get-gps').onclick = () => {
             if (!navigator.geolocation) return showToast('浏览器不支持 GPS 定位');
             navigator.geolocation.getCurrentPosition(pos => {
-                state.qth.lat = parseFloat(pos.coords.latitude.toFixed(4));
-                state.qth.lon = parseFloat(pos.coords.longitude.toFixed(4));
-                document.getElementById('input-lat').value = state.qth.lat;
-                document.getElementById('input-lon').value = state.qth.lon;
-                saveDB();
-                updateQthLabel();
-                calculateUpcomingPasses(true);
-                showToast('GPS 定位成功！');
+                applyQthAndRecalculate(pos.coords.latitude, pos.coords.longitude, null, 'GPS 定位成功，已同步网格并重算！');
             }, () => showToast('无法获取定位，请手动输入'));
         };
 
         document.getElementById('btn-apply-grid').onclick = () => {
             const res = maidenheadToLatLon(document.getElementById('input-grid').value);
-            if (!res) return showToast('网格格式无效 (示例: DM03gx)');
-            state.qth.lat = res.lat;
-            state.qth.lon = res.lon;
-            document.getElementById('input-lat').value = res.lat;
-            document.getElementById('input-lon').value = res.lon;
-            saveDB();
-            updateQthLabel();
-            calculateUpcomingPasses(true);
-            showToast('已转换为经纬度并保存');
+            if (!res) return showToast('网格格式无效 (示例: OM92KB)');
+            applyQthAndRecalculate(res.lat, res.lon, res.grid, `已转换为经纬度 (${res.grid}) 并重算`);
+        };
+
+        document.getElementById('btn-apply-gps').onclick = () => {
+            const lat = parseFloat(document.getElementById('input-lat').value);
+            const lon = parseFloat(document.getElementById('input-lon').value);
+            const grid = latLonToMaidenhead(lat, lon);
+            applyQthAndRecalculate(lat, lon, grid, `已更新网格 (${grid}) 并重算`);
         };
 
         document.getElementById('btn-save-tle').onclick = () => {
             const lines = document.getElementById('input-tle').value.trim().split('\n').map(l => l.trim()).filter(Boolean);
-            if (lines.length < 2) return showToast('请粘贴完整的两行 TLE 根数');
+            if (lines.length < 2 || !isValidTlePair(lines[0], lines[1])) return showToast('TLE 格式无效，请检查第1/2行');
             const sat = getActiveSat();
             sat.tle1 = lines[0];
             sat.tle2 = lines[1];
             saveDB();
             calculateUpcomingPasses(true);
-            showToast(`${sat.name} TLE 已更新！`);
+            showToast(`${sat.name} TLE 已更新并重算！`);
         };
 
         document.getElementById('btn-add-sat').onclick = () => {
             const name = document.getElementById('add-name').value.trim();
+            const category = document.getElementById('add-category').value || 'fm';
             const tx = parseFloat(document.getElementById('add-tx').value);
             const rx = parseFloat(document.getElementById('add-rx').value);
             const ctcss = document.getElementById('add-ctcss').value.trim() || '无亚音';
-            if (!name || isNaN(tx) || isNaN(rx)) return showToast('请填写卫星名称和上/下行频率');
+            if (!name || Number.isNaN(tx) || Number.isNaN(rx)) return showToast('请填写卫星名称和上/下行频率');
             const newSat = {
                 id: 'custom-' + Date.now(),
-                name, fullName: name, tx, rx, ctcss, mode: 'FM 自定义',
+                category,
+                name,
+                fullName: name,
+                tx,
+                rx,
+                ctcss,
+                mode: 'FM 自定义',
+                badge: '自定义',
                 note: '用户自定义卫星',
                 tle1: DEFAULT_SATELLITES[0].tle1,
                 tle2: DEFAULT_SATELLITES[0].tle2,
                 demoArc: { aosAz: 200, maxAz: 285, maxEl: 58, losAz: 15, durationMin: 10 }
             };
             state.satellites.push(newSat);
+            state.activeCategory = 'all';
             state.selectedId = newSat.id;
             saveDB();
             renderSatTabs();
+            updateDopplerDisplay();
+            calculateUpcomingPasses(true);
             showToast(`已添加 ${name}`);
         };
 
-        /**
-         * =========================================================================
-         * 8. 主循环初始化
-         * =========================================================================
-         */
         let lastFrameTime = performance.now();
         let lastCountdownTick = 0;
         function loop(now) {
@@ -1671,13 +1689,13 @@
             requestAnimationFrame(loop);
         };
     </script>
-       <!-- 跨站通用访客统计脚本 -->
-  <script>
-    fetch('https://100.njuer.org/api/visit', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ page: window.location.href })
-    }).catch(() => {});
-  </script>
+    <!-- 跨站通用访客统计脚本 -->
+    <script>
+      fetch('https://100.njuer.org/api/visit', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ page: window.location.href })
+      }).catch(() => {});
+    </script>
 </body>
 </html>
