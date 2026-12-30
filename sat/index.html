@@ -307,9 +307,14 @@
             </div>
             <!-- 未来24小时过境简表 -->
             <div class="mt-2">
-                <div class="flex items-center justify-between text-[10px] font-mono text-tac-muted mb-1">
+                <div class="flex items-center justify-between text-[10px] font-mono text-tac-muted mb-1 gap-2">
                     <span>未来24小时过境窗口 (<b class="text-white">本地时间</b> · 仰角 ≥10°)</span>
-                    <button id="btn-recalc-pass" class="text-tac-cyan hover:text-white underline">重新计算</button>
+                    <div class="flex items-center gap-2 shrink-0">
+                        <button id="btn-fetch-all-tle" class="px-1.5 py-0.5 rounded bg-tac-cyan/15 border border-tac-cyan/60 text-tac-cyan hover:bg-tac-cyan/25 active:scale-95">
+                            <i class="fa-solid fa-cloud-arrow-down mr-1"></i>拉取最新TLE
+                        </button>
+                        <button id="btn-recalc-pass" class="text-tac-cyan hover:text-white underline">重新计算</button>
+                    </div>
                 </div>
                 <div id="upcoming-passes-list" class="space-y-1 max-h-32 overflow-y-auto no-scrollbar text-[10px] font-mono">
                     <!-- 由 JS 动态渲染 -->
@@ -368,13 +373,19 @@
                 </div>
             </div>
 
-            <!-- 2. 更新当前卫星 TLE -->
+            <!-- 2. 更新卫星 TLE -->
             <div class="mb-4 pt-3 border-t border-tac-border">
-                <label class="text-xs font-bold text-tac-amber block mb-1">2. 更新当前卫星 TLE (<span id="tle-sat-name">SO-50</span>)</label>
-                <p class="text-[10px] text-tac-muted mb-1.5">粘贴两行根数（第1行以 1 开头，第2行以 2 开头）：</p>
+                <div class="flex items-center justify-between mb-1">
+                    <label class="text-xs font-bold text-tac-amber">2. 卫星两行根数 (TLE)</label>
+                    <button id="btn-modal-fetch-tle" class="px-2 py-0.5 rounded bg-tac-cyan/15 border border-tac-cyan text-tac-cyan text-[10px] active:scale-95">
+                        <i class="fa-solid fa-cloud-arrow-down mr-1"></i>在线拉取全部TLE
+                    </button>
+                </div>
+                <p id="tle-sync-status" class="text-[10px] text-tac-muted mb-1.5">源: CelesTrak Amateur / AMSAT (打开页面时自动尝试同步)</p>
+                <label class="text-[10px] text-tac-muted block mb-1">当前卫星手动编辑 (<span id="tle-sat-name">SO-50</span>)：</label>
                 <textarea id="input-tle" rows="3" class="w-full bg-tac-bg border border-tac-border rounded p-2 text-[10px] text-tac-green focus:border-tac-amber outline-none font-mono"></textarea>
                 <button id="btn-save-tle" class="mt-1.5 w-full py-1.5 rounded bg-tac-amber/20 border border-tac-amber text-tac-amber text-xs font-bold active:scale-95">
-                    保存 TLE 并重新计算
+                    保存当前卫星 TLE 并重新计算
                 </button>
             </div>
 
@@ -412,6 +423,7 @@
             // --- FM 语音中继卫星 (9颗) ---
             {
                 id: 'so-50',
+                noradId: 27607,
                 category: 'fm',
                 name: 'SO-50',
                 fullName: 'SaudiSat-1C',
@@ -429,6 +441,7 @@
             },
             {
                 id: 'ao-91',
+                noradId: 43017,
                 category: 'fm',
                 name: 'AO-91',
                 fullName: 'Fox-1B',
@@ -446,6 +459,7 @@
             },
             {
                 id: 'iss-fm',
+                noradId: 25544,
                 category: 'fm',
                 name: 'ISS (FM)',
                 fullName: '国际空间站',
@@ -463,6 +477,7 @@
             },
             {
                 id: 'ao-123',
+                noradId: 61781,
                 category: 'fm',
                 name: 'AO-123',
                 fullName: 'ASRTU-1',
@@ -480,6 +495,7 @@
             },
             {
                 id: 'tevel',
+                noradId: 51069,
                 category: 'fm',
                 name: 'TEVEL2-1~9',
                 fullName: 'TEVEL 卫星星座',
@@ -497,6 +513,7 @@
             },
             {
                 id: 'po-101',
+                noradId: 43678,
                 category: 'fm',
                 name: 'PO-101',
                 fullName: 'Diwata-2',
@@ -514,6 +531,7 @@
             },
             {
                 id: 'cas-3h',
+                noradId: 40908,
                 category: 'fm',
                 name: 'CAS-3H',
                 fullName: 'LilacSat-2 紫丁香二号',
@@ -531,6 +549,7 @@
             },
             {
                 id: 'io-86',
+                noradId: 40931,
                 category: 'fm',
                 name: 'IO-86',
                 fullName: 'LAPAN-A2',
@@ -548,6 +567,7 @@
             },
             {
                 id: 'so-131',
+                noradId: 62001,
                 category: 'fm',
                 name: 'SO-131',
                 fullName: 'UNNE-1B',
@@ -567,6 +587,7 @@
             // --- 线性转发器卫星 SSB/CW (6颗) ---
             {
                 id: 'rs-44',
+                noradId: 44909,
                 category: 'linear',
                 name: 'RS-44',
                 fullName: 'DOSAAF-85',
@@ -584,6 +605,7 @@
             },
             {
                 id: 'fo-29',
+                noradId: 24278,
                 category: 'linear',
                 name: 'FO-29',
                 fullName: 'JAS-2',
@@ -601,6 +623,7 @@
             },
             {
                 id: 'jo-97',
+                noradId: 43803,
                 category: 'linear',
                 name: 'JO-97',
                 fullName: 'JY1Sat',
@@ -618,6 +641,7 @@
             },
             {
                 id: 'ao-73',
+                noradId: 39444,
                 category: 'linear',
                 name: 'AO-73',
                 fullName: 'FUNcube-1',
@@ -635,6 +659,7 @@
             },
             {
                 id: 'cas-4a',
+                noradId: 42761,
                 category: 'linear',
                 name: 'CAS-4A',
                 fullName: '中国希望系列 4A',
@@ -652,6 +677,7 @@
             },
             {
                 id: 'cas-4b',
+                noradId: 42759,
                 category: 'linear',
                 name: 'CAS-4B',
                 fullName: '中国希望系列 4B',
@@ -671,6 +697,7 @@
             // --- 数字 / APRS / SSTV 图像卫星 (3颗) ---
             {
                 id: 'iss-aprs',
+                noradId: 25544,
                 category: 'digital',
                 name: 'ISS/NO-44 APRS',
                 fullName: 'ARISS 1200bps APRS',
@@ -688,6 +715,7 @@
             },
             {
                 id: 'iss-sstv',
+                noradId: 25544,
                 category: 'digital',
                 name: 'ISS (SSTV)',
                 fullName: '国际空间站慢扫描图像',
@@ -705,6 +733,7 @@
             },
             {
                 id: 'rs95s-sstv',
+                noradId: 57172,
                 category: 'digital',
                 name: 'RS95S (SSTV)',
                 fullName: 'RS95S 慢扫描图像',
@@ -1151,6 +1180,119 @@
             document.getElementById('sat-note').innerHTML = `<i class="fa-solid fa-circle-info mr-1 text-tac-cyan"></i>${sat.note}`;
         }
 
+
+        /**
+         * =========================================================================
+         * 4.5 在线批量拉取最新两行根数 (CelesTrak Amateur / AMSAT) 并重算
+         * =========================================================================
+         */
+        function parseTleFeed(rawText) {
+            const lines = rawText.split(/\r?\n/).map(l => l.trim()).filter(Boolean);
+            const byNorad = new Map();
+            const byName = new Map();
+            for (let i = 0; i < lines.length - 1; i++) {
+                const l1 = lines[i];
+                const l2 = lines[i + 1];
+                if (l1.startsWith('1 ') && l2.startsWith('2 ') && l1.length >= 60 && l2.length >= 60) {
+                    const norad = parseInt(l1.slice(2, 7).trim(), 10);
+                    const prev = i > 0 ? lines[i - 1] : '';
+                    const satName = (!prev.startsWith('1 ') && !prev.startsWith('2 ')) ? prev.replace(/^0\s+/, '').trim() : '';
+                    if (Number.isFinite(norad)) byNorad.set(norad, { tle1: l1, tle2: l2, name: satName });
+                    if (satName) byName.set(satName.toUpperCase(), { tle1: l1, tle2: l2, name: satName });
+                    i++;
+                }
+            }
+            return { byNorad, byName };
+        }
+
+        function extractNoradFromTle(tle1) {
+            if (!tle1 || !tle1.startsWith('1 ')) return null;
+            const n = parseInt(tle1.slice(2, 7).trim(), 10);
+            return Number.isFinite(n) ? n : null;
+        }
+
+        async function fetchAllSatellitesTle(silent = false) {
+            const btnMain = document.getElementById('btn-fetch-all-tle');
+            const btnModal = document.getElementById('btn-modal-fetch-tle');
+            const statusEl = document.getElementById('tle-sync-status');
+            const origMainHtml = btnMain ? btnMain.innerHTML : '';
+            if (btnMain) {
+                btnMain.disabled = true;
+                btnMain.innerHTML = '<i class="fa-solid fa-spinner fa-spin mr-1"></i>拉取中...';
+            }
+            if (btnModal) btnModal.disabled = true;
+
+            const sources = [
+                { label: 'CelesTrak', url: 'https://celestrak.org/NORAD/elements/gp.php?GROUP=amateur&FORMAT=tle' },
+                { label: 'AMSAT', url: 'https://www.amsat.org/tle/current/nasabare.txt' },
+                { label: 'CelesTrak(镜像)', url: 'https://api.allorigins.win/raw?url=' + encodeURIComponent('https://celestrak.org/NORAD/elements/gp.php?GROUP=amateur&FORMAT=tle') },
+                { label: 'AMSAT(镜像)', url: 'https://api.allorigins.win/raw?url=' + encodeURIComponent('https://www.amsat.org/tle/current/nasabare.txt') }
+            ];
+
+            let parsed = null;
+            let usedSource = '';
+            for (const src of sources) {
+                try {
+                    const controller = new AbortController();
+                    const timer = setTimeout(() => controller.abort(), 8000);
+                    const resp = await fetch(src.url, { signal: controller.signal, cache: 'no-store' });
+                    clearTimeout(timer);
+                    if (!resp.ok) continue;
+                    const txt = await resp.text();
+                    const res = parseTleFeed(txt);
+                    if (res.byNorad.size >= 10) {
+                        parsed = res;
+                        usedSource = src.label;
+                        break;
+                    }
+                } catch {}
+            }
+
+            if (btnMain) {
+                btnMain.disabled = false;
+                btnMain.innerHTML = origMainHtml;
+            }
+            if (btnModal) btnModal.disabled = false;
+
+            if (!parsed) {
+                const failMsg = '在线拉取失败（网络或跨域受限），当前使用本地缓存 TLE';
+                if (statusEl) statusEl.textContent = failMsg;
+                if (!silent) showToast(failMsg);
+                return false;
+            }
+
+            let updatedCount = 0;
+            state.satellites.forEach(sat => {
+                const norad = sat.noradId || extractNoradFromTle(sat.tle1);
+                let hit = norad ? parsed.byNorad.get(norad) : null;
+                if (!hit && sat.name) {
+                    const cleanKey = sat.name.split('(')[0].trim().toUpperCase();
+                    hit = parsed.byName.get(cleanKey) || parsed.byName.get(sat.name.toUpperCase());
+                }
+                if (hit) {
+                    sat.tle1 = hit.tle1;
+                    sat.tle2 = hit.tle2;
+                    sat.tleUpdatedAt = new Date().toISOString();
+                    updatedCount++;
+                }
+            });
+
+            saveDB();
+            const activeSat = getActiveSat();
+            const tleTextarea = document.getElementById('input-tle');
+            if (tleTextarea && activeSat) tleTextarea.value = `${activeSat.tle1}\n${activeSat.tle2}`;
+
+            state.previewPassIndex = null;
+            updateOrbitalState(0);
+            calculateUpcomingPasses(true);
+
+            const nowStr = new Date().toTimeString().slice(0, 5);
+            const okMsg = `已从 ${usedSource} 更新 ${updatedCount}/${state.satellites.length} 颗卫星 TLE (${nowStr}) 并重算`;
+            if (statusEl) statusEl.textContent = okMsg;
+            if (!silent) showToast(okMsg);
+            return true;
+        }
+
         /**
          * =========================================================================
          * 5. 核心雷达与“方向+长度”动态辅助标记渲染 (Canvas 2D)
@@ -1562,6 +1704,8 @@
         };
 
         document.getElementById('btn-recalc-pass').onclick = () => calculateUpcomingPasses(true);
+        document.getElementById('btn-fetch-all-tle').onclick = () => fetchAllSatellitesTle(false);
+        document.getElementById('btn-modal-fetch-tle').onclick = () => fetchAllSatellitesTle(false);
 
         document.getElementById('btn-live-pass-assist').onclick = () => {
             state.mode = 'real';
@@ -1686,6 +1830,7 @@
             updateQthLabel();
             updateDopplerDisplay();
             calculateUpcomingPasses(true);
+            fetchAllSatellitesTle(true);
             requestAnimationFrame(loop);
         };
     </script>
