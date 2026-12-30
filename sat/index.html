@@ -1143,18 +1143,26 @@
                 if (activePass) {
                     const durMs = Math.max(60000, activePass.losTime - activePass.aosTime);
                     for (let i = 0; i <= 28; i++) {
-                        const p = computeRealPosition(sat, new Date(activePass.aosTime.getTime() + (durMs * i) / 28));
+                        const tPt = new Date(activePass.aosTime.getTime() + (durMs * i) / 28);
+                        const p = computeRealPosition(sat, tPt);
                         if (p && p.el >= 0) state.passTrack.push({ az: p.az, el: p.el });
                     }
                     state.trackStartLabel = fmtTime(activePass.aosTime);
                     state.trackEndLabel = fmtTime(activePass.losTime);
                 } else {
-                    for (let m = -6; m <= 6; m += 0.5) {
-                        const p = computeRealPosition(sat, new Date(now.getTime() + m * 60000));
-                        if (p && p.el >= 0) state.passTrack.push({ az: p.az, el: p.el });
+                    let firstPtTime = null;
+                    let lastPtTime = null;
+                    for (let m = -60; m <= 60; m += 1) {
+                        const tPt = new Date(now.getTime() + m * 60000);
+                        const p = computeRealPosition(sat, tPt);
+                        if (p && p.el >= 0) {
+                            state.passTrack.push({ az: p.az, el: p.el });
+                            if (!firstPtTime) firstPtTime = tPt;
+                            lastPtTime = tPt;
+                        }
                     }
-                    state.trackStartLabel = '';
-                    state.trackEndLabel = '';
+                    state.trackStartLabel = firstPtTime ? fmtTime(firstPtTime) : fmtTime(new Date(now.getTime() - 60 * 60000));
+                    state.trackEndLabel = lastPtTime ? fmtTime(lastPtTime) : '';
                 }
                 if (state.satEl >= 0) {
                     const trend = state.rangeRateKms < -0.3 ? '靠近·频偏↑' : (state.rangeRateKms > 0.3 ? '远离·频偏↓' : '过顶·频偏≈0');
