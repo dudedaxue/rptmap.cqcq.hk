@@ -165,6 +165,9 @@
 
     <!-- ==================== 主视觉：核心“方向+长度”雷达与指引 ==================== -->
     <main class="flex-1 w-full max-w-lg mx-auto px-3 pt-2 flex flex-col gap-2.5">
+        <div id="sgp4-warn-banner" class="hidden px-3 py-1.5 rounded-lg border border-tac-red/70 bg-tac-red/15 text-[11px] font-mono text-tac-red">
+            <i class="fa-solid fa-triangle-exclamation mr-1"></i>satellite.js 未加载，实时 SGP4 轨道与过境预测不可用（可检查网络后刷新）
+        </div>
 
         <!-- 极坐标雷达 + 动态“方向+长度”辅助标记画布（置顶主视觉） -->
         <div id="radar-container" class="rounded-full bg-[#070a0f] border border-tac-border shadow-2xl overflow-hidden">
@@ -401,7 +404,8 @@
                     </select>
                     <input id="add-ctcss" type="text" placeholder="亚音 (如 67.0 Hz)" class="bg-tac-bg border border-tac-border rounded px-2 py-1 text-white">
                     <input id="add-tx" type="number" step="0.001" placeholder="上行 MHz (TX)" class="bg-tac-bg border border-tac-border rounded px-2 py-1 text-white">
-                    <input id="add-rx" type="number" step="0.001" placeholder="下行 MHz (RX)" class="col-span-2 bg-tac-bg border border-tac-border rounded px-2 py-1 text-white">
+                    <input id="add-rx" type="number" step="0.001" placeholder="下行 MHz (RX)" class="bg-tac-bg border border-tac-border rounded px-2 py-1 text-white">
+                    <input id="add-norad" type="number" min="1" max="999999" placeholder="NORAD ID (可选)" class="bg-tac-bg border border-tac-border rounded px-2 py-1 text-white">
                 </div>
                 <button id="btn-add-sat" class="mt-2 w-full py-1.5 rounded bg-tac-green/20 border border-tac-green text-tac-green text-xs font-bold active:scale-95">
                     + 添加至卫星列表
@@ -803,22 +807,74 @@
             }
         }
 
-        const savedQth = safeJsonParse('sat_uv_qth', DEFAULT_QTH);
-        if (!savedQth.grid) savedQth.grid = latLonToMaidenhead(savedQth.lat, savedQth.lon);
+        function sanitizeSatellites(rawList) {
+            if (!Array.isArray(rawList) || rawList.length === 0) {
+                return DEFAULT_SATELLITES.map(s => ({ ...s, demoArc: { ...s.demoArc } }));
+            }
+            const fallbackArc = DEFAULT_SATELLITES[0].demoArc;
+            const cleaned = rawList
+                .filter(s => s && typeof s === 'object' && typeof s.name === 'string' && s.name.trim())
+                .map((s, idx) => ({
+                    id: s.id || `sat-${idx}-${Date.now()}`,
+                    noradId: Number.isFinite(Number(s.noradId)) ? Number(s.noradId) : extractNoradFromTle(s.tle1),
+                    category: ['fm', 'linear', 'digital'].includes(s.category) ? s.category : 'fm',
+                    name: s.name.trim(),
+                    fullName: s.fullName || s.name.trim(),
+                    tx: Number.isFinite(Number(s.tx)) ? Number(s.tx) : 0,
+                    rx: Number.isFinite(Number(s.rx)) ? Number(s.rx) : 0,
+                    txLabel: s.txLabel || (Number(s.tx) > 0 ? Number(s.tx).toFixed(3) : '—'),
+                    rxLabel: s.rxLabel || (Number(s.rx) > 0 ? Number(s.rx).toFixed(3) : '—'),
+                    ctcss: s.ctcss || '无亚音',
+                    mode: s.mode || 'FM UV',
+                    badge: s.badge || '',
+                    note: s.note || '',
+                    tle1: typeof s.tle1 === 'string' && s.tle1.trim() ? s.tle1.trim() : DEFAULT_SATELLITES[0].tle1,
+                    tle2: typeof s.tle2 === 'string' && s.tle2.trim() ? s.tle2.trim() : DEFAULT_SATELLITES[0].tle2,
+                    tleUpdatedAt: s.tleUpdatedAt,
+                    demoArc: (s.demoArc && typeof s.demoArc === 'object')
+                        ? {
+                            aosAz: Number.isFinite(Number(s.demoArc.aosAz)) ? Number(s.demoArc.aosAz) : fallbackArc.aosAz,
+                            maxAz: Number.isFinite(Number(s.demoArc.maxAz)) ? Number(s.demoArc.maxAz) : fallbackArc.maxAz,
+                            maxEl: Number.isFinite(Number(s.demoArc.maxEl)) ? Number(s.demoArc.maxEl) : fallbackArc.maxEl,
+                            losAz: Number.isFinite(Number(s.demoArc.losAz)) ? Number(s.demoArc.losAz) : fallbackArc.losAz,
+                            durationMin: Number.isFinite(Number(s.demoArc.durationMin)) ? Number(s.demoArc.durationMin) : fallbackArc.durationMin
+                        }
+                        : { ...fallbackArc }
+                }));
+            return cleaned.length > 0 ? cleaned : DEFAULT_SATELLITES.map(s => ({ ...s, demoArc: { ...s.demoArc } }));
+        }
+
+        function sanitizeQth(rawQth) {
+            if (!rawQth || typeof rawQth !== 'object') return { ...DEFAULT_QTH };
+            const lat = Number(rawQth.lat);
+            const lon = Number(rawQth.lon);
+            if (!Number.isFinite(lat) || !Number.isFinite(lon) || lat < -90 || lat > 90 || lon < -180 || lon > 180) {
+                return { ...DEFAULT_QTH };
+            }
+            const alt = Number.isFinite(Number(rawQth.alt)) ? Number(rawQth.alt) : 0.05;
+            const grid = (typeof rawQth.grid === 'string' && maidenheadToLatLon(rawQth.grid))
+                ? rawQth.grid.trim().toUpperCase()
+                : latLonToMaidenhead(lat, lon);
+            return { lat: parseFloat(lat.toFixed(4)), lon: parseFloat(lon.toFixed(4)), grid, alt };
+        }
+
+        const savedQth = sanitizeQth(safeJsonParse('sat_uv_qth', DEFAULT_QTH));
 
         /**
          * =========================================================================
          * 3. 全局状态管理
          * =========================================================================
          */
+        const initialSats = sanitizeSatellites(safeJsonParse('sat_uv_db_v2', DEFAULT_SATELLITES));
         const state = {
-            satellites: safeJsonParse('sat_uv_db_v2', DEFAULT_SATELLITES),
+            satellites: initialSats,
             activeCategory: 'all',
-            selectedId: 'so-50',
+            selectedId: initialSats.some(s => s.id === 'so-50') ? 'so-50' : initialSats[0].id,
             mode: 'demo',
             simSensor: true,
             soundEnabled: false,
             isPlayingDemo: true,
+            isDraggingPassSlider: false,
             demoProgress: 30,
             qth: savedQth,
             antAz: 245,
@@ -837,6 +893,9 @@
         };
 
         function getActiveSat() {
+            if (!Array.isArray(state.satellites) || state.satellites.length === 0) {
+                state.satellites = DEFAULT_SATELLITES.map(s => ({ ...s, demoArc: { ...s.demoArc } }));
+            }
             return state.satellites.find(s => s.id === state.selectedId) || state.satellites[0];
         }
 
@@ -875,15 +934,16 @@
             saveDB();
             updateQthLabel();
             state.previewPassIndex = null;
-            updateOrbitalState(0);
+            trackCacheKey = '';
             calculateUpcomingPasses(true);
+            updateOrbitalState(0);
             if (toastMsg) showToast(toastMsg);
             return true;
         }
 
         /**
          * =========================================================================
-         * 4. 轨道计算与演示过境轨迹引擎
+         * 4. 轨道计算、SGP4 缓存与完整过境轨迹引擎
          * =========================================================================
          */
         function normalizeAz(az) { return ((az % 360) + 360) % 360; }
@@ -893,25 +953,67 @@
         }
 
         function computeDemoPoint(arc, t) {
-            const el = Math.sin(t * Math.PI) * arc.maxEl;
-            const az = t <= 0.5
-                ? normalizeAz(arc.aosAz + azDiff(arc.maxAz, arc.aosAz) * (t * 2))
-                : normalizeAz(arc.maxAz + azDiff(arc.losAz, arc.maxAz) * ((t - 0.5) * 2));
-            const rangeKm = Math.round(2200 - Math.sin(t * Math.PI) * (1550 - (90 - arc.maxEl) * 5));
-            const rangeRateKms = -Math.cos(t * Math.PI) * 6.8;
+            const clampedT = Math.max(0, Math.min(1, t));
+            const el = Math.sin(clampedT * Math.PI) * arc.maxEl;
+            const az = clampedT <= 0.5
+                ? normalizeAz(arc.aosAz + azDiff(arc.maxAz, arc.aosAz) * (clampedT * 2))
+                : normalizeAz(arc.maxAz + azDiff(arc.losAz, arc.maxAz) * ((clampedT - 0.5) * 2));
+            const rangeKm = Math.round(2200 - Math.sin(clampedT * Math.PI) * (1550 - (90 - arc.maxEl) * 5));
+            const rangeRateKms = -Math.cos(clampedT * Math.PI) * 6.8;
             return { az, el, rangeKm, rangeRateKms };
         }
 
-        function isValidTlePair(tle1, tle2) {
-            return typeof tle1 === 'string' && typeof tle2 === 'string'
-                && tle1.trim().startsWith('1 ') && tle2.trim().startsWith('2 ')
-                && tle1.trim().length >= 60 && tle2.trim().length >= 60;
+        function verifyTleChecksum(line) {
+            if (typeof line !== 'string') return false;
+            const s = line.trim();
+            if (s.length < 69) return false;
+            const expected = parseInt(s[68], 10);
+            if (!Number.isFinite(expected)) return false;
+            let sum = 0;
+            for (let i = 0; i < 68; i++) {
+                const ch = s[i];
+                if (ch >= '0' && ch <= '9') sum += ch.charCodeAt(0) - 48;
+                else if (ch === '-') sum += 1;
+            }
+            return (sum % 10) === expected;
+        }
+
+        function isValidTlePair(tle1, tle2, strictChecksum = false) {
+            if (typeof tle1 !== 'string' || typeof tle2 !== 'string') return false;
+            const l1 = tle1.trim();
+            const l2 = tle2.trim();
+            if (!l1.startsWith('1 ') || !l2.startsWith('2 ') || l1.length < 60 || l2.length < 60) return false;
+            if (strictChecksum) {
+                return verifyTleChecksum(l1) && verifyTleChecksum(l2);
+            }
+            return true;
+        }
+
+        const satrecCache = new Map();
+        function getCachedSatrec(sat) {
+            if (typeof satellite === 'undefined' || !isValidTlePair(sat.tle1, sat.tle2, false)) return null;
+            const l1 = sat.tle1.trim();
+            const l2 = sat.tle2.trim();
+            const cacheKey = `${sat.id}|${l1}|${l2}`;
+            if (satrecCache.has(cacheKey)) return satrecCache.get(cacheKey);
+            try {
+                const satrec = satellite.twoline2satrec(l1, l2);
+                if (!satrec || satrec.error) return null;
+                satrecCache.set(cacheKey, satrec);
+                if (satrecCache.size > 128) {
+                    const firstKey = satrecCache.keys().next().value;
+                    satrecCache.delete(firstKey);
+                }
+                return satrec;
+            } catch {
+                return null;
+            }
         }
 
         function computeRealPosition(sat, dateObj) {
-            if (typeof satellite === 'undefined' || !isValidTlePair(sat.tle1, sat.tle2)) return null;
+            const satrec = getCachedSatrec(sat);
+            if (!satrec) return null;
             try {
-                const satrec = satellite.twoline2satrec(sat.tle1.trim(), sat.tle2.trim());
                 const posVel = satellite.propagate(satrec, dateObj);
                 if (!posVel.position || !posVel.velocity) return null;
 
@@ -924,21 +1026,22 @@
                 const positionEcf = satellite.eciToEcf(posVel.position, gmst);
                 const lookAngles = satellite.ecfToLookAngles(observerGd, positionEcf);
 
-                const nextDate = new Date(dateObj.getTime() + 1000);
+                const dtSec = 1;
+                const nextDate = new Date(dateObj.getTime() + dtSec * 1000);
                 const nextPosVel = satellite.propagate(satrec, nextDate);
-                let rangeRate = 0;
+                let rangeRateKms = 0;
                 if (nextPosVel.position) {
                     const nextGmst = satellite.gstime(nextDate);
                     const nextEcf = satellite.eciToEcf(nextPosVel.position, nextGmst);
                     const nextLook = satellite.ecfToLookAngles(observerGd, nextEcf);
-                    rangeRate = nextLook.rangeSat - lookAngles.rangeSat;
+                    rangeRateKms = (nextLook.rangeSat - lookAngles.rangeSat) / dtSec;
                 }
 
                 return {
                     az: normalizeAz(satellite.radiansToDegrees(lookAngles.azimuth)),
                     el: satellite.radiansToDegrees(lookAngles.elevation),
                     rangeKm: Math.round(lookAngles.rangeSat),
-                    rangeRateKms: rangeRate
+                    rangeRateKms
                 };
             } catch {
                 return null;
@@ -947,6 +1050,7 @@
 
         let cachedPasses = [];
         let lastPassCalcKey = '';
+        let trackCacheKey = '';
 
         function fmtTime(d) { return d.toTimeString().slice(0, 5); }
         function fmtDuration(ms) {
@@ -961,6 +1065,17 @@
             const offsetMin = -new Date().getTimezoneOffset();
             const sign = offsetMin >= 0 ? '+' : '-';
             return `UTC${sign}${Math.floor(Math.abs(offsetMin) / 60)}`;
+        }
+
+        function buildPassTrack(sat, pass, samples = 40) {
+            const points = [];
+            const durMs = Math.max(60000, pass.losTime - pass.aosTime);
+            for (let i = 0; i <= samples; i++) {
+                const t = new Date(pass.aosTime.getTime() + (durMs * i) / samples);
+                const pt = computeRealPosition(sat, t);
+                if (pt && pt.el >= 0) points.push({ az: pt.az, el: pt.el });
+            }
+            return points;
         }
 
         function calculateUpcomingPasses(force = false) {
@@ -1007,11 +1122,13 @@
             if (state.previewPassIndex !== null && state.previewPassIndex >= cachedPasses.length) {
                 state.previewPassIndex = null;
             }
+            trackCacheKey = '';
             renderUpcomingPasses();
         }
 
         function selectPreviewPass(idx) {
             state.previewPassIndex = state.previewPassIndex === idx ? null : idx;
+            trackCacheKey = '';
             updateOrbitalState(0);
             renderUpcomingPasses();
         }
@@ -1078,28 +1195,33 @@
 
         function updateOrbitalState(dtSeconds) {
             const sat = getActiveSat();
+
+            // 预瞄指定过境窗口：仅显示该次完整过境轨迹
             if (state.previewPassIndex !== null && cachedPasses[state.previewPassIndex]) {
                 const p = cachedPasses[state.previewPassIndex];
                 state.satAz = p.aosAz;
                 state.satEl = 0;
                 state.rangeKm = 2200;
                 state.rangeRateKms = -6.0;
-                state.passTrack = [];
-                const durMs = Math.max(60000, p.losTime - p.aosTime);
-                for (let i = 0; i <= 28; i++) {
-                    const pt = computeRealPosition(sat, new Date(p.aosTime.getTime() + (durMs * i) / 28));
-                    if (pt && pt.el >= 0) state.passTrack.push({ az: pt.az, el: pt.el });
+                const key = `preview|${sat.id}|${p.aosTime.getTime()}|${p.losTime.getTime()}`;
+                if (trackCacheKey !== key) {
+                    state.passTrack = buildPassTrack(sat, p, 36);
+                    state.trackStartLabel = fmtTime(p.aosTime);
+                    state.trackEndLabel = fmtTime(p.losTime);
+                    trackCacheKey = key;
                 }
-                state.trackStartLabel = fmtTime(p.aosTime);
-                state.trackEndLabel = fmtTime(p.losTime);
                 document.getElementById('hud-pass-state').textContent = `预瞄 ${fmtTime(p.aosTime)}`;
                 return;
             }
+
             if (state.mode === 'demo') {
-                if (state.isPlayingDemo) {
+                if (state.isPlayingDemo && !state.isDraggingPassSlider) {
                     state.demoProgress += dtSeconds * 1.4;
                     if (state.demoProgress > 100) state.demoProgress = 0;
-                    document.getElementById('slider-pass').value = state.demoProgress;
+                    const slider = document.getElementById('slider-pass');
+                    if (slider && Math.abs(parseFloat(slider.value) - state.demoProgress) > 0.2) {
+                        slider.value = state.demoProgress;
+                    }
                 }
                 const nextPass = cachedPasses.length > 0 ? cachedPasses[0] : null;
                 if (nextPass) {
@@ -1112,63 +1234,64 @@
                         state.rangeKm = pt.rangeKm;
                         state.rangeRateKms = pt.rangeRateKms;
                     }
-                    state.passTrack = [];
-                    for (let i = 0; i <= 40; i++) {
-                        const p = computeRealPosition(sat, new Date(nextPass.aosTime.getTime() + (durMs * i) / 40));
-                        if (p && p.el >= 0) state.passTrack.push({ az: p.az, el: p.el });
+                    const key = `demo|${sat.id}|${nextPass.aosTime.getTime()}|${nextPass.losTime.getTime()}`;
+                    if (trackCacheKey !== key) {
+                        state.passTrack = buildPassTrack(sat, nextPass, 40);
+                        state.trackStartLabel = fmtTime(nextPass.aosTime);
+                        state.trackEndLabel = fmtTime(nextPass.losTime);
+                        trackCacheKey = key;
                     }
-                    state.trackStartLabel = fmtTime(nextPass.aosTime);
-                    state.trackEndLabel = fmtTime(nextPass.losTime);
                     document.getElementById('hud-pass-state').textContent = `演示 ${fmtTime(simTime)}`;
                 } else {
                     const pt = computeDemoPoint(sat.demoArc, state.demoProgress / 100);
                     state.satAz = pt.az; state.satEl = pt.el; state.rangeKm = pt.rangeKm; state.rangeRateKms = pt.rangeRateKms;
-                    state.passTrack = [];
-                    for (let i = 0; i <= 40; i++) {
-                        const p = computeDemoPoint(sat.demoArc, i / 40);
-                        state.passTrack.push({ az: p.az, el: p.el });
+                    const key = `demoArc|${sat.id}|${JSON.stringify(sat.demoArc)}`;
+                    if (trackCacheKey !== key) {
+                        state.passTrack = [];
+                        for (let i = 0; i <= 40; i++) {
+                            const p = computeDemoPoint(sat.demoArc, i / 40);
+                            state.passTrack.push({ az: p.az, el: p.el });
+                        }
+                        state.trackStartLabel = '';
+                        state.trackEndLabel = '';
+                        trackCacheKey = key;
                     }
-                    state.trackStartLabel = '';
-                    state.trackEndLabel = '';
                     document.getElementById('hud-pass-state').textContent = '演示过境(无真实窗口)';
                 }
             } else {
+                // 实时 SGP4 模式：只显示“当前正在进行的完整轨迹”或“下一次完整轨迹”
                 const now = new Date();
                 const pt = computeRealPosition(sat, now);
                 if (pt) {
-                    state.satAz = pt.az; state.satEl = pt.el; state.rangeKm = pt.rangeKm; state.rangeRateKms = pt.rangeRateKms;
+                    state.satAz = pt.az;
+                    state.satEl = pt.el;
+                    state.rangeKm = pt.rangeKm;
+                    state.rangeRateKms = pt.rangeRateKms;
                 }
-                state.passTrack = [];
+
                 const activePass = cachedPasses.find(p => now >= p.aosTime && now <= p.losTime);
-                if (activePass) {
-                    const durMs = Math.max(60000, activePass.losTime - activePass.aosTime);
-                    for (let i = 0; i <= 28; i++) {
-                        const tPt = new Date(activePass.aosTime.getTime() + (durMs * i) / 28);
-                        const p = computeRealPosition(sat, tPt);
-                        if (p && p.el >= 0) state.passTrack.push({ az: p.az, el: p.el });
+                const targetPass = activePass || (cachedPasses.length > 0 ? cachedPasses[0] : null);
+
+                if (targetPass) {
+                    const key = `real|${sat.id}|${targetPass.aosTime.getTime()}|${targetPass.losTime.getTime()}`;
+                    if (trackCacheKey !== key) {
+                        state.passTrack = buildPassTrack(sat, targetPass, 44);
+                        state.trackStartLabel = fmtTime(targetPass.aosTime);
+                        state.trackEndLabel = fmtTime(targetPass.losTime);
+                        trackCacheKey = key;
                     }
-                    state.trackStartLabel = fmtTime(activePass.aosTime);
-                    state.trackEndLabel = fmtTime(activePass.losTime);
-                } else {
-                    let firstPtTime = null;
-                    let lastPtTime = null;
-                    for (let m = -60; m <= 60; m += 1) {
-                        const tPt = new Date(now.getTime() + m * 60000);
-                        const p = computeRealPosition(sat, tPt);
-                        if (p && p.el >= 0) {
-                            state.passTrack.push({ az: p.az, el: p.el });
-                            if (!firstPtTime) firstPtTime = tPt;
-                            lastPtTime = tPt;
-                        }
+                    if (activePass) {
+                        const trend = state.rangeRateKms < -0.3 ? '靠近·频偏↑' : (state.rangeRateKms > 0.3 ? '远离·频偏↓' : '过顶·频偏≈0');
+                        document.getElementById('hud-pass-state').textContent = `过境中·${trend}`;
+                    } else {
+                        document.getElementById('hud-pass-state').textContent = `下一次 ${fmtTime(targetPass.aosTime)}起`;
                     }
-                    state.trackStartLabel = firstPtTime ? fmtTime(firstPtTime) : fmtTime(new Date(now.getTime() - 60 * 60000));
-                    state.trackEndLabel = lastPtTime ? fmtTime(lastPtTime) : '';
-                }
-                if (state.satEl >= 0) {
-                    const trend = state.rangeRateKms < -0.3 ? '靠近·频偏↑' : (state.rangeRateKms > 0.3 ? '远离·频偏↓' : '过顶·频偏≈0');
-                    document.getElementById('hud-pass-state').textContent = `过境中·${trend}`;
                 } else {
-                    document.getElementById('hud-pass-state').textContent = '地平线下';
+                    state.passTrack = [];
+                    state.trackStartLabel = '';
+                    state.trackEndLabel = '';
+                    trackCacheKey = `real-empty|${sat.id}`;
+                    document.getElementById('hud-pass-state').textContent = '24h内无过境';
                 }
             }
         }
@@ -1176,6 +1299,7 @@
         function updateDopplerDisplay() {
             const sat = getActiveSat();
             const c = 299792.458;
+            // 物理修正：rangeRateKms < 0 表示卫星靠近，观测者收到的频率上移 (+)，上行需下移 (-) 以补偿
             const dopplerFactor = state.rangeRateKms / c;
             const rxOffsetMHz = sat.rx > 0 ? -sat.rx * dopplerFactor : 0;
             const txOffsetMHz = sat.tx > 0 ? sat.tx * dopplerFactor : 0;
@@ -1187,7 +1311,6 @@
             document.getElementById('sat-mode').textContent = sat.mode;
             document.getElementById('sat-note').innerHTML = `<i class="fa-solid fa-circle-info mr-1 text-tac-cyan"></i>${sat.note}`;
         }
-
 
         /**
          * =========================================================================
@@ -1201,7 +1324,7 @@
             for (let i = 0; i < lines.length - 1; i++) {
                 const l1 = lines[i];
                 const l2 = lines[i + 1];
-                if (l1.startsWith('1 ') && l2.startsWith('2 ') && l1.length >= 60 && l2.length >= 60) {
+                if (isValidTlePair(l1, l2, true)) {
                     const norad = parseInt(l1.slice(2, 7).trim(), 10);
                     const prev = i > 0 ? lines[i - 1] : '';
                     const satName = (!prev.startsWith('1 ') && !prev.startsWith('2 ')) ? prev.replace(/^0\s+/, '').trim() : '';
@@ -1280,6 +1403,7 @@
                 if (hit) {
                     sat.tle1 = hit.tle1;
                     sat.tle2 = hit.tle2;
+                    sat.noradId = norad || extractNoradFromTle(hit.tle1);
                     sat.tleUpdatedAt = new Date().toISOString();
                     updatedCount++;
                 }
@@ -1291,8 +1415,9 @@
             if (tleTextarea && activeSat) tleTextarea.value = `${activeSat.tle1}\n${activeSat.tle2}`;
 
             state.previewPassIndex = null;
-            updateOrbitalState(0);
+            trackCacheKey = '';
             calculateUpcomingPasses(true);
+            updateOrbitalState(0);
 
             const nowStr = new Date().toTimeString().slice(0, 5);
             const okMsg = `已从 ${usedSource} 更新 ${updatedCount}/${state.satellites.length} 颗卫星 TLE (${nowStr}) 并重算`;
@@ -1329,6 +1454,8 @@
 
         function playLockBeep() {
             if (!state.soundEnabled) return;
+            const isPreview = state.previewPassIndex !== null && cachedPasses[state.previewPassIndex];
+            if (isPreview || state.satEl < 0) return;
             const now = Date.now();
             if (now - state.lastBeepTime < 750) return;
             state.lastBeepTime = now;
@@ -1513,7 +1640,8 @@
             ctx.fillText('ANT', cx + Math.cos(dirRad) * labelR, cy + Math.sin(dirRad) * labelR);
             ctx.restore();
 
-            if (angularErr <= 5) {
+            const isPreview = state.previewPassIndex !== null && cachedPasses[state.previewPassIndex];
+            if (angularErr <= 5 && !isPreview && state.satEl >= 0) {
                 ctx.save();
                 ctx.fillStyle = 'rgba(0, 230, 118, 0.25)';
                 ctx.beginPath();
@@ -1589,11 +1717,12 @@
                 ? state.satellites
                 : state.satellites.filter(s => s.category === state.activeCategory);
 
+            const activeToRender = filtered.length > 0 ? filtered : state.satellites;
             if (filtered.length > 0 && !filtered.some(s => s.id === state.selectedId)) {
                 state.selectedId = filtered[0].id;
             }
 
-            filtered.forEach(sat => {
+            activeToRender.forEach(sat => {
                 const active = sat.id === state.selectedId;
                 const btn = document.createElement('button');
                 btn.className = `shrink-0 px-2.5 py-1.5 rounded-md font-mono text-xs font-bold border transition active:scale-95 flex flex-col items-start leading-tight ${
@@ -1606,10 +1735,11 @@
                 btn.onclick = () => {
                     state.selectedId = sat.id;
                     state.previewPassIndex = null;
+                    trackCacheKey = '';
                     renderSatTabs();
                     updateDopplerDisplay();
-                    updateOrbitalState(0);
                     calculateUpcomingPasses(true);
+                    updateOrbitalState(0);
                 };
                 container.appendChild(btn);
             });
@@ -1627,8 +1757,9 @@
                 });
                 renderSatTabs();
                 updateDopplerDisplay();
-                updateOrbitalState(0);
+                trackCacheKey = '';
                 calculateUpcomingPasses(true);
+                updateOrbitalState(0);
             };
         });
 
@@ -1639,15 +1770,26 @@
          */
         function handleOrientation(e) {
             if (state.simSensor) return;
-            const heading = e.webkitCompassHeading !== undefined ? e.webkitCompassHeading : (e.alpha !== null ? (360 - e.alpha) : null);
-            if (heading !== null) state.antAz = normalizeAz(heading);
-            if (e.beta !== null) state.antEl = Math.max(0, Math.min(90, Math.abs(e.beta)));
+            const hasWebkit = typeof e.webkitCompassHeading === 'number' && Number.isFinite(e.webkitCompassHeading);
+            const hasAlpha = typeof e.alpha === 'number' && Number.isFinite(e.alpha);
+            if (hasWebkit) {
+                state.antAz = normalizeAz(e.webkitCompassHeading);
+            } else if (hasAlpha) {
+                state.antAz = normalizeAz(360 - e.alpha);
+            }
+            if (typeof e.beta === 'number' && Number.isFinite(e.beta)) {
+                const absBeta = Math.abs(e.beta);
+                const clampedEl = absBeta > 90 ? (180 - absBeta) : absBeta;
+                state.antEl = Math.max(0, Math.min(90, clampedEl));
+            }
         }
 
         function syncSlidersToAnt() {
-            document.getElementById('slider-az').value = state.antAz;
+            const azEl = document.getElementById('slider-az');
+            const elEl = document.getElementById('slider-el');
+            azEl.value = state.antAz;
             document.getElementById('slider-az-val').textContent = `${state.antAz.toFixed(0)}°`;
-            document.getElementById('slider-el').value = state.antEl;
+            elEl.value = state.antEl;
             document.getElementById('slider-el-val').textContent = `${state.antEl.toFixed(0)}°`;
         }
 
@@ -1694,9 +1836,15 @@
             state.antEl = parseFloat(e.target.value);
             document.getElementById('slider-el-val').textContent = `${state.antEl}°`;
         };
-        document.getElementById('slider-pass').oninput = e => {
+
+        const passSlider = document.getElementById('slider-pass');
+        passSlider.addEventListener('pointerdown', () => { state.isDraggingPassSlider = true; });
+        passSlider.addEventListener('pointerup', () => { state.isDraggingPassSlider = false; });
+        passSlider.addEventListener('pointercancel', () => { state.isDraggingPassSlider = false; });
+        passSlider.oninput = e => {
             state.demoProgress = parseFloat(e.target.value);
         };
+
         document.getElementById('btn-pass-play').onclick = () => {
             state.isPlayingDemo = !state.isPlayingDemo;
             document.getElementById('pass-play-icon').className = state.isPlayingDemo ? 'fa-solid fa-pause' : 'fa-solid fa-play';
@@ -1707,8 +1855,9 @@
             state.mode = state.mode === 'demo' ? 'real' : 'demo';
             document.getElementById('mode-label').textContent = state.mode === 'demo' ? '演示过境' : '实时 SGP4';
             document.getElementById('demo-time-row').style.display = state.mode === 'demo' ? 'flex' : 'none';
-            updateOrbitalState(0);
+            trackCacheKey = '';
             calculateUpcomingPasses(true);
+            updateOrbitalState(0);
         };
 
         document.getElementById('btn-recalc-pass').onclick = () => calculateUpcomingPasses(true);
@@ -1719,6 +1868,7 @@
             state.mode = 'real';
             document.getElementById('mode-label').textContent = '实时 SGP4';
             document.getElementById('demo-time-row').style.display = 'none';
+            trackCacheKey = '';
             calculateUpcomingPasses(true);
             const now = new Date();
             const activeIdx = cachedPasses.findIndex(p => now >= p.aosTime && now <= p.losTime);
@@ -1770,18 +1920,26 @@
         document.getElementById('btn-apply-gps').onclick = () => {
             const lat = parseFloat(document.getElementById('input-lat').value);
             const lon = parseFloat(document.getElementById('input-lon').value);
+            if (!Number.isFinite(lat) || !Number.isFinite(lon) || lat < -90 || lat > 90 || lon < -180 || lon > 180) {
+                return showToast('经纬度超出有效范围');
+            }
             const grid = latLonToMaidenhead(lat, lon);
             applyQthAndRecalculate(lat, lon, grid, `已更新网格 (${grid}) 并重算`);
         };
 
         document.getElementById('btn-save-tle').onclick = () => {
             const lines = document.getElementById('input-tle').value.trim().split('\n').map(l => l.trim()).filter(Boolean);
-            if (lines.length < 2 || !isValidTlePair(lines[0], lines[1])) return showToast('TLE 格式无效，请检查第1/2行');
+            if (lines.length < 2 || !isValidTlePair(lines[0], lines[1], true)) {
+                return showToast('TLE 格式或校验和无效，请检查第1/2行');
+            }
             const sat = getActiveSat();
             sat.tle1 = lines[0];
             sat.tle2 = lines[1];
+            sat.noradId = extractNoradFromTle(lines[0]) || sat.noradId;
             saveDB();
+            trackCacheKey = '';
             calculateUpcomingPasses(true);
+            updateOrbitalState(0);
             showToast(`${sat.name} TLE 已更新并重算！`);
         };
 
@@ -1791,9 +1949,11 @@
             const tx = parseFloat(document.getElementById('add-tx').value);
             const rx = parseFloat(document.getElementById('add-rx').value);
             const ctcss = document.getElementById('add-ctcss').value.trim() || '无亚音';
+            const noradRaw = parseInt(document.getElementById('add-norad').value, 10);
             if (!name || Number.isNaN(tx) || Number.isNaN(rx)) return showToast('请填写卫星名称和上/下行频率');
             const newSat = {
                 id: 'custom-' + Date.now(),
+                noradId: Number.isFinite(noradRaw) && noradRaw > 0 ? noradRaw : null,
                 category,
                 name,
                 fullName: name,
@@ -1813,7 +1973,9 @@
             saveDB();
             renderSatTabs();
             updateDopplerDisplay();
+            trackCacheKey = '';
             calculateUpcomingPasses(true);
+            updateOrbitalState(0);
             showToast(`已添加 ${name}`);
         };
 
@@ -1834,10 +1996,15 @@
 
         window.onload = () => {
             resizeCanvas();
+            if (typeof satellite === 'undefined') {
+                const warn = document.getElementById('sgp4-warn-banner');
+                if (warn) warn.classList.remove('hidden');
+            }
             renderSatTabs();
             updateQthLabel();
             updateDopplerDisplay();
             calculateUpcomingPasses(true);
+            updateOrbitalState(0);
             fetchAllSatellitesTle(true);
             requestAnimationFrame(loop);
         };
