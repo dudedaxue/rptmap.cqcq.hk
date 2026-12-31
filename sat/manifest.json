@@ -1,7 +1,7 @@
 {
-  "name": "SAT-TRACKER UV | 手持UV八木卫星追踪",
-  "short_name": "SAT-UV",
-  "description": "手持UV八木业余无线电卫星追踪、多普勒频移与实时罗盘瞄准辅助",
+  "name": "卫星雷达",
+  "short_name": "卫星雷达",
+  "description": "卫星雷达",
   "start_url": "/sat/index.html",
   "scope": "/sat/",
   "display": "standalone",
