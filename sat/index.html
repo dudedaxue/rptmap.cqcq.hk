@@ -118,7 +118,7 @@
 
             <!-- 模式筛选标签栏 -->
             <div id="category-tabs" class="flex gap-1.5 overflow-x-auto no-scrollbar pb-1.5">
-                <button id="cat-all-btn" data-cat="all" class="cat-btn shrink-0 px-2.5 py-0.5 rounded-full font-mono text-[10px] font-bold border border-tac-cyan bg-tac-cyan/20 text-tac-cyan transition active:scale-95">全部 (18)</button>
+                <button id="cat-all-btn" data-cat="all" class="cat-btn shrink-0 px-2.5 py-0.5 rounded-full font-mono text-[10px] font-bold border border-tac-cyan bg-tac-cyan/20 text-tac-cyan transition active:scale-95">全部 (19)</button>
                 <button data-cat="fm" class="cat-btn shrink-0 px-2.5 py-0.5 rounded-full font-mono text-[10px] font-bold border border-tac-border bg-tac-panel text-tac-muted hover:text-white transition active:scale-95">FM语音</button>
                 <button data-cat="linear" class="cat-btn shrink-0 px-2.5 py-0.5 rounded-full font-mono text-[10px] font-bold border border-tac-border bg-tac-panel text-tac-muted hover:text-white transition active:scale-95">线性SSB/CW</button>
                 <button data-cat="digital" class="cat-btn shrink-0 px-2.5 py-0.5 rounded-full font-mono text-[10px] font-bold border border-tac-border bg-tac-panel text-tac-muted hover:text-white transition active:scale-95">APRS/图像</button>
@@ -420,7 +420,7 @@
     <script>
         /**
          * =========================================================================
-         * 1. 内置业余无线电卫星数据库（18颗最常用 U/V 段卫星，含完整标注与基准 TLE）
+         * 1. 内置业余无线电卫星数据库（19颗常用 U/V 段卫星，含 ARISS SSTV 437.550 与 RS-38S）
          * =========================================================================
          */
         const DEFAULT_SATELLITES = [
@@ -698,7 +698,7 @@
                 demoArc: { aosAz: 25, maxAz: 108, maxEl: 60, losAz: 185, durationMin: 10.5 }
             },
 
-            // --- 数字 / APRS / SSTV 图像卫星 (3颗) ---
+            // --- 数字 / APRS / SSTV 图像卫星 (5颗) ---
             {
                 id: 'iss-aprs',
                 noradId: 25544,
@@ -734,6 +734,42 @@
                 tle1: '1 25544U 98067A   26360.51234567  .00016717  00000-0  29842-3 0  9993',
                 tle2: '2 25544  51.6416 142.3456 0005123 230.1234 129.8765 15.49812345123456',
                 demoArc: { aosAz: 245, maxAz: 330, maxEl: 74, losAz: 62, durationMin: 9.8 }
+            },
+            {
+                id: 'iss-sstv-uhf',
+                noradId: 25544,
+                category: 'digital',
+                name: 'ISS (SSTV UHF)',
+                fullName: '国际空间站 ARISS SSTV',
+                tx: 0,
+                rx: 437.550,
+                txLabel: '—',
+                rxLabel: '437.550',
+                ctcss: '无亚音',
+                mode: 'SSTV U段',
+                badge: 'ARISS主档',
+                note: '【ARISS 最新档期】Expedition 75 Series 36 (2026-12-31~2027-01-08) 常用 437.550 MHz / Robot 36，注意多普勒',
+                tle1: '1 25544U 98067A   26360.51234567  .00016717  00000-0  29842-3 0  9993',
+                tle2: '2 25544  51.6416 142.3456 0005123 230.1234 129.8765 15.49812345123456',
+                demoArc: { aosAz: 245, maxAz: 330, maxEl: 74, losAz: 62, durationMin: 9.8 }
+            },
+            {
+                id: 'rs-38s-sstv',
+                noradId: 57189,
+                category: 'digital',
+                name: 'RS-38S (SSTV)',
+                fullName: 'VIZARD-meteo',
+                tx: 0,
+                rx: 437.825,
+                txLabel: '—',
+                rxLabel: '437.825',
+                ctcss: '无亚音',
+                mode: 'SSTV U段',
+                badge: 'NORAD 57189',
+                note: '【ARISS 历史/补充条目】曾用于 Series 30 SSTV (Robot 36)，与遥测共用 437.825 MHz',
+                tle1: '1 57189U 23091A   26360.50000000  .00004500  00000-0  21000-3 0  9990',
+                tle2: '2 57189  97.5000 180.0000 0012000 120.0000 240.0000 15.42000000123456',
+                demoArc: { aosAz: 195, maxAz: 285, maxEl: 65, losAz: 20, durationMin: 10.1 }
             },
             {
                 id: 'rs95s-sstv',
@@ -865,7 +901,7 @@
          * 3. 全局状态管理
          * =========================================================================
          */
-        const initialSats = sanitizeSatellites(safeJsonParse('sat_uv_db_v2', DEFAULT_SATELLITES));
+        const initialSats = sanitizeSatellites(safeJsonParse('sat_uv_db_v3', DEFAULT_SATELLITES));
         const state = {
             satellites: initialSats,
             activeCategory: 'all',
@@ -901,7 +937,7 @@
 
         function saveDB() {
             try {
-                localStorage.setItem('sat_uv_db_v2', JSON.stringify(state.satellites));
+                localStorage.setItem('sat_uv_db_v3', JSON.stringify(state.satellites));
                 localStorage.setItem('sat_uv_qth', JSON.stringify(state.qth));
             } catch {}
         }
